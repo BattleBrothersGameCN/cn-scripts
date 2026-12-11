@@ -333,7 +333,7 @@ this.character_screen <- {
 
 						if (other.getBackground().getID() == "background.slave")
 						{
-							other.improveMood(this.Const.MoodChange.SlaveCompensated, "因" + bro.getName() + "根据服役时间获得了补偿而感到高兴");
+							other.improveMood(this.Const.MoodChange.SlaveCompensated, "因" + bro.getName() + "根据服役天数拿到了一笔安家费而高兴");
 						}
 					}
 				}
