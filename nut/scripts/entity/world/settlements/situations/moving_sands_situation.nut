@@ -9,7 +9,7 @@ this.moving_sands_situation <- this.inherit("scripts/entity/world/settlements/si
 		this.m.Icon = "ui/settlement_status/settlement_effect_42.png";
 		this.m.Rumors = [
 			"有消息说，在去 %settlement% 的路上，商人们被流沙吞没了。但谁会相信这种胡话？",
-			"你怕蛇吗？最近在 %settlement% 附近发现了不少，有的像我的胳膊那么长，有的像整个商人的货车那么长！"
+			"你怕蛇吗？最近在 %settlement% 附近发现了不少，有的像我的胳膊那么长，有的像商人一整辆货车那么长！"
 		];
 	}
 

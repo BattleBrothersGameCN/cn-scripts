@@ -177,7 +177,7 @@ this.ai_miasma <- this.inherit("scripts/ai/tactical/behavior", {
 			{
 				local targetTile = target.getTile();
 
-				if (_entity.isAlliedWith(target) && !target.getFlags().get("亡灵"))
+				if (_entity.isAlliedWith(target) && !target.getFlags().get("undead"))
 				{
 					score = score - 1.0;
 					continue;

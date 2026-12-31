@@ -59,8 +59,8 @@ this.small_snow_fort <- this.inherit("scripts/entity/world/settlement", {
 			"retired_soldier_background",
 			"executioner_background"
 		];
-		this.m.UIDescription = "木制城寨在无尽的雪上显得很宽";
-		this.m.Description = "这座带有外郭的土丘在无尽的雪原上宽阔无垠，为驻扎在此的战团提供避寒之所和温暖的食物。";
+		this.m.UIDescription = "这座带外郭的城寨俯瞰着一望无际的雪原";
+		this.m.Description = "这座带外郭的城寨俯瞰着一望无际的雪原，为驻军提供了避寒之所和热腾腾的饭食。";
 		this.m.UIBackgroundCenter = "ui/settlements/stronghold_01_snow";
 		this.m.UIBackgroundLeft = "ui/settlements/bg_houses_01_left_snow";
 		this.m.UIBackgroundRight = "ui/settlements/bg_houses_01_right_snow";

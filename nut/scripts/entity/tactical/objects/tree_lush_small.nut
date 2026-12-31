@@ -7,7 +7,7 @@ this.tree_lush_small <- this.inherit("scripts/entity/tactical/entity", {
 
 	function getDescription()
 	{
-		return "一颗小树。";
+		return "一棵小树。";
 	}
 
 	function onInit()

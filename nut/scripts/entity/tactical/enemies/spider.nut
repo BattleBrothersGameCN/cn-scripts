@@ -267,7 +267,7 @@ this.spider <- this.inherit("scripts/entity/tactical/actor", {
 	function generateCorpse( _tile, _fatalityType, _killer )
 	{
 		local corpse = clone this.Const.Corpse;
-		corpse.CorpseName = "一只蜘魔";
+		corpse.CorpseName = "一只蛛魔";
 		corpse.Items = this.getItems().prepareItemsForCorpse(_killer);
 		corpse.IsHeadAttached = _fatalityType != this.Const.FatalityType.Decapitated;
 		corpse.IsConsumable = false;

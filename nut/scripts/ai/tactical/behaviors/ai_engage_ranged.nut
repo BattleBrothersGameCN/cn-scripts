@@ -277,7 +277,7 @@ this.ai_engage_ranged <- this.inherit("scripts/ai/tactical/behavior", {
 
 			if (this.Const.AI.VerboseMode)
 			{
-				this.logInfo("* " + _entity.getName() + "：移动以进入射击范围" + movement.Tiles + "单元格");
+				this.logInfo("* " + _entity.getName() + "：进入射程所需的移动距离为" + movement.Tiles + "单元格");
 			}
 
 			this.m.IsFirstExecuted = false;

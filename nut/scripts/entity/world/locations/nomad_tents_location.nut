@@ -2,7 +2,7 @@ this.nomad_tents_location <- this.inherit("scripts/entity/world/location", {
 	m = {},
 	function getDescription()
 	{
-		return "一个小游牧民帐篷组成的营地，随时可以打包上路。";
+		return "一座由几顶游牧民帐篷组成的小营地，随时可以打包上路。";
 	}
 
 	function create()

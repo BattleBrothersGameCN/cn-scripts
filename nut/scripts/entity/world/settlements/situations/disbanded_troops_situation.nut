@@ -5,12 +5,12 @@ this.disbanded_troops_situation <- this.inherit("scripts/entity/world/settlement
 		this.situation.create();
 		this.m.ID = "situation.disbanded_troops";
 		this.m.Name = "解散的军队";
-		this.m.Description = "随着当地冲突的解决，许多被征召的军队和他们的武器不再需要了。是个讨价还价或雇佣有经验的新人的好时机。";
+		this.m.Description = "当地的冲突已告平息，许多应征入伍的士兵和他们的武器都派不上用场了。正是低价买装备、招募老兵的好时机。";
 		this.m.Icon = "ui/settlement_status/settlement_effect_30.png";
 		this.m.Rumors = [
-			"常备军很昂贵，我的朋友。我听说整个团在 %settlement% 解散了。肯定会有一些老兵还在那里徘徊，急切地想要硬币。",
-			"我年轻的时候当过兵，我很喜欢。即使是行军。但当我的部队被解散时，我不知道自己到底该怎么办。据我所知，现在他们正在 %settlement% 解散其中一个团。",
-			"我关心我的侄女；整个部队在 %settlement% 解散了，就在她住的地方附近。如果那些畜生不尽快找到工作，就会发生更不好的事情！"
+			"养常备军可花钱了，朋友。听说%settlement%解散了整整一个团。那儿肯定还有些老兵没走，正急着找活儿挣钱呢。",
+			"我年轻时当过兵，挺喜欢军里的日子，连行军都喜欢。可部队一解散，我就他娘的不知道该干什么了。听说眼下%settlement%也在解散一个团。",
+			"我真担心我侄女。%settlement%解散了一整支部队，离她住的地方近得很！那些莽汉要是再找不着活儿干，准得出事！"
 		];
 		this.m.IsStacking = false;
 		this.m.ValidDays = 4;

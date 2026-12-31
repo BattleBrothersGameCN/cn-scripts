@@ -49,7 +49,7 @@ this.generic_object <- this.inherit("scripts/entity/tactical/entity", {
 
 		if (b.Visible && this.m.OnlyVisibleWhenCameraIsFlipped)
 		{
-			this.logInfo("镜像视觉！");
+			this.logInfo("镜像可见！");
 		}
 	}
 

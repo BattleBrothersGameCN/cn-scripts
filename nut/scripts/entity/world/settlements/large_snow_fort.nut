@@ -85,7 +85,7 @@ this.large_snow_fort <- this.inherit("scripts/entity/world/settlement", {
 			this.m.DraftList.push("paladin_background");
 		}
 
-		this.m.UIDescription = "这座大城堡在无尽的雪上显得很宽";
+		this.m.UIDescription = "这座大城堡俯瞰着一望无际的雪原";
 		this.m.Description = "这个宏大的城堡俯瞰着无尽的雪野，是抵御来自极北的威胁的坚固堡垒。随着多年来人们涌入城堡，其周围的许多房屋和作坊现在也为周边地区的旅行者、雇佣兵和冒险家提供庇护和补给。";
 		this.m.UIBackgroundCenter = "ui/settlements/stronghold_03_snow";
 		this.m.UIBackgroundLeft = "ui/settlements/bg_houses_03_left_snow";

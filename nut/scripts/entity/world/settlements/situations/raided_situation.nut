@@ -8,9 +8,9 @@ this.raided_situation <- this.inherit("scripts/entity/world/settlements/situatio
 		this.m.Description = "这地方最近被掠夺了！它遭受了破坏，失去了宝贵的货物和补给，许多人因此丧命。";
 		this.m.Icon = "ui/settlement_status/settlement_effect_08.png";
 		this.m.Rumors = [
-			"你是掠袭者吗？当然，看起来和闻起来都像！你的人抢劫 %settlement%？离开这里，我说，我们不想你们这种人在身边！",
-			"从 %settlement% 来的人说那里被掠夺和抢掠了。可怜的哭泣，但我们该怎么办？我们自己也没什么。上帝应该保护他们！",
-			"现在确实是危险时期，佣兵。我刚得到消息说 %settlement% 不到两个晚上就被抢掠和掠夺了。"
+			"你也是那帮掠袭者里的？看着像，闻着也像！是你的人洗劫了%settlement%？给我滚，我们这儿可不欢迎你这种人！",
+			"从%settlement%逃来的人说，那儿叫人洗劫了个干净。可怜的家伙，可咱们能有什么办法？自己都没剩多少。保护他们是领主的事！",
+			"这年头确实不太平啊，佣兵。我刚听说，就在不到两天前，%settlement%遭了洗劫。"
 		];
 		this.m.IsStacking = false;
 		this.m.ValidDays = 4;

@@ -1213,7 +1213,7 @@ this.siege_fortification_contract <- this.inherit("scripts/contracts/contract", 
 					function getResult()
 					{
 						this.World.Assets.addBusinessReputation(this.Const.World.Assets.ReputationOnContractFail);
-						this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationNobleContractFail, "在围攻时擅离职守。" + this.Flags.get("ObjectiveName"));
+						this.World.FactionManager.getFaction(this.Contract.getFaction()).addPlayerRelation(this.Const.World.Assets.RelationNobleContractFail, "擅离职守，当时正围攻" + this.Flags.get("ObjectiveName"));
 						this.World.Contracts.finishActiveContract(true);
 						return 0;
 					}

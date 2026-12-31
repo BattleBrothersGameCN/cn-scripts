@@ -2,12 +2,12 @@ this.orc_camp_head <- this.inherit("scripts/entity/tactical/entity", {
 	m = {},
 	function getName()
 	{
-		return "刺穿的头颅";
+		return "挑在尖桩上的人头";
 	}
 
 	function getDescription()
 	{
-		return "对擅闯人类下场的骇人展示。";
+		return "这骇人的景象，叫人一眼就知道擅闯此地会有什么下场。";
 	}
 
 	function setFlipped( _flip )

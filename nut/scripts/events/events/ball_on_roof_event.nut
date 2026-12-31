@@ -126,7 +126,7 @@ this.ball_on_roof_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Surefooted",
-			Text = "[img]gfx/ui/events/event_97.png[/img]%surefooted% 清了清嗓子，迈步向前。%SPEECH_ON%我会成为你的英雄，孩子。%SPEECH_OFF%他张开双臂，孩子跳了进去。 那个男孩被安放在一边，佣兵用手指着地面。%SPEECH_ON%呆在这里。%SPEECH_OFF%这个步伐沉稳的佣兵轻易地爬上树，跳到屋顶。 他捡起球，用手指旋转，然后像龙卷风一样旋转着离开屋檐，用脚趾着地，像女人那样优雅。 孩兴奋地拍手拿走了玩具，连战团里最愤世嫉俗的人都被他的快乐所温暖。",
+			Text = "[img]gfx/ui/events/event_97.png[/img]%surefooted% 清了清嗓子，迈步向前。%SPEECH_ON%我会成为你的英雄，孩子。%SPEECH_OFF%他张开双臂，孩子跳了进去。 那个男孩被安放在一边，佣兵用手指着地面。%SPEECH_ON%呆在这里。%SPEECH_OFF%这个步伐沉稳的佣兵轻易地爬上树，跳到屋顶。 他捡起球，用手指旋转，然后像龙卷风一样旋转着离开屋檐，用脚趾着地，像女人那样优雅。 孩子兴奋地拍手拿走了玩具，连战团里最愤世嫉俗的人都被他的快乐所温暖。",
 			Image = "",
 			List = [],
 			Characters = [],

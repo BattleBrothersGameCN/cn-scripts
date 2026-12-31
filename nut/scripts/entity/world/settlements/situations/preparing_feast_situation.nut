@@ -8,7 +8,7 @@ this.preparing_feast_situation <- this.inherit("scripts/entity/world/settlements
 		this.m.Description = "贵族们正在准备宴会。烹调室和厨房大量购买食物。";
 		this.m.Icon = "ui/settlement_status/settlement_effect_29.png";
 		this.m.Rumors = [
-			"高贵的贵族们正在 %settlement% 准备一场盛宴，而我们农民却只有老粮可吃…",
+			"那些高贵得不得了的老爷们正忙着在%settlement%筹备盛宴，咱们农民却只能啃些噎人的陈粮……",
 			"我叔叔是 %settlement% 的仆人，他告诉我他们正在准备一场盛大的宴会。不过，除非你被邀请，否则去那里没有意义。"
 		];
 		this.m.IsStacking = false;

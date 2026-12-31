@@ -8,8 +8,8 @@ this.seasonal_fair_situation <- this.inherit("scripts/entity/world/settlements/s
 		this.m.Description = "时令大集吸引了来自天南海北的商人。周围乡村的人们大量涌向这里，出售商品或寻珍探宝也正是时候。";
 		this.m.Icon = "ui/settlement_status/settlement_effect_28.png";
 		this.m.Rumors = [
-			"你在问这附近发生了什么事？嗯，%settlement% 有个集市。来自四面八方的商人聚集在一起献上他们的货物。",
-			"我，我更喜欢孤独型。像 %settlement% 那样的大型集市对我一点吸引力都没有…。"
+			"你在问这附近发生了什么事？嗯，%settlement% 有个集市。来自四面八方的商人聚集在一起兜售各自的货物。",
+			"我嘛，就喜欢一个人待着。像%settlement%那样的大集，我一点兴趣也没有……"
 		];
 		this.m.IsStacking = false;
 		this.m.ValidDays = 3;

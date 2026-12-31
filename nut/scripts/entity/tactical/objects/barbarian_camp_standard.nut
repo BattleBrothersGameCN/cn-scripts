@@ -2,7 +2,7 @@ this.barbarian_camp_standard <- this.inherit("scripts/entity/tactical/entity", {
 	m = {},
 	function getName()
 	{
-		return "蛮族旗帜";
+		return "野蛮人旗帜";
 	}
 
 	function getDescription()

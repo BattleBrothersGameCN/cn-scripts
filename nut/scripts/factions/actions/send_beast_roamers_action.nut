@@ -57,7 +57,7 @@ this.send_beast_roamers_action <- this.inherit("scripts/factions/faction_action"
 			local distanceToNextSettlement = _action.getDistanceToSettlements(tile);
 			local party = _action.getFaction().spawnEntity(tile, "食尸鬼", false, this.Const.World.Spawn.Ghouls, this.Math.rand(80, 120) * _action.getScaledDifficultyMult() * this.Math.maxf(0.7, this.Math.minf(1.5, distanceToNextSettlement / 14.0)));
 			party.getSprite("banner").setBrush("banner_beasts_01");
-			party.setDescription("一群寻觅的食尸鬼");
+			party.setDescription("一群四处搜寻腐肉的食尸鬼。");
 			party.setFootprintType(this.Const.World.FootprintsType.Ghouls);
 			party.setSlowerAtNight(false);
 			party.setUsingGlobalVision(false);
@@ -152,7 +152,7 @@ this.send_beast_roamers_action <- this.inherit("scripts/factions/faction_action"
 				local distanceToNextSettlement = _action.getDistanceToSettlements(tile);
 				local party = _action.getFaction().spawnEntity(tile, "鬣狗", false, this.Const.World.Spawn.Hyenas, this.Math.rand(80, 120) * _action.getScaledDifficultyMult() * this.Math.maxf(0.7, this.Math.minf(1.5, distanceToNextSettlement / 14.0)));
 				party.getSprite("banner").setBrush("banner_beasts_01");
-				party.setDescription("一群贪婪的鬣狗在捕猎猎物。");
+				party.setDescription("一群饥肠辘辘的鬣狗正在觅食。");
 				party.setFootprintType(this.Const.World.FootprintsType.Hyenas);
 				party.setSlowerAtNight(false);
 				party.setUsingGlobalVision(false);
@@ -514,7 +514,7 @@ this.send_beast_roamers_action <- this.inherit("scripts/factions/faction_action"
 				local distanceToNextSettlement = _action.getDistanceToSettlements(tile);
 				local party = _action.getFaction().spawnEntity(tile, "女巫", false, this.Const.World.Spawn.HexenAndMore, this.Math.rand(80, 120) * _action.getScaledDifficultyMult() * this.Math.maxf(0.7, this.Math.minf(1.5, distanceToNextSettlement / 14.0)));
 				party.getSprite("banner").setBrush("banner_beasts_01");
-				party.setDescription("一个恶毒的老太婆，据说引诱和诱拐小孩子来做肉汤和调料，与村民签订邪恶的契约，并编织诅咒。");
+				party.setDescription("一个恶毒的老太婆，据说诱拐孩子，用他们熬汤、配制药剂，与村民签订邪恶的契约，并编织诅咒。");
 				party.setFootprintType(this.Const.World.FootprintsType.Hexen);
 				party.setSlowerAtNight(false);
 				party.setUsingGlobalVision(false);
@@ -564,7 +564,7 @@ this.send_beast_roamers_action <- this.inherit("scripts/factions/faction_action"
 				local distanceToNextSettlement = _action.getDistanceToSettlements(tile);
 				local party = _action.getFaction().spawnEntity(tile, "树人", false, this.Const.World.Spawn.Schrats, this.Math.rand(80, 120) * _action.getScaledDifficultyMult() * this.Math.maxf(0.7, this.Math.minf(1.5, distanceToNextSettlement / 14.0)));
 				party.getSprite("banner").setBrush("banner_beasts_01");
-				party.setDescription("一种树皮和木头的生物，混迹于树间，缓慢地蹒跚而行，它的根在土壤中挖掘。");
+				party.setDescription("这种生物由树皮和木材构成，隐身于树木之间。它缓慢地蹒跚前行，树根深深扎入泥土。");
 				party.setFootprintType(this.Const.World.FootprintsType.Schrats);
 				party.setSlowerAtNight(false);
 				party.setUsingGlobalVision(false);
@@ -616,7 +616,7 @@ this.send_beast_roamers_action <- this.inherit("scripts/factions/faction_action"
 				local distanceToNextSettlement = _action.getDistanceToSettlements(tile);
 				local party = _action.getFaction().spawnEntity(tile, "克拉肯", false, this.Const.World.Spawn.Kraken, 1000);
 				party.getSprite("banner").setBrush("banner_beasts_01");
-				party.setDescription("来自另一个时代的有触角的恐怖生物。");
+				party.setDescription("一头来自远古、浑身长满触手的恐怖生物。");
 				party.setFootprintType(this.Const.World.FootprintsType.Kraken);
 				party.setSlowerAtNight(true);
 				party.setUsingGlobalVision(false);

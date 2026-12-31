@@ -61,7 +61,7 @@ this.small_forest_fort <- this.inherit("scripts/entity/world/settlement", {
 		}
 
 		this.m.UIDescription = "森林环绕的军事据点";
-		this.m.Description = "这个小木屋被森林环绕，控制着周围的林地。";
+		this.m.Description = "这座小木堡坐落在森林中，控制着周围的林地。";
 		this.m.UIBackgroundCenter = "ui/settlements/stronghold_01";
 		this.m.UIBackgroundLeft = "ui/settlements/bg_houses_01_left";
 		this.m.UIBackgroundRight = "ui/settlements/bg_houses_01_right";

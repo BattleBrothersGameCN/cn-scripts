@@ -9,7 +9,7 @@ this.short_on_food_situation <- this.inherit("scripts/entity/world/settlements/s
 		this.m.Icon = "ui/settlement_status/settlement_effect_04.png";
 		this.m.Rumors = [
 			"我听说 %settlement% 的男男女女都在挨饿，除了土什么都没得吃。我想我再也不会抱怨我的霉粮汤了！",
-			"有个农夫今天刚从 %settlement% 来。讲述了被杀的牛，被烧毁的田地和空荡荡的储藏室的故事。他自己看起来就像个活骷髅！"
+			"今天刚有个农夫从%settlement%过来，说那边牛被宰了，地被烧了，粮仓也空了。他自己就瘦得跟具活骷髅似的！"
 		];
 		this.m.IsStacking = false;
 	}

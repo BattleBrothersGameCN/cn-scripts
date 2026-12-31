@@ -5,12 +5,12 @@ this.local_holiday_situation <- this.inherit("scripts/entity/world/settlements/s
 		this.situation.create();
 		this.m.ID = "situation.local_holiday";
 		this.m.Name = "本地节日";
-		this.m.Description = "当地的节日使人们心情舒畅。盛宴时刻！";
+		this.m.Description = "赶上当地过节，人们出手都大方起来。吃喝的时候到了！";
 		this.m.Icon = "ui/settlement_status/settlement_effect_22.png";
 		this.m.Rumors = [
 			"如果你想玩得开心，就去 %settlement% 参加他们的庆祝活动吧！天呐，我真希望我能在那里。",
-			"如果我可以这么说的话，你看起来不太像那种喜庆的人，但也许你的人会喜欢一些食物和饮料。唉，这两种在 %settlement% 很常见，因为他们正在那里庆祝节日。",
-			"%settlement% 的好人们正在度每年的节日。如果我有克朗的话，我会在那里吃喝什么的。介意再给我拿杯啤酒吗，朋友？"
+			"恕我直言，你看着不大爱凑热闹，不过手下的弟兄们兴许想大吃大喝一顿。%settlement%正过节呢，好吃好喝的管够！",
+			"%settlement%那帮人正过一年一度的节日呢。我兜里要是有几个克朗，早就去那儿大吃大喝了。朋友，能再请我喝杯啤酒吗？"
 		];
 		this.m.IsStacking = false;
 		this.m.ValidDays = 2;

@@ -12,7 +12,7 @@ this.alchemist_building <- this.inherit("scripts/entity/world/settlements/buildi
 		this.building.create();
 		this.m.ID = "building.alchemist";
 		this.m.Name = "炼金术士";
-		this.m.Description = "这里可以买到各种奇特而危险的化学装置";
+		this.m.Description = "这里可以买到各种奇特而危险的炼金装置";
 		this.m.UIImage = "ui/settlements/desert_building_14";
 		this.m.UIImageNight = "ui/settlements/desert_building_14_night";
 		this.m.Tooltip = "world-town-screen.main-dialog-module.Alchemist";

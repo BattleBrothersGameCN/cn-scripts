@@ -7,7 +7,7 @@ this.orc_camp_large_remains <- this.inherit("scripts/entity/tactical/entity", {
 
 	function getDescription()
 	{
-		return "剥落的皮肤和肠子被展示出来。";
+		return "剥下的人皮和肠子被展示出来。";
 	}
 
 	function onInit()

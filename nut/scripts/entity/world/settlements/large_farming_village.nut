@@ -82,7 +82,7 @@ this.large_farming_village <- this.inherit("scripts/entity/world/settlement", {
 		}
 
 		this.m.UIDescription = "一个以贸易和农业繁荣的大城市";
-		this.m.Description = "被茂盛的绿色草地、果园和田野包围的大城市。储备的食物通常是满的。";
+		this.m.Description = "一座绿草丰茂、果园和农田环绕的大城市，粮仓通常都堆得满满当当。";
 		this.m.UIBackgroundCenter = "ui/settlements/townhall_03";
 		this.m.UIBackgroundLeft = "ui/settlements/bg_houses_03_left";
 		this.m.UIBackgroundRight = "ui/settlements/bg_houses_03_right";

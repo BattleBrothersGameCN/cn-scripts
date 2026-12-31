@@ -36,7 +36,7 @@ this.hexe_potion_effect <- this.inherit("scripts/skills/skill", {
 				id = 11,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = "反射 [color=" + this.Const.UI.Color.PositiveValue + "]100%[/color] 生命值伤害到攻击者"
+				text = "将所受生命值伤害的[color=" + this.Const.UI.Color.PositiveValue + "]100%[/color]反弹给攻击者"
 			},
 			{
 				id = 12,

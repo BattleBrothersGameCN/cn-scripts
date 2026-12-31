@@ -208,7 +208,7 @@ this.ai_switchto_melee <- this.inherit("scripts/ai/tactical/behavior", {
 
 			if (this.Const.AI.VerboseMode)
 			{
-				this.logInfo("* " + _entity.getName() + "：以武器反制缴械 \'" + oldWeapon.getID() + "\'!");
+				this.logInfo("* " + _entity.getName() + "：应对缴械，原武器： \'" + oldWeapon.getID() + "\'!");
 			}
 
 			this.m.IsNegatingDisarm = false;

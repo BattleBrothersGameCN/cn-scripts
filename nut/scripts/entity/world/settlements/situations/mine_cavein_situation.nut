@@ -5,10 +5,10 @@ this.mine_cavein_situation <- this.inherit("scripts/entity/world/settlements/sit
 		this.situation.create();
 		this.m.ID = "situation.mine_cavein";
 		this.m.Name = "矿山塌方";
-		this.m.Description = "在一个山洞的一个矿井里，一场悲惨的事故发生了。生产停止，直到损害得到修复，矿工们没有办法养家糊口。";
+		this.m.Description = "一座矿井发生了惨烈的塌方事故。修复之前只能停产，矿工们也失去了养家糊口的生计。";
 		this.m.Icon = "ui/settlement_status/settlement_effect_24.png";
 		this.m.Rumors = [
-			"我从不在地下工作，我不是臭鼹鼠！这是个该死的死亡陷阱！不久前，%settlement% 的一个矿井被毁了，我甚至不想知道那天死了多少人…",
+			"打死我也不下矿，我不是臭鼹鼠！这是个该死的死亡陷阱！不久前，%settlement% 的一座矿井塌了，我甚至不想知道那天死了多少人…",
 			"从 %settlement% 的矿场运来的矿石和矿物预计今天就到了，可惜还没到。那边一定发生了什么事。",
 			"听说 %settlement% 的一个矿井发生了塌方。想象一下被活埋在岩石和泥土的深处…"
 		];

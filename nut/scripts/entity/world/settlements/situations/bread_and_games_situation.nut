@@ -4,8 +4,8 @@ this.bread_and_games_situation <- this.inherit("scripts/entity/world/settlements
 	{
 		this.situation.create();
 		this.m.ID = "situation.bread_and_games";
-		this.m.Name = "面包和游戏";
-		this.m.Description = "市议会为每个人安排了一个吃喝玩乐的时间，以使人民高兴。食物和饮料很容易获得，角斗士们蜂拥而至，竞技场上的战斗比平时酬劳更多。";
+		this.m.Name = "面包与竞技";
+		this.m.Description = "为了取悦民众，城邦议会下令大摆酒食，举办竞技盛会。吃喝随处可得，角斗士纷纷涌入城中，在竞技场参战的报酬也比平时更高。";
 		this.m.Icon = "ui/settlement_status/settlement_effect_39.png";
 		this.m.Rumors = [
 			"赞美英明的 %settlement% 议会！吃的，喝的，玩的应有尽有！",

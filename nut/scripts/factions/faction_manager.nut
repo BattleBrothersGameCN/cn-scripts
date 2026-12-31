@@ -912,7 +912,7 @@ this.faction_manager <- {
 		{
 			if (GE.Phase == this.Const.World.GreaterEvilPhase.NotSet && this.World.State.getPlayer().getStrength() >= 160)
 			{
-				this.logInfo("开始魔王大军 - 警告阶段！");
+				this.logInfo("后期危机进入预警阶段！");
 				GE.Phase = this.Const.World.GreaterEvilPhase.Warning;
 				GE.NextPhaseTime = this.Time.getVirtualTimeF() + 20 * this.World.getTime().SecondsPerDay;
 
@@ -972,7 +972,7 @@ this.faction_manager <- {
 			}
 			else if (GE.Phase == this.Const.World.GreaterEvilPhase.Warning && this.World.State.getPlayer().getStrength() >= 180)
 			{
-				this.logInfo("启动巨大的邪恶-现场阶段！");
+				this.logInfo("后期危机进入爆发阶段！");
 				GE.Phase = this.Const.World.GreaterEvilPhase.Live;
 				GE.Strength = this.Const.Factions.GreaterEvilStartStrength;
 				this.World.Statistics.clearNews();
