@@ -1439,7 +1439,7 @@ this.ai_engage_melee <- this.inherit("scripts/ai/tactical/behavior", {
 
 					if (this.Const.AI.VerboseMode && this.m.TargetActor != null)
 					{
-						this.logInfo("* " + _entity.getName() + "：接近目标进行近战" + this.m.TargetActor.getName() + " (" + (this.m.TargetActor.getTile().IsVisibleForEntity ? "可见的" : "不可见的") + "), 接战距离 =" + this.m.TargetDistance + "，评估值=" + this.queryTargetValue(_entity, this.m.TargetActor));
+						this.logInfo("* " + _entity.getName() + "：接近至近战距离，目标为" + this.m.TargetActor.getName() + " (" + (this.m.TargetActor.getTile().IsVisibleForEntity ? "可见的" : "不可见的") + "), 接战距离 =" + this.m.TargetDistance + "，评估值=" + this.queryTargetValue(_entity, this.m.TargetActor));
 					}
 
 					if (!navigator.findPath(this.m.OriginTile, this.m.TargetTile, settings, this.m.TargetDistance))

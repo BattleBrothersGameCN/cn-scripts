@@ -10,7 +10,7 @@ this.hunting_season_situation <- this.inherit("scripts/entity/world/settlements/
 		this.m.Rumors = [
 			"你喜欢鹿肉吗，佣兵？你的人呢？我听说 %settlement% 的狩猎季节已经开始了。只是说说而已。",
 			"这是一年中所有猎人都热切期待的时间。%settlement% 的狩猎季节刚刚开始！",
-			"在这个季节之外打猎可能会让你的手马上被砍掉！不过，没关系，因为这个季节随时都会在附近的森林里开始，那里是 %settlement%。"
+			"没到狩猎季就去打猎，小心让人把手砍了！不过也不用等多久，%settlement%附近的林子随时都可能开猎。"
 		];
 		this.m.IsStacking = false;
 		this.m.ValidDays = 5;

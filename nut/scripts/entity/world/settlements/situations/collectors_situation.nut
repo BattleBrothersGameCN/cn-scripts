@@ -8,8 +8,8 @@ this.collectors_situation <- this.inherit("scripts/entity/world/settlements/situ
 		this.m.Description = "有几名专门搜罗奇珍异品的收藏家来到镇上。在这里，出售野兽战利品能获得不错的收益。";
 		this.m.Icon = "ui/settlement_status/settlement_effect_46.png";
 		this.m.Rumors = [
-			"你们是猎兽人吗？我听说在%settlement%出现了一些奇怪的人，他们正在购买他们能找到的每一个奇异的怪物战利品。",
-			"看到这个狗牙了吗？我打算把它卖到%settlement%，我听说那儿有人愿意为对动物身上的一些东西付的很多钱。",
+			"你们是猎兽人吗？听说%settlement%来了几个怪人，见着稀奇的怪物战利品就买。",
+			"看到这颗狗牙没？我打算拿到%settlement%去卖，听说那儿有人出高价收兽牙兽骨之类的东西。",
 			"似乎各路野兽猎人和捡尸者都聚集在%settlement%。我听说是为了出售野兽战利品。听起来有点像巫术。"
 		];
 		this.m.IsStacking = false;

@@ -5,7 +5,7 @@ this.snow_storms_situation <- this.inherit("scripts/entity/world/settlements/sit
 		this.situation.create();
 		this.m.ID = "situation.snow_storms";
 		this.m.Name = "暴风雪";
-		this.m.Description = "暴风雪或多或少地将这个定居点与外界的贸易隔离开来。因为很少有新产品进入市场，所以选择较低，价格较高。";
+		this.m.Description = "暴风雪几乎切断了这座定居点与外界的贸易。新货进不来，市面上的货品种类更少，价格也更高。";
 		this.m.Icon = "ui/settlement_status/settlement_effect_20.png";
 		this.m.Rumors = [
 			"%settlement% 那边的坏天气，看起来像是一场暴风雪。"

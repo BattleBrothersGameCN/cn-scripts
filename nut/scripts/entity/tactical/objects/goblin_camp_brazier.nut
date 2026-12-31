@@ -7,7 +7,7 @@ this.goblin_camp_brazier <- this.inherit("scripts/entity/tactical/entity", {
 
 	function getDescription()
 	{
-		return "装满了木头的火盆。";
+		return "盛满烧过的木柴的火盆。";
 	}
 
 	function onInit()

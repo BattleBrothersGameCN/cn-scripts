@@ -72,7 +72,7 @@ this.small_mining_village <- this.inherit("scripts/entity/world/settlement", {
 		this.m.HousesMin = 1;
 		this.m.HousesMax = 2;
 		this.m.AttachedLocationsMax = 3;
-		this.m.ProduceString = "矿产";
+		this.m.ProduceString = "矿石";
 		this.addBuilding(this.new("scripts/entity/world/settlements/buildings/crowd_building"), 5);
 		this.addBuilding(this.new("scripts/entity/world/settlements/buildings/marketplace_building"), 2);
 

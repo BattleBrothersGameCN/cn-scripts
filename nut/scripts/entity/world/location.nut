@@ -297,7 +297,7 @@ this.location <- this.inherit("scripts/entity/world/world_entity", {
 					id = 20,
 					type = "hint",
 					icon = "ui/orientation/palisade_01_orientation.png",
-					text = "地点有防御工事"
+					text = "地点设有防御工事"
 				});
 			}
 		}
@@ -360,7 +360,7 @@ this.location <- this.inherit("scripts/entity/world/world_entity", {
 
 		if (this.m.Troops.len() == 0)
 		{
-			this.logWarning("地点丧失战斗力 —— 生成列表中没有防御者！");
+			this.logWarning("地点丧失战斗力 ，生成列表中没有守军！");
 			this.onCombatLost();
 		}
 	}

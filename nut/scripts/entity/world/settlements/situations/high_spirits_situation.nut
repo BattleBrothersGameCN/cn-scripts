@@ -9,7 +9,7 @@ this.high_spirits_situation <- this.inherit("scripts/entity/world/settlements/si
 		this.m.Icon = "ui/settlement_status/settlement_effect_05.png";
 		this.m.Rumors = [
 			"我今天从 %settlement% 来的，我的衣服还沾满了路上的灰尘。那边的人心情肯定很好，不知道为什么…",
-			"不用给我拿杯子，我还在 %settlement% 庆祝的时候喝醉了。他们当然知道如何玩得开心！",
+			"不用给我拿杯子了，我在%settlement%庆祝时喝的酒到现在还没醒呢。那帮人可真会找乐子！",
 			"谣传 %settlement% 的镇民刚拿回一件重要的圣物。"
 		];
 		this.m.IsStacking = false;

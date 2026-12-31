@@ -5,7 +5,7 @@ this.make_nobles_aware_ambition <- this.inherit("scripts/ambitions/ambition", {
 		this.ambition.create();
 		this.m.ID = "ambition.make_nobles_aware";
 		this.m.Duration = 99999.0 * this.World.getTime().SecondsPerDay;
-		this.m.ButtonText = "我们要获得某个贵族家族的青睐，以期得到回报更丰厚的工\n作。他们老是惹火上身，但只要给得够多，那又有什么关系呢？";
+		this.m.ButtonText = "我们得引起某个贵族家族的注意，才能接到油水更足的活。\n他们玩的那套游戏危险得很，可只要钱给得够多，又有什么关系？";
 		this.m.RewardTooltip = "解锁贵族签发的新类型合同，这些合同的报酬更高";
 		this.m.UIText = "达到“行家里手”名望";
 		this.m.TooltipText = "以“行家里手”（1050名望）闻名，吸引贵族家族的注意。你可以通过完成合同和赢得战斗来提高自己的名望。";

@@ -11,7 +11,7 @@ this.large_forest_fort <- this.inherit("scripts/entity/world/settlement", {
 			"林翳要塞",
 			"幽林要塞",
 			"橡树要塞",
-			"紫衫要塞",
+			"紫杉要塞",
 			"菘蓝要塞",
 			"枭鹰要塞",
 			"雄猪要塞",

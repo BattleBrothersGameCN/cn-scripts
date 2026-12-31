@@ -7,8 +7,8 @@ this.oath_of_camaraderie_ambition <- this.inherit("scripts/ambitions/oaths/oath_
 		this.oath_ambition.create();
 		this.m.ID = "ambition.oath_of_camaraderie";
 		this.m.Duration = 99999.0 * this.World.getTime().SecondsPerDay;
-		this.m.ButtonText = "没有任何一位宣誓者能够独自面对世界上的所有邪恶。\n让我们立下友谊誓言，以免失去真正的盟友！";
-		this.m.TooltipText = "小安瑟姆认为，在特定情况下，即便会带来指挥上的问题，也应该将尽量多的人投入战斗。的确，“每个人都享有与兄弟并肩的权力”。";
+		this.m.ButtonText = "没有任何一位执誓者能够独自面对世界上的所有邪恶。\n让我们立下友谊誓言，以免忘了谁才是我们真正的盟友！";
+		this.m.TooltipText = "小安瑟姆认为，在特定情况下，即便会带来指挥上的问题，也应该将尽量多的人投入战斗。的确，“每个人都享有与兄弟并肩作战的权利”。";
 		this.m.SuccessText = "[img]gfx/ui/events/event_180.png[/img]{人多力量大，同袍见真情。虽然增派人手会让指挥变得困难，但在一次次的战斗中，%companyname%很快意识到，只要与身旁的战友并肩作战，彼此信任、各司其职，就能克服战场上的混乱。这一经历让战团在战争中得到了淬炼。\n\n如今，这支队伍已经明白，只要彼此信任，就能直面敌人——它已准备好，立下另一道誓言！}";
 		this.m.SuccessButtonText = "{为了小安瑟姆！ | 执誓者万岁！ | 给渡誓者以死亡！}";
 		this.m.OathName = "友谊誓言";

@@ -64,7 +64,7 @@ this.medium_swamp_fort <- this.inherit("scripts/entity/world/settlement", {
 			"executioner_background"
 		];
 		this.m.UIDescription = "一座石堡一直控制着穿过沼泽的路线";
-		this.m.Description = "一座石堡控制着通往周围沼泽和湿地的路线。";
+		this.m.Description = "这座石堡扼守着通往和穿过周边沼泽湿地的道路。";
 		this.m.UIBackgroundCenter = "ui/settlements/stronghold_02";
 		this.m.UIBackgroundLeft = "ui/settlements/bg_houses_02_left";
 		this.m.UIBackgroundRight = "ui/settlements/bg_houses_02_right";

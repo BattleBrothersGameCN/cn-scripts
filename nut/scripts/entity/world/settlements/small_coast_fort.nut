@@ -54,8 +54,8 @@ this.small_coast_fort <- this.inherit("scripts/entity/world/settlement", {
 			"retired_soldier_background",
 			"executioner_background"
 		];
-		this.m.UIDescription = "在附近的海岸线上高耸着一个木制城寨";
-		this.m.Description = "在附近的海岸线上高耸着一个木制城寨.";
+		this.m.UIDescription = "一座带外郭的木制城寨，高踞海岸之上";
+		this.m.Description = "一座带外郭的木制城寨，高踞海岸之上。";
 		this.m.UIBackgroundCenter = "ui/settlements/stronghold_01";
 		this.m.UIBackgroundLeft = "ui/settlements/water_01";
 		this.m.UIBackgroundRight = "ui/settlements/bg_houses_01_right";

@@ -5,11 +5,11 @@ this.sickness_situation <- this.inherit("scripts/entity/world/settlements/situat
 		this.situation.create();
 		this.m.ID = "situation.sickness";
 		this.m.Name = "疾病";
-		this.m.Description = "一场疾病使这个定居点的许多人丧命。现有的新兵更少，食物和医疗用品也很稀缺。";
+		this.m.Description = "疫病使这里许多居民病倒了。可招募的人手减少，食物和医疗用品也很紧缺。";
 		this.m.Icon = "ui/settlement_status/settlement_effect_23.png";
 		this.m.Rumors = [
-			"不要靠近 %settlement%！一场疾病袭击了那个贫穷的小镇，那里的人们像苍蝇一样死去…",
-			"我们有一些人从 %settlement% 来，但不得不把他们送到大门口。每个人都知道一种残酷的恶疾正在那个被诅咒的城镇蔓延。",
+			"可别靠近%settlement%！那座倒霉的小镇闹了疫病，人正一批批地死去……",
+			"前阵子有些人从%settlement%来到我们这儿，我们只好在城门口把他们打发走。谁都知道那座倒霉的镇子正在闹恶疫。",
 			"喜欢我的草药项链吗？它保护我免受最严重的恶疾的侵袭。你最好也买一个，如果你打算去 %settlement%。"
 		];
 		this.m.IsStacking = false;

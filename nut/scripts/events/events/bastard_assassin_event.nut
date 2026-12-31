@@ -354,7 +354,7 @@ this.bastard_assassin_event <- this.inherit("scripts/events/event", {
 
 					if (this.Math.rand(1, 100) <= 50)
 					{
-						bro.improveMood(0.5, "你为了别人冒着生命危险");
+						bro.improveMood(0.5, "你为队员们冒了生命危险");
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{

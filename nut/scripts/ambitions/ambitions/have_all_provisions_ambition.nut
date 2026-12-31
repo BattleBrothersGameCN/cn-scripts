@@ -9,7 +9,7 @@ this.have_all_provisions_ambition <- this.inherit("scripts/ambitions/ambition", 
 		this.m.RewardTooltip = "能大大改善你手下的情绪。";
 		this.m.UIText = "拥有每种类型的食物";
 		this.m.TooltipText = "获得每种类型的食物，举办一场盛宴。";
-		this.m.SuccessText = "[img]gfx/ui/events/event_61.png[/img]花大力气奔走在粮商与农夫之间，你收集到了整日山珍海味的贵族也会注目的食物。眼见储藏室被堆得满满当当，你随即为%companyname%举办了一场盛宴，请兄弟们吃个够。你的兄弟们立即投入‘战斗’。礼仪里缺了的就在饭量里补上。%randombrother%利用这个机会分享他对肉类的知识%SPEECH_ON%这只野兽死的时候心里充满了喜悦，这就是为什么它如此嫩滑。%SPEECH_OFF%%strongest_brother%打了个雷鸣般的嗝，引来了他战友们的钦佩。%SPEECH_ON%这么说挺不好意思的，但我接下来只能喝水顺气，喝不下再多酒了。%SPEECH_OFF%在这之后，说话的声音少了许多，但油腻的胡子和饱满的肚子保证了他们会在下次跟你见面时心情愉快。";
+		this.m.SuccessText = "[img]gfx/ui/events/event_61.png[/img]花大力气奔走在粮商与农夫之间，你收集到了整日山珍海味的贵族也会注目的食物。眼见储藏室被堆得满满当当，你随即为%companyname%举办了一场盛宴，请兄弟们吃个够。你的兄弟们立即投入‘战斗’。礼仪里缺了的就在饭量里补上。%randombrother%利用这个机会分享他对肉类的心得：%SPEECH_ON%这只野兽死的时候心里充满了喜悦，这就是为什么它如此嫩滑。%SPEECH_OFF%%strongest_brother%打了个雷鸣般的嗝，引来了他战友们的钦佩。%SPEECH_ON%这么说挺不好意思的，但我接下来只能喝水顺气，喝不下再多酒了。%SPEECH_OFF%在这之后，说话的声音少了许多，但油腻的胡子和饱满的肚子保证了下次遭遇敌人时兄弟们能士气高昂。";
 		this.m.SuccessButtonText = "这是你们应得的。";
 	}
 
@@ -186,7 +186,7 @@ this.have_all_provisions_ambition <- this.inherit("scripts/ambitions/ambition", 
 
 			if (!rice)
 			{
-				ret = ret + "- 大米";
+				ret = ret + "\n- 大米";
 			}
 
 			if (!dried_lamb)

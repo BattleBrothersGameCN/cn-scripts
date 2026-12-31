@@ -5,12 +5,12 @@ this.arena_tournament_situation <- this.inherit("scripts/entity/world/settlement
 		this.situation.create();
 		this.m.ID = "situation.arena_tournament";
 		this.m.Name = "锦标赛";
-		this.m.Description = "一场大型比赛将在竞技场举行。进入它赢得非凡的奖品！";
+		this.m.Description = "竞技场即将举办一场大型锦标赛。快来参赛，赢取丰厚奖品！";
 		this.m.Icon = "ui/settlement_status/settlement_effect_45.png";
 		this.m.Rumors = [
-			"你看起来像个能干的战士。%settlement% 的竞技场正在举办一场比赛，你肯定还可以进入！",
-			"喝了这杯酒，我就直奔 %settlement% 去看伟大的竞技场比赛！全年最佳娱乐节目！",
-			"我听说今年 %settlement% 竞技场比赛奖励更加丰厚了！"
+			"你看着挺能打的。%settlement%的竞技场正在办锦标赛，你现在去肯定还赶得上报名！",
+			"喝完这杯，我就直奔%settlement%看竞技场锦标赛去！一年到头就数这场最过瘾！",
+			"听说今年%settlement%竞技场锦标赛的冠军奖品比往年还要丰厚！"
 		];
 		this.m.IsStacking = false;
 		this.m.ValidDays = 5;

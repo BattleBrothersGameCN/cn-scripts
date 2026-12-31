@@ -46,8 +46,8 @@ this.small_steppe_village <- this.inherit("scripts/entity/world/settlement", {
 			"vagabond_background",
 			"poacher_background"
 		];
-		this.m.UIDescription = "草原上的一个小村庄，主要靠适度的贸易生活";
-		this.m.Description = "草原上的一个小村庄，主要靠适度的贸易生活.";
+		this.m.UIDescription = "草原上的一座小村庄，村民主要靠做些小买卖为生";
+		this.m.Description = "草原上的一座小村庄，村民主要靠做些小买卖为生。";
 		this.m.UIBackgroundCenter = "ui/settlements/townhall_01";
 		this.m.UIBackgroundLeft = "ui/settlements/bg_houses_01_left";
 		this.m.UIBackgroundRight = "ui/settlements/bg_houses_01_right";

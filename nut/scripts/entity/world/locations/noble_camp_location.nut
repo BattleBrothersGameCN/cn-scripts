@@ -2,7 +2,7 @@ this.noble_camp_location <- this.inherit("scripts/entity/world/location", {
 	m = {},
 	function getDescription()
 	{
-		return "一片帐篷的海洋，承载着一个贵族家族的军队。";
+		return "连绵成海的帐篷里驻扎着一支贵族家族的军队。";
 	}
 
 	function create()

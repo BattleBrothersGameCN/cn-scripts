@@ -57,7 +57,7 @@ this.raze_attached_location_contract <- this.inherit("scripts/contracts/contract
 			function start()
 			{
 				this.Contract.m.BulletpointsObjectives = [
-					"夷平" + this.Flags.get("DestinationName") + "附近" + this.Flags.get("SettlementName")
+					"夷平" + this.Flags.get("DestinationName") + "，位置靠近" + this.Flags.get("SettlementName")
 				];
 
 				if (this.Math.rand(1, 100) <= this.Const.Contracts.Settings.IntroChance)

@@ -6,8 +6,8 @@ this.oath_of_honor_ambition <- this.inherit("scripts/ambitions/oaths/oath_ambiti
 		this.m.ID = "ambition.oath_of_honor";
 		this.m.Duration = 99999.0 * this.World.getTime().SecondsPerDay;
 		this.m.ButtonText = "作为战士，我们决不能忽视真正的荣誉。\n让我们立下荣誉誓言，与我们的对手短兵相接！";
-		this.m.TooltipText = "“当箭被拉上弦时，心境转变。当剑挥舞时，一切都如应当的位置那样。把弓箭的技艺放下，走向近战，相信你的钢铁所寻求的，必然会找到。”——年轻的安瑟姆";
-		this.m.SuccessText = "[img]gfx/ui/events/event_180.png[/img]无论弓手们想说什么，当事情到了这个地步，没有什么比面对面遇见一名男子，你们各自手持剑，交错的刀剑间，对视一眼，然后在战斗中找到短暂的喘息，直到无一幸存。即使在比赛中，巨大的事件也不是一些荒谬的事情，比如从头上把苹果射出去或者把鸟射下来。不，是骑士比武！军事战斗！这是由%companyname%进行的最伟大的荣誉。\n\n现在，该战团已经强大，准备接受它的下一个誓言！";
+		this.m.TooltipText = "“搭箭时心念百转，挥剑时一切各得其所。放下弓箭，投身近战，相信你手中的剑必能击中它所追寻的目标。”——小安瑟姆";
+		this.m.SuccessText = "[img]gfx/ui/events/event_180.png[/img]任凭弓手们怎么说，最荣耀的事莫过于和对手持剑相向，隔着交错的剑锋四目相对，趁着兵刃相抵的片刻喘口气，然后便有一人命丧黄泉。即使在比武大会上，压轴好戏也绝非射落头顶的苹果或天上的飞鸟之类的滑稽把戏。是马上骑枪比武！是近身搏杀！战场上至高的荣耀，当由最出色的战团%companyname%来争取。\n\n现在，该战团已经强大，准备接受它的下一个誓言！";
 		this.m.SuccessButtonText = "{为了小安瑟姆！ | 执誓者万岁！ | 给渡誓者以死亡！}";
 		this.m.OathName = "荣誉誓言";
 		this.m.OathBoonText = "你的人将以自信士气开始战斗。";

@@ -68,8 +68,8 @@ this.medium_steppe_village <- this.inherit("scripts/entity/world/settlement", {
 			]);
 		}
 
-		this.m.UIDescription = "在大草原上建立的繁荣的定居点";
-		this.m.Description = "被草原上干燥平坦的土地包围的已建立的定居点。";
+		this.m.UIDescription = "一座在草原上扎根已久、兴旺繁荣的定居点";
+		this.m.Description = "这座定居点已在此扎根多年，四周尽是干燥平坦的草原。";
 		this.m.UIBackgroundCenter = "ui/settlements/townhall_02";
 		this.m.UIBackgroundLeft = "ui/settlements/bg_houses_02_left";
 		this.m.UIBackgroundRight = "ui/settlements/bg_houses_02_right";

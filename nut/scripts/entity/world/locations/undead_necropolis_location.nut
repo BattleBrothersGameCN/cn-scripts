@@ -5,7 +5,7 @@ this.undead_necropolis_location <- this.inherit("scripts/entity/world/location",
 	},
 	function getDescription()
 	{
-		return "这个地方曾经是一个繁荣的人类定居点，现在已经被污染，沦为废墟，变成了亡灵的墓地。 行尸走肉涌出，在周围的土地上传播恐惧和畏惧。";
+		return "这座曾经繁荣的人类定居点遭到亵渎，沦为废墟，如今已成了亡灵盘踞的墓城。成群的行尸从中涌出，让周边地区笼罩在恐惧之中。";
 	}
 
 	function setSprite( _s )

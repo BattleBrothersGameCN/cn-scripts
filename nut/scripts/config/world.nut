@@ -503,7 +503,7 @@ gt.Const.World.RoadBrushes <- {
 		}
 		else
 		{
-			this.logWarning("未定义道路笔刷（" + _d + ")!");
+			this.logWarning("未定义道路笔刷 (" + _d + ")!");
 			return "未定义的道路笔刷";
 		}
 	}

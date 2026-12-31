@@ -60,7 +60,7 @@ this.small_swamp_village <- this.inherit("scripts/entity/world/settlement", {
 			this.m.DraftList.push("beast_hunter_background");
 		}
 
-		this.m.UIDescription = "沼泽地区的小而粗糙的定居点";
+		this.m.UIDescription = "沼泽地里的一座简陋的小型定居点";
 		this.m.Description = "沼泽地区的一个小定居点。住在这里的人肯定知道什么是艰苦。";
 		this.m.UIBackgroundCenter = "ui/settlements/townhall_01";
 		this.m.UIBackgroundLeft = "ui/settlements/bg_houses_01_left";

@@ -9,8 +9,8 @@ this.contracts_ambition <- this.inherit("scripts/ambitions/ambition", {
 		this.m.Duration = 21.0 * this.World.getTime().SecondsPerDay;
 		this.m.ButtonText = "我们要把自己打造成一支可靠的佣兵团。\n让我们一次次接受考验，毋庸置疑地证明这一点！";
 		this.m.UIText = "完成更多合同";
-		this.m.TooltipText = "完成8份任何形式的合同，证明自己的可靠毋庸置疑。";
-		this.m.SuccessText = "[img]gfx/ui/events/event_62.png[/img]出发的时候，全世界都看到了你的本来面目：武装起来的野心。每个人都有一个梦想，大约一半的人梦里都有武器。如果你回过头好好审视过去的自己，你不特别，不杰出，甚至不是多么危险。但你做到了。你梦到了在你面前关上的门。试图讨价还价而失去的好买卖。口水，横飞四溅的口水。 这是一个寒冷的世界，而你敢于温暖自己。你成功了。\n\n你手头上的合同，地平线上的合同，他们都模糊在一起。一种胜利的文化已经开始席卷%companyname%，你有充分的理由为自己的指挥感到自豪。";
+		this.m.TooltipText = "再完成8份任意类型的合同，证明你们绝对值得信赖。";
+		this.m.SuccessText = "[img]gfx/ui/events/event_62.png[/img]出发的时候，全世界都看到了你的本来面目：武装起来的野心。人人都有梦想，其中差不多有一半人身上还带着家伙。如果你回过头好好审视过去的自己，你不特别，不杰出，甚至不是多么危险。可你熬过来了。你吃过闭门羹，讨价还价谈飞了好买卖，还挨过唾沫。好家伙，多少唾沫啊。这世道冷得要命，你偏要靠自己活出点热乎劲儿来。你做到了。\n\n刚完成的合同和即将到手的合同，一份接一份，几乎分不清了。%companyname%已经习惯了打胜仗，你有充分的理由为自己的指挥感到自豪。";
 		this.m.SuccessButtonText = "我们正为自己打响名号。";
 	}
 

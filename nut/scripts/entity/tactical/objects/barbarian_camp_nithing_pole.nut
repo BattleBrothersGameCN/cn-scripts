@@ -7,7 +7,7 @@ this.barbarian_camp_nithing_pole <- this.inherit("scripts/entity/tactical/entity
 
 	function getDescription()
 	{
-		return "一根插着切下来没多久的马头的长木棍，朝着敌人和诅咒的目标。";
+		return "一根长木杆，顶端插着刚砍下来的马头，正对着施咒者要诅咒的敌人。";
 	}
 
 	function setFlipped( _flip )

@@ -64,7 +64,7 @@ this.medium_tundra_village <- this.inherit("scripts/entity/world/settlement", {
 			"wildman_background"
 		];
 		this.m.UIDescription = "一座建立在崎岖苔原上的古老村庄";
-		this.m.Description = "一座建立在崎岖苔原上的古老村庄，附近的河流在此处会合。";
+		this.m.Description = "一座坐落在崎岖苔原上的老村庄，附近的人们常在这里会合。";
 		this.m.UIBackgroundCenter = "ui/settlements/townhall_02";
 		this.m.UIBackgroundLeft = "ui/settlements/bg_houses_02_left";
 		this.m.UIBackgroundRight = "ui/settlements/bg_houses_02_right";

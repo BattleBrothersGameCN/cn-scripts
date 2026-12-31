@@ -7,7 +7,7 @@ this.barbarian_camp_altar <- this.inherit("scripts/entity/tactical/entity", {
 
 	function getDescription()
 	{
-		return "一个石头祭坛。";
+		return "一座用于献祭的石坛。";
 	}
 
 	function onInit()

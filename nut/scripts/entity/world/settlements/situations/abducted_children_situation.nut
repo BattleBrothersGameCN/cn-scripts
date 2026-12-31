@@ -4,13 +4,13 @@ this.abducted_children_situation <- this.inherit("scripts/entity/world/settlemen
 	{
 		this.situation.create();
 		this.m.ID = "situation.abducted_children";
-		this.m.Name = "被拐卖儿童";
-		this.m.Description = "孩子们从这个定居点消失了。不信任和恐惧统治着街道，并慢慢毒害着社区。";
+		this.m.Name = "儿童遭拐";
+		this.m.Description = "这座定居点接连有孩子失踪。街头巷尾弥漫着猜疑与恐惧，邻里关系也在日渐恶化。";
 		this.m.Icon = "ui/settlement_status/settlement_effect_34.png";
 		this.m.Rumors = [
-			"有传言说，有传言说孩子们从 %settlement% 的婴儿床上消失得无影无踪。想象一下父母的恐惧…",
-			"我奶奶给我讲了一个故事，说女巫为了孩子的清白血液而拐走他们。现在在 %settlement%，孩子们像故事里那样失踪了。",
-			"永远不要和女巫做交易！%settlement% 的一个亲戚几年前做的，现在他的孩子失踪了"
+			"听说%settlement%有孩子躺在摇篮里，竟然凭空消失了。想想孩子的爹娘该有多害怕……",
+			"我奶奶以前讲过女巫拐走孩子、取他们纯洁鲜血的故事。如今%settlement%真有孩子失踪了，跟故事里一模一样。",
+			"千万别和女巫做交易！我有个亲戚住在%settlement%，几年前就和女巫做过一笔交易。现在他家孩子失踪了。"
 		];
 	}
 

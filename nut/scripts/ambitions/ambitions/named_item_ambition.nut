@@ -5,7 +5,7 @@ this.named_item_ambition <- this.inherit("scripts/ambitions/ambition", {
 		this.ambition.create();
 		this.m.ID = "ambition.named_item";
 		this.m.Duration = 21.0 * this.World.getTime().SecondsPerDay;
-		this.m.ButtonText = "受人尊敬的战团会因其装备而得到认可。我们应该去获\n取一件著名武器、盾牌、盔甲或头盔，提高我们的名望。";
+		this.m.ButtonText = "看装备就知道一支战团值不值得尊敬。咱们去\n弄件著名武器、盾牌、盔甲或头盔，提高战团的名望！";
 		this.m.RewardTooltip = "成功时额外获得150名望。";
 		this.m.UIText = "至少拥有 1 件著名装备";
 		this.m.TooltipText = "至少拥有 1 件著名装备－武器、盾牌、盔甲或头盔。在酒馆里打探谣言，搜罗著名物品的消息，在大城市和城堡的专门商店购买它们，或者是自己探索，攻陷废墟和营地。距离文明越远，发现稀有物品的几率越高。";

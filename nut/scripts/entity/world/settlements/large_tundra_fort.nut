@@ -87,7 +87,7 @@ this.large_tundra_fort <- this.inherit("scripts/entity/world/settlement", {
 		}
 
 		this.m.UIDescription = "高高耸立在周围苔原上的大城堡";
-		this.m.Description = "一个高耸于周围冻原的大堡垒，巩固了大片开阔地区的安全。许多人来到这里补给、修理并休息，以便再次出发。";
+		this.m.Description = "这座大城堡高踞苔原之上，护卫着周围开阔辽远的土地。许多人会在此补给、修理装备，歇够了再上路。";
 		this.m.UIBackgroundCenter = "ui/settlements/stronghold_03";
 		this.m.UIBackgroundLeft = "ui/settlements/bg_houses_03_left";
 		this.m.UIBackgroundRight = "ui/settlements/bg_houses_03_right";

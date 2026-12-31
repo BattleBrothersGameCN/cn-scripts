@@ -82,7 +82,7 @@ this.large_lumber_village <- this.inherit("scripts/entity/world/settlement", {
 		}
 
 		this.m.UIDescription = "以珍贵的木材和鹿肉为主要产品的繁荣城市";
-		this.m.Description = "一座繁荣的城市，靠近森林，其主要产品是有价值的木材和鹿肉。";
+		this.m.Description = "一座靠近森林的繁荣城市，盛产名贵木材和鹿肉。";
 		this.m.UIBackgroundCenter = "ui/settlements/townhall_03";
 		this.m.UIBackgroundLeft = "ui/settlements/bg_houses_03_left";
 		this.m.UIBackgroundRight = "ui/settlements/bg_houses_03_right";

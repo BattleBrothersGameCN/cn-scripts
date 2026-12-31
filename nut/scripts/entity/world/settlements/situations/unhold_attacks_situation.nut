@@ -5,12 +5,12 @@ this.unhold_attacks_situation <- this.inherit("scripts/entity/world/settlements/
 		this.situation.create();
 		this.m.ID = "situation.unhold_attacks";
 		this.m.Name = "巨魔攻击";
-		this.m.Description = "大量的巨魔在该地区被看到和听到。镇上的居民害怕离开定居点附近。";
+		this.m.Description = "这一带有人见过体形巨大的巨魔，也有人听到过它们的动静。镇上的人都不敢离定居点太远。";
 		this.m.Icon = "ui/settlement_status/settlement_effect_26.png";
 		this.m.Rumors = [
-			"一位旅行商人告诉我，从 %settlement% 来的路上有巨大的脚印。当然他妈的不想见到那些野兽留下的东西！",
+			"有个行商告诉我，从%settlement%过来的路边有些巨大的脚印。我可他娘的一点也不想碰上留下那些脚印的野兽！",
 			"前几天我在 %settlement% 时，一群猎人失踪了。他们在追捕某种巨人…",
-			"有没有听说过巨魔？巨大的怪物把整个货车踩在脚下！我听目击者说那是在 %settlement%。"
+			"听说过巨魔吗？那种大怪物一脚就能踩扁整辆货车！听说最近有人在%settlement%附近见过它们。"
 		];
 		this.m.IsStacking = false;
 	}

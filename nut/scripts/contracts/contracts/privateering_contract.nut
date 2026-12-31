@@ -323,7 +323,7 @@ this.privateering_contract <- this.inherit("scripts/contracts/contract", {
 				{
 					if (obj != null && !obj.isNull() && obj.isActive())
 					{
-						this.Contract.m.BulletpointsObjectives.push("摧毁 " + obj.getName() + "附近" + obj.getSettlement().getName());
+						this.Contract.m.BulletpointsObjectives.push("摧毁 " + obj.getName() + "，位置靠近" + obj.getSettlement().getName());
 						obj.getSprite("selection").Visible = true;
 						obj.setAttackable(true);
 						obj.setOnCombatWithPlayerCallback(this.onCombatWithLocation.bindenv(this));

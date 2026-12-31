@@ -5,11 +5,11 @@ this.warehouse_burned_down_situation <- this.inherit("scripts/entity/world/settl
 		this.situation.create();
 		this.m.ID = "situation.warehouse_burned_down";
 		this.m.Name = "仓库烧毁";
-		this.m.Description = "最近仓库发生的火灾造成了严重的损失。火灾中幸存下来的现在以高价出售。";
+		this.m.Description = "最近仓库发生的火灾造成了严重的损失。幸免于火灾的货物如今都卖出了高价。";
 		this.m.Icon = "ui/settlement_status/settlement_effect_21.png";
 		this.m.Rumors = [
 			"昨晚看见地平线上的烟了吗？他们说是 %settlement% 的一个大仓库被烧成了平地。",
-			"我听说在 %settlement% 点燃仓库的纵火犯被抓住了。现在就把他吊死在树上，但他们要花很长时间才能重新建起仓库。"
+			"听说在%settlement%纵火烧仓库的家伙被抓了，当场就被吊死在树上。可要重建仓库，花的时间就长多了。"
 		];
 		this.m.IsStacking = false;
 		this.m.ValidDays = 5;
