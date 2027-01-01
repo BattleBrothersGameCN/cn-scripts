@@ -151,7 +151,7 @@ this.graverobber_heist_event <- this.inherit("scripts/events/event", {
 			function start( _event )
 			{
 				this.Characters.push(_event.m.Graverobber.getImagePath());
-				_event.m.Graverobber.worsenMood(1.0, "禁止盗墓");
+				_event.m.Graverobber.worsenMood(1.0, "被禁止盗墓");
 				this.List.push({
 					id = 10,
 					icon = this.Const.MoodStateIcon[_event.m.Graverobber.getMoodState()],
@@ -162,7 +162,7 @@ this.graverobber_heist_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_33.png[/img]你和 %graverobber% 矮着身子从灌木丛中爬过，即使是在这伸手不见五指的黑夜里，只要不是瞎子也能一眼认出你俩没怀着什么好心思。 你们若无其事地溜进墓地，装作无意间撞进去的样子，好像这样别人就不会怀疑一会要被挖开的坟墓是你们这两个外地佬干的似的。\n\n 墓地里立着一排排灰色石碑和没有面孔的大理石像，黑色的大铁门在夜风中吱吱作响。 到处是齐腰高的杂草，很明显，此地土壤肥沃无比。 野花和人们带来的花束散落得到处都是，亦有杂交品种。\n\n盗墓贼环视一周，狠狠地抿了抿嘴唇。 他把铲子的头踩进泥土里，双手叉腰。%SPEECH_ON%该死。%SPEECH_OFF%听出他语气不对劲，你问他咋了。 他张口说道。%SPEECH_ON%我想不起来他埋在哪了，是这个还是那个，也有可能是那边那个。%SPEECH_OFF%随着他的示意，你看向三座坟墓：其中一个是一块低矮的石头墓碑，风吹日晒已经变得十分光滑；其二是一圈哥特式的围栏，坟墓就被围在中间；第三个则是一座地下陵墓，大门紧闭。 盗墓贼看向你。%SPEECH_ON%咱们不能在这儿多待，你说挖哪个？%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_33.png[/img]你和 %graverobber% 矮着身子从灌木丛中爬过，即使是在这伸手不见五指的黑夜里，只要不是瞎子也能一眼认出你俩没怀着什么好心思。 你们若无其事地溜进墓地，装作无意间撞进去的样子，好像这样别人就不会怀疑一会要被挖开的坟墓是你们这两个外地佬干的似的。\n\n 墓地里立着一排排灰色石碑和没有面孔的大理石像，黑色的大铁门在夜风中吱吱作响。 到处是齐腰高的杂草，很明显，此地土壤肥沃无比。 野花和人们带来的花束散落得到处都是，亦有杂交品种。\n\n盗墓贼环视一周，狠狠地抿了抿嘴唇。 他把铲子的头踩进泥土里，双手叉腰。%SPEECH_ON%该死。%SPEECH_OFF%听出他语气不对劲，你问他咋了。 他啐了一口，说道。%SPEECH_ON%我想不起来他埋在哪了，是这个还是那个，也有可能是那边那个。%SPEECH_OFF%随着他的示意，你看向三座坟墓：其中一个是一块低矮的石头墓碑，风吹日晒已经变得十分光滑；其二是一圈哥特式的围栏，坟墓就被围在中间；第三个则是一座地下陵墓，大门紧闭。 盗墓贼看向你。%SPEECH_ON%咱们不能在这儿多待，你说挖哪个？%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -221,7 +221,7 @@ this.graverobber_heist_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "F",
-			Text = "[img]gfx/ui/events/event_33.png[/img]你和 %graverobber% 矮着身子从灌木丛中爬过，即使是在这伸手不见五指的黑夜里，只要不是瞎子也能一眼认出你俩没怀着什么好心思。 你们若无其事地溜进墓地，装作无意间撞进去的样子，好像这样别人就不会怀疑一会要被挖开的坟墓是你们这两个外地佬干的似的。\n\n 墓地里立着一排排灰色石碑和没有面孔的大理石像，黑色的大铁门在夜风中吱吱作响。 到处是齐腰高的杂草，很明显，此地土壤肥沃无比。 野花和人们带来的花束散落得到处都是，亦有杂交品种。\n\n盗墓贼环视一周，狠狠地抿了抿嘴唇。 他把铲子的头踩进泥土里，双手叉腰。%SPEECH_ON%该死。%SPEECH_OFF%听出他语气不对劲，你问他咋了。 他张口说道。%SPEECH_ON%我想不起来他埋在哪了，是这个还是那个，也有可能是那边那个。%SPEECH_OFF%随着他的示意，你看向三座坟墓：其中一个是一块低矮的石头墓碑，风吹日晒已经变得十分光滑；其二是一圈哥特式的围栏，坟墓就被围在中间；第三个则是一座地下陵墓，大门紧闭。 盗墓贼看向你。%SPEECH_ON%咱们不能在这儿多待，你说挖哪个？%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_33.png[/img]你和 %graverobber% 矮着身子从灌木丛中爬过，即使是在这伸手不见五指的黑夜里，只要不是瞎子也能一眼认出你俩没怀着什么好心思。 你们若无其事地溜进墓地，装作无意间撞进去的样子，好像这样别人就不会怀疑一会要被挖开的坟墓是你们这两个外地佬干的似的。\n\n 墓地里立着一排排灰色石碑和没有面孔的大理石像，黑色的大铁门在夜风中吱吱作响。 到处是齐腰高的杂草，很明显，此地土壤肥沃无比。 野花和人们带来的花束散落得到处都是，亦有杂交品种。\n\n盗墓贼环视一周，狠狠地抿了抿嘴唇。 他把铲子的头踩进泥土里，双手叉腰。%SPEECH_ON%该死。%SPEECH_OFF%听出他语气不对劲，你问他咋了。 他啐了一口，说道。%SPEECH_ON%我想不起来他埋在哪了，是这个还是那个，也有可能是那边那个。%SPEECH_OFF%随着他的示意，你看向三座坟墓：其中一个是一块低矮的石头墓碑，风吹日晒已经变得十分光滑；其二是一圈哥特式的围栏，坟墓就被围在中间；第三个则是一座地下陵墓，大门紧闭。 盗墓贼看向你。%SPEECH_ON%咱们不能在这儿多待，你说挖哪个？%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -286,7 +286,7 @@ this.graverobber_heist_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "H",
-			Text = "[img]gfx/ui/events/event_33.png[/img]你走进陵墓，疑神疑鬼的，就好像背后的门随时会自己关上，把你们永远关在里面。 棺椁被放置在一大块大理石地面上，四角摆着明亮的烛台。 外面一丝风也没有，但你却隐约听见若有若无的风声环绕着这间斗室。 摇摇头把恐惧驱散，你和 %graverobber% 推开棺材板，小心地不让它摔到地上，那样发出的巨响恐怕会惊醒大半个镇子。\n\n 在棺材里你看见一具穿着骑士装备的尸体：头盔，胸甲，身上盖着一面盾牌。 一把宝剑从喉咙到胯下，双手握在剑柄之上。 你看了 %graverobber% 一眼，后者耸肩。%SPEECH_ON%我猜这家伙生前是个骑士。%SPEECH_OFF%你点头。盗墓贼看看死人，又看看你。%SPEECH_ON%我猜…骑士大人用不上他生前的装备了…%SPEECH_OFF%你不准备空手而归，于是同意了他的看法。 %graverobber% 费尽力气想扒下骑士的装备，这死人却还挺难对付。 经过几分钟的苦战，你帮着摘下了那顶头盔。 一大束金发一下子露出来。%graverobber% 向后退了一步。%SPEECH_ON%是个女人！%SPEECH_OFF%突然，墓穴外传来说话声。 你抱起地上的东西，告诉盗墓贼赶紧跑。",
+			Text = "[img]gfx/ui/events/event_33.png[/img]你走进陵墓，疑神疑鬼的，就好像背后的门随时会自己关上，把你们永远关在里面。 棺椁被放置在一大块大理石地面上，四角摆着明亮的烛台。 外面一丝风也没有，但你却隐约听见若有若无的风声环绕着这间斗室。 摇摇头把恐惧驱散，你和 %graverobber% 推开棺材板，小心地不让它摔到地上，那样发出的巨响恐怕会惊醒大半个镇子。\n\n 在棺材里你看见一具穿着骑士装备的尸体：头盔，胸甲，身上盖着一面盾牌。 一把宝剑横在骑士身上，从喉咙一直延伸到胯下，骑士双手紧握剑柄。 你看了 %graverobber% 一眼，后者耸肩。%SPEECH_ON%我猜这家伙生前是个骑士。%SPEECH_OFF%你点头。盗墓贼看看死人，又看看你。%SPEECH_ON%我猜…骑士大人用不上他生前的装备了…%SPEECH_OFF%你不准备空手而归，于是同意了他的看法。 %graverobber% 费尽力气想扒下骑士的装备，这死人却还挺难对付。 经过几分钟的苦战，你帮着摘下了那顶头盔。 一大束金发一下子露出来。%graverobber% 向后退了一步。%SPEECH_ON%是个女人！%SPEECH_OFF%突然，墓穴外传来说话声。 你抱起地上的东西，告诉盗墓贼赶紧跑。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -337,7 +337,7 @@ this.graverobber_heist_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "I",
-			Text = "[img]gfx/ui/events/event_33.png[/img]你刚拿起铲子，突然有人朝你大吼。%SPEECH_ON%你们到底在干什么？%SPEECH_OFF%你回头一看，有个人提着灯走过来。 他把提灯举起来，铁链左摇右摆嘎吱作响。%SPEECH_ON%我猜你们是一帮盗墓贼。%SPEECH_OFF%%graverobber% 从腰带上拽出一把小刀。 巡逻者则从腰带上拽出一个硕大的铜铃，一面反射着烛火，一面反射着月光。%SPEECH_ON%尽管来对付我吧，不过在那之前我准能把这铃铛摇个够。接下来你们听到的，可就是自己的丧钟了。%SPEECH_OFF%你拽住 %graverobber% 的领子叫他快跑。 没必要自找麻烦。 在你俩撒腿狂奔之际，看守朝你大吼。%SPEECH_ON%我记住你们的长相了！ 就像挨过踢的狗认得踢它的靴子，我会记住你们的脸！%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_33.png[/img]你刚拿起铲子，突然有人朝你大吼。%SPEECH_ON%你们到底在干什么？%SPEECH_OFF%你回头一看，有个人正点亮一盏提灯。 他把灯举起来，提手左摇右摆，嘎吱作响。%SPEECH_ON%我猜你们是一帮盗墓贼。%SPEECH_OFF%%graverobber% 从腰带上拽出一把小刀。 巡逻者则从腰带上拽出一个硕大的铜铃，一面反射着烛火，一面反射着月光。%SPEECH_ON%尽管来对付我吧，不过在那之前我准能把这铃铛摇个够。接下来你们听到的，可就是自己的丧钟了。%SPEECH_OFF%你拽住 %graverobber% 的领子叫他快跑。 没必要自找麻烦。 在你俩撒腿狂奔之际，看守朝你大吼。%SPEECH_ON%我记住你们的长相了！ 就像挨过踢的狗认得踢它的靴子，我会记住你们的脸！%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],

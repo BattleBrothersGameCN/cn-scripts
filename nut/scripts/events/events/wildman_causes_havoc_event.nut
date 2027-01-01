@@ -11,7 +11,7 @@ this.wildman_causes_havoc_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 50.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "%townImage%文明社会可不适合 %wildman% 这样的野人，他很快就证明了这一点。\n\n显然，那该死的乡巴佬在商店里发疯了，他把整个地方弄得乱七八糟。 据说，他只是走进来，开始拿东西，却不太了解购买商品的社会规矩。 店主拿着扫帚追赶他，想把他赶出商店。 野人把扫帚当成了怪物，这下彻底发了疯。 从报告来看，当时相当混乱，包括野人把屎扔得满天飞。\n\n现在店主当着你的面要求赔偿所造成的损失。 很明显，他想要 %compensation% 克朗的赔偿。 在他身后，有几个城镇的民兵站在那里，个个眼里闪着警觉的光芒。",
+			Text = "%townImage%文明社会可不适合 %wildman% 这样的野人，他很快就证明了这一点。\n\n显然，那该死的乡巴佬在商店里发疯了，他把整个地方弄得乱七八糟。 据说，他只是走进来，开始拿东西，却不太懂拿了货物要付钱的规矩。 店主拿着扫帚追赶他，想把他赶出商店。 野人把扫帚当成了怪物，这下彻底发了疯。 从报告来看，当时相当混乱，包括野人把屎扔得满天飞。\n\n现在店主当着你的面要求赔偿所造成的损失。 很明显，他想要 %compensation% 克朗的赔偿。 在他身后，有几个城镇的民兵站在那里，个个眼里闪着警觉的光芒。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -66,7 +66,7 @@ this.wildman_causes_havoc_event <- this.inherit("scripts/events/event", {
 			function start( _event )
 			{
 				this.Characters.push(_event.m.Wildman.getImagePath());
-				this.World.FactionManager.getFaction(_event.m.Town.getFactions()[0]).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractFail, "你拒绝支付由你的一个战士造成的损害赔偿款。");
+				this.World.FactionManager.getFaction(_event.m.Town.getFactions()[0]).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractFail, "你拒绝赔偿一名手下造成的损失");
 			}
 
 		});
@@ -129,7 +129,7 @@ this.wildman_causes_havoc_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/asset_daily_money.png",
-					text = _event.m.Wildman.getName() + "现在的日薪为[color=" + this.Const.UI.Color.NegativeEventValue + "]" + _event.m.Wildman.getDailyCost() + "[/color] 克朗每天"
+					text = _event.m.Wildman.getName() + "现在的日薪为[color=" + this.Const.UI.Color.NegativeEventValue + "]" + _event.m.Wildman.getDailyCost() + "[/color] 克朗"
 				});
 				_event.m.Wildman.worsenMood(2.0, "减薪了");
 

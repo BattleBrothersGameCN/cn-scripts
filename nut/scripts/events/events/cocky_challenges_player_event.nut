@@ -121,7 +121,7 @@ this.cocky_challenges_player_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "情况变得很好了，不是么？",
+					Text = "刚才进行得挺顺利，不是么？",
 					function getResult( _event )
 					{
 						return 0;

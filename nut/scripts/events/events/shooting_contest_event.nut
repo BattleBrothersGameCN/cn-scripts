@@ -16,7 +16,7 @@ this.shooting_contest_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "好吧，很好。",
+					Text = "好吧，随你们。",
 					function getResult( _event )
 					{
 						return this.Math.rand(1, 100) <= 50 ? "B" : "C";

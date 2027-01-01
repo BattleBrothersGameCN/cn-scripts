@@ -30,7 +30,7 @@ this.civilwar_treasurer_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "你们两个都给我让开。 这些粮食归我了！",
+					Text = "你们两个都给我让开。这些粮食归我们了！",
 					function getResult( _event )
 					{
 						return "D";
@@ -46,7 +46,7 @@ this.civilwar_treasurer_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_72.png[/img]虽然道德在战争中没有什么用，但你认为这个贫穷的农夫并没有做错什么。 你抓住司库的衬衫，把他按在农舍的墙上。 他的眼睛睁得大大的，好像你刚刚刺破了某种不可战胜的面纱。%SPEECH_ON%你知道你在做什么吗？%SPEECH_OFF%你松开了手，因为此人虽非不可战胜，背后却有惹不起的人撑腰。%SPEECH_ON%告诉你的人，这个农夫已经没有什么可给的了。 这个季节庄稼欠收，知道吗？%SPEECH_OFF%你把一只手放在剑柄上。 男人瞥了它一眼，然后迅速点头。%SPEECH_ON%我会的，我照做！%SPEECH_OFF%农夫从心底感谢你，还从粮仓底下挤出几袋谷物当作谢礼。",
+			Text = "[img]gfx/ui/events/event_72.png[/img]虽然道德在战争中没有什么用，但你认为这个贫穷的农夫并没有做错什么。 你抓住司库的衬衫，把他按在农舍的墙上。 他的眼睛睁得大大的，好像你刚刚刺破了某种不可战胜的面纱。%SPEECH_ON%你知道你在做什么吗？%SPEECH_OFF%你松开了手，因为此人虽非不可战胜，背后却有惹不起的人撑腰。%SPEECH_ON%告诉你的人，这个农夫已经没有什么可给的了。 这个季节庄稼歉收，知道吗？%SPEECH_OFF%你把一只手放在剑柄上。 男人瞥了它一眼，然后迅速点头。%SPEECH_ON%我会的，我照做！%SPEECH_OFF%农夫从心底感谢你，还从粮仓底下挤出几袋谷物当作谢礼。",
 			Banner = "",
 			Characters = [],
 			List = [],

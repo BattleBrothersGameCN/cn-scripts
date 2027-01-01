@@ -10,7 +10,7 @@ this.minstrel_regals_refugee_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 50.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_26.png[/img] 战团围火而坐，吟游诗人 %minstrel% 注意到难民 %refugee% 独自坐着，神情肃穆。 不一会儿，这位吟游诗人就站起来，站在树桩上，张开双臂。%SPEECH_ON%瞧啊，%refugee% 的镇子很小，地方古朴别致，那里的食物，好吧，只能说……一般般。 可嘿！那里的人却了不起！ 因为现在就有他们的亲人和我们一起并肩作战，世间渴求他的灵魂，死神在他身后虎视眈眈，但是他还是在这里和我们一起，而我们能献给他的唯有感谢——还有克朗！这就是请他陪伴我们的代价，我们心甘情愿。%SPEECH_OFF%这位吟游诗人坐下来向难民鞠躬。 %companyname% 的人都站了起来并且欢呼，给 %refugee%的脸上带来了难得的微笑。",
+			Text = "[img]gfx/ui/events/event_26.png[/img] 战团围火而坐，吟游诗人 %minstrel% 注意到难民 %refugee% 独自坐着，神情肃穆。 不一会儿，这位吟游诗人就站起来，站在树桩上，张开双臂。%SPEECH_ON%瞧啊，%refugee% 的镇子很小，地方古朴别致，那里的食物，好吧，只能说……一般般。 可嘿！那里的人却了不起！ 因为那座镇子里的人，如今就有一个坐在我们当中，世间渴求他的灵魂，死神在他身后虎视眈眈，但是他还是在这里和我们一起，而我们能献给他的唯有感谢——还有克朗！这就是请他陪伴我们的代价，我们心甘情愿。%SPEECH_OFF%这位吟游诗人坐下来向难民鞠躬。 %companyname% 的人都站了起来并且欢呼，给 %refugee%的脸上带来了难得的微笑。",
 			Image = "",
 			List = [],
 			Characters = [],

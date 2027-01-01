@@ -360,7 +360,7 @@ this.location <- this.inherit("scripts/entity/world/world_entity", {
 
 		if (this.m.Troops.len() == 0)
 		{
-			this.logWarning("地点丧失战斗力 ，生成列表中没有守军！");
+			this.logWarning("地点丧失战斗力，生成列表中没有守军！");
 			this.onCombatLost();
 		}
 	}

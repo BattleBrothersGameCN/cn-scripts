@@ -16,7 +16,7 @@ this.slave_revolt_situation <- this.inherit("scripts/entity/world/settlements/si
 
 	function getAddedString( _s )
 	{
-		return _s + "有一个" + this.m.Name;
+		return _s + "爆发了" + this.m.Name;
 	}
 
 	function getRemovedString( _s )

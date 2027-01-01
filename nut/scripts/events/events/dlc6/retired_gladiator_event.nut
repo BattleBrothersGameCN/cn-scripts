@@ -40,7 +40,7 @@ this.retired_gladiator_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_163.png[/img]{你告诉他可以来 %companyname%。他笑道。%SPEECH_ON%战斗的年华对我而言已经是过去了。 我打算按成本价卖掉这副盔甲，然后永远离开这座城。%SPEECH_OFF%他把盔甲转向前。%SPEECH_ON%你没法在任何地方找到这样的装备。 我只要1000克朗，这样一副角斗士甲胄，你在什么普通铁匠铺可找不到这样的。%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_163.png[/img]{你告诉他可以来 %companyname%。他笑道。%SPEECH_ON%战斗的年华对我而言已经是过去了。 我打算按成本价卖掉这副盔甲，然后永远离开这座城。%SPEECH_OFF%他把盔甲转向前。%SPEECH_ON%你没法在任何地方找到这样的装备。 我只要1000克朗，这样一副角斗士甲胄，在普通铁匠铺可很难找到。%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -80,7 +80,7 @@ this.retired_gladiator_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "BuyArmor",
-			Text = "[img]gfx/ui/events/event_163.png[/img]{你把钱交给他，然后他把盔甲交给你。 他掂量着装着克朗的钱袋。%SPEECH_ON%我想这些足够我度过退休生活了。 武器最好留着。 这片土地可不是特别安全，一个像我一样危险的老人也可能需要点保护。%SPEECH_OFF%他说的没错。 你祝他好运并把盔甲放进了仓库。}",
+			Text = "[img]gfx/ui/events/event_163.png[/img]{你把钱交给他，然后他把盔甲交给你。 他掂量着装着克朗的钱袋。%SPEECH_ON%我想这些足够我度过退休生活了。 武器最好留着。 这片土地可不是特别安全，一个像我一样危险的老人也可能需要点保护。%SPEECH_OFF%他说得没错。 你祝他好运并把盔甲放进了仓库。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -116,7 +116,7 @@ this.retired_gladiator_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Gladiator",
-			Text = "[img]gfx/ui/events/event_163.png[/img]{%gladiator% 笑了笑。%SPEECH_ON%朋友，我曾经是个角斗士。 跟我们来吧，把整个世界当做你的角斗场。 我知道你还手痒，心底那股冲动还在。把它找回来。那杀敌的快感。 那胜利的力量。 跟我们这群战场兄弟分享吧。%SPEECH_OFF%年老的角斗士看着他的装备。 他的倒影也看向他，尽管布满尘土还有坑洼。他点头。%SPEECH_ON%你说的对。以镀金者之名我刚才都在想什么？ 老子穷得要死，受尽欺凌，窝了一肚子火，已经够久了。 如果你的战团愿意接受我，那么我这辈子怎么活，就要怎么死——杀到最后一刻！%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_163.png[/img]{%gladiator% 笑了笑。%SPEECH_ON%朋友，我曾经是个角斗士。 跟我们来吧，把整个世界当做你的角斗场。 我知道你还手痒，心底那股冲动还在。把它找回来。那杀敌的快感。 那胜利的力量。 跟我们这群战场兄弟分享吧。%SPEECH_OFF%年老的角斗士看着他的装备。 他的倒影也看向他，只是被污垢和凹痕弄得模糊扭曲。他点头。%SPEECH_ON%你说得对。以镀金者之名我刚才都在想什么？ 老子穷得要死，受尽欺凌，窝了一肚子火，已经够久了。 如果你的战团愿意接受我，那么我这辈子怎么活，就要怎么死——杀到最后一刻！%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],

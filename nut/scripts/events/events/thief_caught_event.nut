@@ -183,7 +183,7 @@ this.thief_caught_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "好吧，好的，你当然可以加入我们。",
+					Text = "好吧，那你干脆加入我们吧。",
 					function getResult( _event )
 					{
 						this.World.getPlayerRoster().add(_event.m.Dude);

@@ -27,7 +27,7 @@ this.anatomist_demonology_book_event <- this.inherit("scripts/events/event", {
 			{
 				this.Characters.push(_event.m.Anatomist.getImagePath());
 				_event.m.Anatomist.worsenMood(0.5, "浪费时间读了一本假冒的恶魔学书");
-				_event.m.Anatomist.improveMood(1.0, "你帮助他意识到他的恶魔学著作是个骗局。");
+				_event.m.Anatomist.improveMood(1.0, "你帮助他意识到他买的那本恶魔学书是个骗局。");
 
 				if (_event.m.Anatomist.getMoodState() > this.Const.MoodState.Neutral)
 				{

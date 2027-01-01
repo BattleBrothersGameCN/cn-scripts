@@ -54,7 +54,7 @@ this.kraken_ensnare_effect <- this.inherit("scripts/skills/skill", {
 			{
 				id = 2,
 				type = "description",
-				text = this.m.Mode == 0 ? this.getDescription() : "该角色被一条巨大的触须缠住，正被一步步拖向一张足以将他整个吞下的血盆大口。触须越缠越紧，仿佛要将人勒断。受害者每回合失去[color=" + this.Const.UI.Color.NegativeValue + "]10[/color] 点生命值"
+				text = this.m.Mode == 0 ? this.getDescription() : "该角色被一条巨大的触须缠住，正被一步步拖向一张足以将他整个吞下的血盆大口。触须越缠越紧，仿佛要将人勒断。受害者每回合失去[color=" + this.Const.UI.Color.NegativeValue + "]10[/color] 点生命值。"
 			},
 			{
 				id = 9,

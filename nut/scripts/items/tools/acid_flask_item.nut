@@ -72,7 +72,7 @@ this.acid_flask_item <- this.inherit("scripts/items/weapons/weapon", {
 			id = 4,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "每回合削减目标护甲的 [color=" + this.Const.UI.Color.DamageValue + "]20%[/color] ，持续3回合。"
+			text = "每回合削减目标护甲的 [color=" + this.Const.UI.Color.DamageValue + "]20%[/color]，持续3回合。"
 		});
 		result.push({
 			id = 5,

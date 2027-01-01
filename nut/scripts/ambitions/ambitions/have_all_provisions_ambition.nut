@@ -139,7 +139,7 @@ this.have_all_provisions_ambition <- this.inherit("scripts/ambitions/ambition", 
 
 		if (!ground_grains)
 		{
-			ret = ret + "\n- 谷物";
+			ret = ret + "\n- 谷粉";
 		}
 
 		if (!goat_cheese)

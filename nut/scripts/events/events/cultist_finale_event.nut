@@ -143,7 +143,7 @@ this.cultist_finale_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_33.png[/img]尽管你刚刚目睹了可怕的事情，你仍然决定 %sacrifice% 应该活下来。 正当你准备去告诉 %cultist% 这件事时，房间里一半的蜡烛突然熄灭了。 缕缕青烟袅袅而上，像一团扭曲的烟雾，你发誓你只在片刻之间，能看到一张棱角分明、怒火如焚的面容，转眼便消失不见了。 你会有这样一种感觉，%cultist% 早就已经知道你的选择了。 你呆在帐篷里，把倒下的蜡烛重新点上了。",
+			Text = "[img]gfx/ui/events/event_33.png[/img]尽管你刚刚目睹了可怕的事情，你仍然决定 %sacrifice% 应该活下来。 正当你准备去告诉 %cultist% 这件事时，房间里一半的蜡烛突然熄灭了。 缕缕青烟袅袅而上，像一团扭曲的烟雾，你发誓你只在片刻之间，能看到一张棱角分明、怒火如焚的面容，转眼便消失不见了。 你会有这样一种感觉，%cultist% 早就已经知道你的选择了。 你待在帐篷里，把熄灭的蜡烛重新点上了。",
 			Image = "",
 			List = [],
 			Characters = [],

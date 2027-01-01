@@ -403,7 +403,7 @@ this.imprisoned_wildman_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "别管他们。",
+					Text = "别管它们。",
 					function getResult( _event )
 					{
 						return 0;

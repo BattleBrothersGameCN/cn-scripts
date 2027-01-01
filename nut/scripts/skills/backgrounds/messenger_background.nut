@@ -8,7 +8,7 @@ this.messenger_background <- this.inherit("scripts/skills/backgrounds/character_
 		this.m.Icon = "ui/backgrounds/background_46.png";
 		this.m.BackgroundDescription = "信使习惯习惯于漫长而劳累的旅行。";
 		this.m.GoodEnding = "战团里有个信使原本是件怪事，可等%name%证明自己是个杀敌的好手，也就不觉得奇怪了。据你所知，他依旧留在战团中，比起当信使跑腿，他更喜欢当佣兵行军。你并不怪他，跑腿的必须向他遇到的每位贵族屈膝，但在战团里，他偶有机会杀掉其中的一些混蛋。值了！";
-		this.m.BadEnding = "信使%name%离开了%companyname%，重拾为封建领主传递信函的差事。你曾尝试找到他去了哪里，最终找到了他 —— 或者说是他的遗骸。不幸的是，“不斩来使”在这片四分五裂的土地上并不被人们遵循。";
+		this.m.BadEnding = "信使%name%离开了%companyname%，重拾为封建领主传递信函的差事。你曾四处打听他的下落，最终找到了他 —— 或者说是他的遗骸。不幸的是，“不斩来使”在这片四分五裂的土地上并不被人们遵循。";
 		this.m.HiringCost = 60;
 		this.m.DailyCost = 6;
 		this.m.Excluded = [

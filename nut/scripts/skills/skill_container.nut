@@ -530,7 +530,7 @@ this.skill_container <- {
 	function print()
 	{
 		this.logDebug("##############################################");
-		this.logDebug("# 显示的技能 " + this.getActor().getName());
+		this.logDebug("# 显示技能，所属角色为 " + this.getActor().getName());
 
 		foreach( i, skill in this.m.Skills )
 		{

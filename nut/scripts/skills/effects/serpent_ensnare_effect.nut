@@ -15,7 +15,7 @@ this.serpent_ensnare_effect <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.ID = "effects.serpent_ensnare";
 		this.m.Name = "被缠住";
-		this.m.Description = "该角色被一条大蛇缠住了。蛇身越收越紧，几乎要把他勒断。受害者每回合失去[color=" + this.Const.UI.Color.NegativeValue + "]10[/color] 点生命值";
+		this.m.Description = "该角色被一条大蛇缠住了。蛇身越收越紧，几乎要把他勒断。受害者每回合失去[color=" + this.Const.UI.Color.NegativeValue + "]10[/color] 点生命值。";
 		this.m.Icon = "skills/status_effect_113.png";
 		this.m.IconMini = "status_effect_113_mini";
 		this.m.Overlay = "status_effect_113";

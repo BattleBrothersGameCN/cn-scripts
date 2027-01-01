@@ -90,7 +90,7 @@ this.cultist_vs_old_gods_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_03.png[/img] 照目前的情况看，你几乎没有多余的人可用。 就在他们准备挥拳相向的时候，你走入这两个人之间，结束了他们的争吵。 你告诉 %oldgods% 他不该跟人一般见识，对 %cultist% 什么都没有说，因为邪教徒几乎被一阵阵的笑声击倒。 他指着我们，疯狂地笑着。%SPEECH_ON%光明来了，但黑暗正耐心等待。 达库尔在等着你们所有人。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_03.png[/img] 照目前的情况看，你几乎没有多余的人可用。 就在他们准备挥拳相向的时候，你走入这两个人之间，结束了他们的争吵。 你告诉 %oldgods% 他不该跟人一般见识，对 %cultist% 什么都没有说，因为邪教徒几乎被一阵阵的笑声击倒。 他伸手一指，咧嘴狂笑。%SPEECH_ON%光明来了，但黑暗正耐心等待。 达库尔在等着你们所有人。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],

@@ -170,7 +170,7 @@ this.anatomist_helps_blighted_guy_1_event <- this.inherit("scripts/events/event"
 			Characters = [],
 			Options = [
 				{
-					Text = "祝你好运。",
+					Text = "也祝你好运。",
 					function getResult( _event )
 					{
 						return 0;

@@ -17,12 +17,12 @@ this.preparing_feast_situation <- this.inherit("scripts/entity/world/settlements
 
 	function getAddedString( _s )
 	{
-		return _s + "现在有" + this.m.Name;
+		return _s + "现在正在" + this.m.Name;
 	}
 
 	function getRemovedString( _s )
 	{
-		return _s + "不再有" + this.m.Name;
+		return _s + "不再" + this.m.Name;
 	}
 
 	function onAdded( _settlement )

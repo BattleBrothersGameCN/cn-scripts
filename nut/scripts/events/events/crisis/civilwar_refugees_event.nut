@@ -165,7 +165,7 @@ this.civilwar_refugees_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_59.png[/img]你决定请一位亲身当过难民的队员出马：%refugee_bro%。\n\n这位雇佣兵走进了一大群哭泣着、祈祷着的难民们中。 他和他们聊了一会儿，分享了一些食物，友好的手势和他自己过去的故事，渐渐赢得了众人的信任。 你看到一个老人递给他一些用皮带和羊皮包着的东西。 佣兵鞠了个躬，握了握他的手，然后回来了。\n\n他把羊皮和皮带解开，露出一把剑，剑在阳光下闪闪发光，你能想象它有多锋利这把剑就有多锋利。%refugee_bro% 笑了%SPEECH_ON%就像我妈妈常说的，一点友善永远不会伤害任何人，但这把剑一定会的！%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_59.png[/img]你决定请一位亲身当过难民的队员出马：%refugee_bro%。\n\n这位雇佣兵走进了一大群哭泣着、祈祷着的难民们中。 他和他们聊了一会儿，分享了一些食物，友好的手势和他自己过去的故事，渐渐赢得了众人的信任。 你看到一个老人递给他一些用皮带和羊皮包着的东西。 佣兵鞠了个躬，握了握他的手，然后回来了。\n\n他把羊皮和皮带解开，露出一把剑，剑在阳光下闪闪发光，你能想象它有多锋利这把剑就有多锋利。%refugee_bro% 笑了。%SPEECH_ON%就像我妈妈常说的，一点友善永远不会伤害任何人，但这把剑一定会的！%SPEECH_OFF%",
 			Image = "",
 			Characters = [],
 			List = [],

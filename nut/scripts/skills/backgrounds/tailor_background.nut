@@ -7,7 +7,7 @@ this.tailor_background <- this.inherit("scripts/skills/backgrounds/character_bac
 		this.m.Name = "裁缝";
 		this.m.Icon = "ui/backgrounds/background_48.png";
 		this.m.BackgroundDescription = "裁缝不习惯艰苦的体力劳动。";
-		this.m.GoodEnding = "一名裁缝身在佣兵战团能做什么？问得好，但%name%杀够了一条史诗挂毯都织不尽的敌人，很好地回答了这个问题。在战团度过了几年好时光后，他最终离开，创业为贵族制作服装。他世界闻名，至少是在已知的世界上闻名，他现在的生意很好，赚了一大笔钱。";
+		this.m.GoodEnding = "一名裁缝身在佣兵战团能做什么？问得好，%name%很好地回答了这个问题。他杀敌无数，战绩足够织成一幅史诗般的挂毯。在战团度过了几年好时光后，他最终离开，创业为贵族制作服装。他世界闻名，至少是在已知的世界上闻名，他现在的生意很好，赚了一大笔钱。";
 		this.m.BadEnding = "一心想当裁缝的%name%没怎么犹豫就离开了日薄西山的战团。他离开战团打算创业，但途中却被一个强盗团伙绑架。当他们威胁要杀他时，他伪装成一个单纯而又虚弱的裁缝，并展示了他在制作服装方面的才华。这些衣衫褴褛的强盗们对他产生了兴趣，并接纳他成为他们团队的一员。几天后，他们全部被杀，而这个“温顺”的人则带着一点点红印子走出了他们的营地。一周后，他开始了自己的生意，并至今生意兴隆。";
 		this.m.HiringCost = 50;
 		this.m.DailyCost = 5;

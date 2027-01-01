@@ -16,7 +16,7 @@ this.shortsighted_shoots_bro_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "检查一下你的伤，%shortsightedtargetshort%。",
+					Text = "去找人看看你的伤，%shortsightedtargetshort%。",
 					function getResult( _event )
 					{
 						return 0;

@@ -51,7 +51,7 @@ this.cow_tipping_event <- this.inherit("scripts/events/event", {
 				}
 
 				this.Options.push({
-					Text = "不要打那头母牛。",
+					Text = "别去招惹那头母牛。",
 					function getResult( _event )
 					{
 						return 0;

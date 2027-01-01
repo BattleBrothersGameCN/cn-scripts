@@ -114,7 +114,7 @@ this.oathbreaker_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "欢迎加入!",
+					Text = "欢迎加入！",
 					function getResult( _event )
 					{
 						this.World.getPlayerRoster().add(_event.m.Dude);

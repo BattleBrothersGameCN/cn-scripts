@@ -11,8 +11,8 @@ this.oath_of_righteousness_ambition <- this.inherit("scripts/ambitions/oaths/oat
 		this.m.SuccessButtonText = "{为了小安瑟姆！ | 执誓者万岁！ | 给渡誓者以死亡！}";
 		this.m.RewardTooltip = "";
 		this.m.OathName = "神圣誓言";
-		this.m.OathBoonText = "你的所有战团成员获得 [color=" + this.Const.UI.Color.PositiveValue + "]+15[/color] 决心和 [color=" + this.Const.UI.Color.PositiveValue + "]+10[/color] 近战和远程技能, 以及 [color=" + this.Const.UI.Color.PositiveValue + "]+5[/color] 近战和远程防御(与亡灵战斗时)";
-		this.m.OathBurdenText = "你的所有战团成员获得 [color=" + this.Const.UI.Color.NegativeValue + "]-10[/color] 决心和 [color=" + this.Const.UI.Color.NegativeValue + "]-5[/color] 近战和远程技能, 以及 [color=" + this.Const.UI.Color.NegativeValue + "]-5[/color] 近战和远程防御(与其他敌人战斗时)。";
+		this.m.OathBoonText = "你的所有战团成员获得 [color=" + this.Const.UI.Color.PositiveValue + "]+15[/color] 决心和 [color=" + this.Const.UI.Color.PositiveValue + "]+10[/color] 近战和远程技能，以及 [color=" + this.Const.UI.Color.PositiveValue + "]+5[/color] 近战和远程防御(与亡灵战斗时)";
+		this.m.OathBurdenText = "你的所有战团成员获得 [color=" + this.Const.UI.Color.NegativeValue + "]-10[/color] 决心和 [color=" + this.Const.UI.Color.NegativeValue + "]-5[/color] 近战和远程技能，以及 [color=" + this.Const.UI.Color.NegativeValue + "]-5[/color] 近战和远程防御(与其他敌人战斗时)。";
 	}
 
 	function getRenownOnSuccess()

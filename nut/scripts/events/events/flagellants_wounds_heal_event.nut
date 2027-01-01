@@ -9,7 +9,7 @@ this.flagellants_wounds_heal_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 70.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_39.png[/img]你发现自笞者 %flagellant% 独自盘腿坐在篝火前，只有几只飞蛾相伴，扑扇着翅膀，几乎要撞进火里。 他感觉到你的存在，就叫你过去。 你坐在他旁边，他对你微笑。%SPEECH_ON%自从加入你的战团，我已经变成一个更好的人。%SPEECH_OFF%你点点头，他的确变好了。他继续道。%SPEECH_ON%我为神流了很多血，但我的伤口…现在它们只是伤疤。 我感觉比以前更强壮了。%SPEECH_OFF%你再次点头，但很快问他是否会停止伤害自己。 这个男人的眼睛凝视着烧红的灰烬。 他摇摇头表示否定。%SPEECH_ON%我会为神明们流血，直到他们开口说够了。%SPEECH_OFF%你大声地疑惑着，问神明们是否对他说过话。 那人不假思索，又摇了摇头。%SPEECH_ON%他们还没有开口，所以我要流血，直到他们的沉默被打破，或者直到我在永远的宁静中加入他们。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_39.png[/img]你发现自笞者 %flagellant% 独自盘腿坐在篝火前，只有几只飞蛾相伴，扑扇着翅膀，几乎要撞进火里。 他感觉到你的存在，就叫你过去。 你坐在他旁边，他对你微笑。%SPEECH_ON%自从加入你的战团，我已经变成一个更好的人。%SPEECH_OFF%你点点头，他的确变好了。他继续道。%SPEECH_ON%我为神流了很多血，但我的伤口…现在它们只是伤疤。 我感觉比以前更强壮了。%SPEECH_OFF%你再次点头，但很快问他是否会停止伤害自己。 这个男人的眼睛凝视着烧红的灰烬。 他摇摇头表示否定。%SPEECH_ON%我会为神明们流血，直到他们开口说够了。%SPEECH_OFF%你把疑问说了出来，问他神明们是否对他说过话。 那人不假思索，又摇了摇头。%SPEECH_ON%他们还没有开口，所以我要流血，直到他们的沉默被打破，或者直到我在永远的宁静中加入他们。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],

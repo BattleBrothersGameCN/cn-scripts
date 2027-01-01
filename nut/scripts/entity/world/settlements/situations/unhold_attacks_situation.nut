@@ -17,7 +17,7 @@ this.unhold_attacks_situation <- this.inherit("scripts/entity/world/settlements/
 
 	function getAddedString( _s )
 	{
-		return _s + "处于" + this.m.Name;
+		return _s + "遭受" + this.m.Name;
 	}
 
 	function getRemovedString( _s )

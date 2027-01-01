@@ -13,7 +13,7 @@ this.paladins_intro_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "为了财富、荣誉、和小安瑟姆！",
+					Text = "为了财富、荣誉和小安瑟姆！",
 					function getResult( _event )
 					{
 						return 0;

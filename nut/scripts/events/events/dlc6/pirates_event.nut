@@ -100,7 +100,7 @@ this.pirates_event <- this.inherit("scripts/events/event", {
 					"fisherman_background"
 				]);
 				_event.m.Dude.setTitle("船员");
-				_event.m.Dude.getBackground().m.RawDescription = "城邦周围活动的海盗劫持了%name%，你把他从奴隶生活中救了出来。";
+				_event.m.Dude.getBackground().m.RawDescription = "以城邦为据点的海盗劫持了%name%，你把他从奴隶生活中救了出来。";
 				_event.m.Dude.getBackground().buildDescription(true);
 				_event.m.Dude.getItems().unequip(_event.m.Dude.getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand));
 				_event.m.Dude.getItems().unequip(_event.m.Dude.getItems().getItemAtSlot(this.Const.ItemSlot.Offhand));
@@ -155,7 +155,7 @@ this.pirates_event <- this.inherit("scripts/events/event", {
 					"fisherman_background"
 				]);
 				_event.m.Dude.setTitle("船员");
-				_event.m.Dude.getBackground().m.RawDescription = "城邦周围活动的海盗劫持了%name%，你把他从奴隶生活中救了出来。";
+				_event.m.Dude.getBackground().m.RawDescription = "以城邦为据点的海盗劫持了%name%，你把他从奴隶生活中救了出来。";
 				_event.m.Dude.getBackground().buildDescription(true);
 				_event.m.Dude.getItems().unequip(_event.m.Dude.getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand));
 				_event.m.Dude.getItems().unequip(_event.m.Dude.getItems().getItemAtSlot(this.Const.ItemSlot.Offhand));

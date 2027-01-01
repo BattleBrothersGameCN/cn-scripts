@@ -55,7 +55,7 @@ this.training_accident_event <- this.inherit("scripts/events/event", {
 				}
 				else if (r == 3)
 				{
-					this.Text = "[img]gfx/ui/events/event_34.png[/img]在清点库存时，你命令 %clumsyguy% 去搬一筒箭。 这趟简单的旅途以他被一块石头绊倒而结束，并且让他成为了一个大号箭靶。";
+					this.Text = "[img]gfx/ui/events/event_34.png[/img]在清点库存时，你命令 %clumsyguy% 去搬一筒箭。 就这么几步路，他却让一块石头绊倒，给那筒箭扎成了刺猬。";
 					injury = _event.m.ClumsyGuy.addInjury(this.Const.Injury.Accident2);
 					this.List = [
 						{

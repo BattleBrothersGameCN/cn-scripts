@@ -9,7 +9,7 @@ this.miner_atop_world_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 80.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_42.png[/img]战团进入山区，%randombrother% 给这里起了个富有诗意的名字“王国的双乳”。 云层开始在与眼睛齐平的地方飘过，空气稀薄得像是只能靠一根麦秆呼吸。 你把雪嘎吱嘎吱地踩在脚下，刺骨的寒风威胁着你的眼睛似乎要把你的眼睛冻成冰块。 尽管有陡峭的悬崖和危险的裂缝要跨越，但是 %miner% 这名矿工似乎相当高兴能够到达这么高的地方。%SPEECH_ON%我们现在就像站在世界的巅峰一样！ 这难道不是最棒的事情吗？%SPEECH_OFF%他几乎连气都喘不上来，但是这名矿工太高兴了根本不在乎这些。 在地底深处挖了这么多年，如今换个截然相反的角度看世界，难怪他格外兴奋。",
+			Text = "[img]gfx/ui/events/event_42.png[/img]战团进入山区，%randombrother% 给这里起了个富有诗意的名字“王国的双乳”。 云层开始在与眼睛齐平的地方飘过，空气稀薄得像是只能靠一根麦秆呼吸。 你把雪嘎吱嘎吱地踩在脚下，刺骨的寒风似乎要把你的眼睛冻成冰块。 尽管有陡峭的悬崖和危险的裂缝要跨越，但是 %miner% 这名矿工似乎相当高兴能够到达这么高的地方。%SPEECH_ON%我们现在就像站在世界的巅峰一样！ 这难道不是最棒的事情吗？%SPEECH_OFF%他几乎连气都喘不上来，但是这名矿工太高兴了，根本不在乎这些。 在地底深处挖了这么多年，如今换个截然相反的角度看世界，难怪他格外兴奋。",
 			Image = "",
 			List = [],
 			Characters = [],

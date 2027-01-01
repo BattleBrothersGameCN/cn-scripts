@@ -53,13 +53,13 @@ this.goblin_grunt_potion_item <- this.inherit("scripts/items/misc/anatomist/anat
 			id = 11,
 			type = "text",
 			icon = "ui/icons/action_points.png",
-			text = "换位和步法技能的行动点消耗降低至  [color=" + this.Const.UI.Color.PositiveValue + "]2[/color]"
+			text = "换位和步法技能的行动点消耗降低至 [color=" + this.Const.UI.Color.PositiveValue + "]2[/color]"
 		});
 		result.push({
 			id = 12,
 			type = "text",
 			icon = "ui/icons/fatigue.png",
-			text = "换位和步法技能的疲劳值产生量降低  [color=" + this.Const.UI.Color.PositiveValue + "]50%[/color]"
+			text = "换位和步法技能的疲劳值产生量降低 [color=" + this.Const.UI.Color.PositiveValue + "]50%[/color]"
 		});
 		result.push({
 			id = 65,

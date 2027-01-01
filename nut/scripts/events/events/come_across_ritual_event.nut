@@ -38,7 +38,7 @@ this.come_across_ritual_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Arrival",
-			Text = "[img]gfx/ui/events/event_140.png[/img]当你跟着脚印走的时候，你开始听到低声吟唱的声音。 你告诉队员们在你偷偷前进的时候休息一下，最后发现一大堆篝火，附近围绕着穿着斗篷的人。 他们跺着脚，举起双手，对他们的古老神明达库尔喊着象征性的话。 这是一场野蛮的仪式，到处是咆哮和吼叫声，人们穿着超大号的衣服跳舞，宛如黑暗中的幽魂，仍对早已离开的尘世满怀怒火。%randombrother% 爬到你身边，摇了摇头。%SPEECH_ON%刚刚下面到底发生了什么事？ 我们应该怎么做？%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_140.png[/img]当你跟着脚印走的时候，你开始听到低声吟唱的声音。 你告诉队员们在你偷偷前进的时候休息一下，最后发现一大堆篝火，附近围绕着穿着斗篷的人。 他们跺着脚，举起双手，对他们的古老神明达库尔喊着象征性的话。 这是一场野蛮的仪式，到处是咆哮和吼叫声，人们穿着超大号的衣服跳舞，宛如黑暗中的幽魂，仍对早已离开的尘世满怀怒火。%randombrother% 爬到你身边，摇了摇头。%SPEECH_ON%下面到底是怎么回事？ 我们应该怎么做？%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -60,7 +60,7 @@ this.come_across_ritual_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "是时候离开了,马上动身。",
+					Text = "是时候离开了，马上动身。",
 					function getResult( _event )
 					{
 						return 0;
@@ -112,7 +112,7 @@ this.come_across_ritual_event <- this.inherit("scripts/events/event", {
 				}
 
 				this.Options.push({
-					Text = "是时候离开了,马上动身。",
+					Text = "是时候离开了，马上动身。",
 					function getResult( _event )
 					{
 						return 0;

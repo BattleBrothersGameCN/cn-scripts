@@ -9,7 +9,7 @@ this.quartermaster_follower <- this.inherit("scripts/retinue/follower", {
 		this.m.Image = "ui/campfire/quartermaster_01";
 		this.m.Cost = 3000;
 		this.m.Effects = [
-			"增加100的弹药携带量",
+			"弹药携带上限提高100单位",
 			"“医疗用品”与“工具和补给”的携带上限各提高50单位"
 		];
 		this.m.Requirements = [

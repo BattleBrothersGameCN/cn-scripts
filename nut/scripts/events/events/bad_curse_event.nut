@@ -26,7 +26,7 @@ this.bad_curse_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "这不会发生的。",
+					Text = "绝不可能。",
 					function getResult( _event )
 					{
 						return "C";
@@ -143,7 +143,7 @@ this.bad_curse_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "那个事就应该这样收场。",
+					Text = "这下应该能了结此事了。",
 					function getResult( _event )
 					{
 						return 0;
@@ -190,7 +190,7 @@ this.bad_curse_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "那个事就应该这样收场。",
+					Text = "这下应该能了结此事了。",
 					function getResult( _event )
 					{
 						return 0;

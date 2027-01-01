@@ -97,7 +97,7 @@ this.greenskins_investigation_event <- this.inherit("scripts/events/event", {
 			{
 				this.Banner = _event.m.NobleHouse.getUIBannerSmall();
 				this.Characters.push(_event.m.Noble.getImagePath());
-				_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, "帮助了 " + _event.m.Noble.getName());
+				_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, "帮助了" + _event.m.Noble.getName());
 				local food = this.new("scripts/items/supplies/wine_item");
 				this.World.Assets.getStash().add(food);
 				this.List.push({
@@ -158,7 +158,7 @@ this.greenskins_investigation_event <- this.inherit("scripts/events/event", {
 			{
 				this.Banner = _event.m.NobleHouse.getUIBannerSmall();
 				this.Characters.push(_event.m.Noble.getImagePath());
-				_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, "帮助了 " + _event.m.Noble.getName());
+				_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, "帮助了" + _event.m.Noble.getName());
 			}
 
 		});
@@ -214,7 +214,7 @@ this.greenskins_investigation_event <- this.inherit("scripts/events/event", {
 			{
 				this.Banner = _event.m.NobleHouse.getUIBannerSmall();
 				this.Characters.push(_event.m.Noble.getImagePath());
-				_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, "帮助了 " + _event.m.Noble.getName());
+				_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, "帮助了" + _event.m.Noble.getName());
 				this.World.Assets.addMoney(100);
 				this.List = [
 					{
@@ -350,7 +350,7 @@ this.greenskins_investigation_event <- this.inherit("scripts/events/event", {
 			{
 				this.Banner = _event.m.NobleHouse.getUIBannerSmall();
 				this.Characters.push(_event.m.Noble.getImagePath());
-				_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, "帮助了 " + _event.m.Noble.getName());
+				_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, "帮助了" + _event.m.Noble.getName());
 				this.World.Assets.addMoney(100);
 				this.List = [
 					{
@@ -412,7 +412,7 @@ this.greenskins_investigation_event <- this.inherit("scripts/events/event", {
 			{
 				this.Banner = _event.m.NobleHouse.getUIBannerSmall();
 				this.Characters.push(_event.m.Noble.getImagePath());
-				_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, "帮助了 " + _event.m.Noble.getName());
+				_event.m.NobleHouse.addPlayerRelation(this.Const.World.Assets.RelationNobleContractSuccess, "帮助了" + _event.m.Noble.getName());
 				this.World.Assets.addMoney(200);
 				this.List = [
 					{

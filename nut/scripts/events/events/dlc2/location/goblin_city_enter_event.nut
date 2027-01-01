@@ -49,7 +49,7 @@ this.goblin_city_enter_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "我们要杀掉他们的侦察兵和掠夺队伍。",
+					Text = "我们要杀掉他们的斥候和掠夺队伍。",
 					function getResult( _event )
 					{
 						return "C";

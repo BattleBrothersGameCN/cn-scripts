@@ -36,7 +36,7 @@ this.scientist_in_the_mountains_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_42.png[/img]你向前一步，说明这件事的本质。%SPEECH_ON%好吧…先生。什么鸟能从这么高的地方飞起来？ 鸟不是简单地用翅膀推动自己向上飞吗？ 你打算从这儿跳下去，指望这台机器能飞起来，可你心里清楚得很，它飞不起来。%SPEECH_OFF%面容憔悴的山区科学家看着他的脚。他郑重地点头。%SPEECH_ON%可以做些修改，我想。 先生，您真有一双鹰眼。 我还要谢谢你。 我将告诉人们你的伟大智慧！%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_42.png[/img]你向前一步，说明这件事的本质。%SPEECH_ON%好吧…先生。什么鸟非得从这么高的地方起飞？ 鸟不是简单地用翅膀推动自己向上飞吗？ 你打算从这儿跳下去，指望这台机器能飞起来，可你心里清楚得很，它飞不起来。%SPEECH_OFF%面容憔悴的山区科学家看着他的脚。他郑重地点头。%SPEECH_ON%可以做些修改，我想。 先生，您真有一双鹰眼。 我还要谢谢你。 我将告诉人们你的伟大智慧！%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],

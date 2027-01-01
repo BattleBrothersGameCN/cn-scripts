@@ -87,7 +87,7 @@ this.anatomist_vs_clubfooted_event <- this.inherit("scripts/events/event", {
 					icon = injury.getIcon(),
 					text = _event.m.Clubfooted.getName() + " 遭受 " + injury.getNameOnly()
 				});
-				_event.m.Clubfooted.improveMood(1.0, "他的畸形脚被治愈了。");
+				_event.m.Clubfooted.improveMood(1.0, "他的畸形足被治愈了。");
 				this.Characters.push(_event.m.Anatomist.getImagePath());
 				this.Characters.push(_event.m.Clubfooted.getImagePath());
 			}

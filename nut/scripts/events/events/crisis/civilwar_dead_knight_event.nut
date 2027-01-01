@@ -44,7 +44,7 @@ this.civilwar_dead_knight_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Thief",
-			Text = "[img]gfx/ui/events/event_97.png[/img]%thief% 盯着罗比，你注意到这孩子开始冒汗了。 这个佣兵用手指着他。%SPEECH_ON%小鬼，你这身上可不光是一堆肥肉吧。 你衬衫下面藏着什么？ 你可骗不过一个小偷，来，给我们看看！%SPEECH_OFF%罗比叹了口气，撩起衬衫，一串克朗哗啦哗啦地掉在草地上。这个人点头。%SPEECH_ON%我也是这么想的。现在你可以离开了。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_97.png[/img]%thief% 盯着罗比，你注意到这孩子开始冒汗了。 这个佣兵用手指着他。%SPEECH_ON%小鬼，你这身上可不光是一堆肥肉吧。 你衬衫下面藏着什么？ 你可骗不过一个小偷，来，给我们看看！%SPEECH_OFF%罗比叹了口气，撩起衬衫，一把克朗哗啦哗啦地掉在草地上。这个人点头。%SPEECH_ON%我就知道。现在滚吧。%SPEECH_OFF%",
 			Banner = "",
 			Characters = [],
 			List = [],

@@ -70,7 +70,7 @@ this.medium_tundra_fort <- this.inherit("scripts/entity/world/settlement", {
 		}
 
 		this.m.UIDescription = "一座守护着周围苔原的石头堡垒";
-		this.m.Description = "一座石堡，它是周围冻土带的权力所在地。它是一个规模可观的驻军的行动基地。";
+		this.m.Description = "这座石堡是周围冻土带的权力所在地。它是一支规模可观的驻军的行动基地。";
 		this.m.UIBackgroundCenter = "ui/settlements/stronghold_02";
 		this.m.UIBackgroundLeft = "ui/settlements/bg_houses_02_left";
 		this.m.UIBackgroundRight = "ui/settlements/bg_houses_02_right";

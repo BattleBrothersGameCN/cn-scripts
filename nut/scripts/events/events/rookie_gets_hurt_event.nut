@@ -9,13 +9,13 @@ this.rookie_gets_hurt_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 40.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_22.png[/img]战斗结束后，你发现 %noncombat% 跪在地上，身体随着他护理自己的伤口而来回颤抖。 你听见响亮的呻吟中夹杂着压抑的抽泣。 你走近他，问他还好吗。 他摇摇头，解释说这是他第一次经历真正的血腥搏杀。 这种事不是他所期望的，而他也不确定他能否继续坚持下去。",
+			Text = "[img]gfx/ui/events/event_22.png[/img]战斗结束后，你发现 %noncombat% 跪在地上，身体随着他护理自己的伤口而来回颤抖。 你听见响亮的呻吟中夹杂着压抑的抽泣。 你走近他，问他还好吗。 他摇摇头，解释说这是他第一次经历真正的血腥搏杀。 这和他预想的不一样，而他也不确定他能否继续坚持下去。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "别在那抱怨了！",
+					Text = "忍着点！",
 					function getResult( _event )
 					{
 						return this.Math.rand(1, 100) <= 30 ? "B" : "C";
@@ -39,7 +39,7 @@ this.rookie_gets_hurt_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_22.png[/img]你告诉那名雇佣兵像个爷们一样振作起来。 当他停下来，忍住哭泣时，你第二次向他说了同样的话。 这一次，他伸出一条腿，迈出一只脚，稳住了自己。 凭着发自内心的勇气，他设法重新站了起来。 他的衣服上沾满了血，脸上全是泥巴和血污，还有一场血战会在人身上留下的其他东西。 但他的眼中显露出了他以前没有的决心。 他向你点头，然后走回去和其他人会合。",
+			Text = "[img]gfx/ui/events/event_22.png[/img]你告诉那名雇佣兵像个爷们一样振作起来。 当他停下来，忍住哭泣时，你第二次向他说了同样的话。 这一次，他伸出一条腿，迈出一只脚，稳住了自己。 凭着发自内心的勇气，他设法重新站了起来。 他的衣服上沾满了血，脸上全是泥巴和血污，还有战斗中溅上来的内脏碎块。 但他的眼中显露出了他以前没有的决心。 他向你点头，然后走回去和其他人会合。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -162,7 +162,7 @@ this.rookie_gets_hurt_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_22.png[/img]那人转向你，泪水划开了他脸颊上的血迹。 他摇摇头，问为什么只有他在外面哭。 你耸耸肩，问他是否想要离开战团。 他又摇了摇头。%SPEECH_ON%我会做得更好的。我只是…我只是需要些时间，就这样。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_22.png[/img]那人转向你，泪水划开了他脸颊上的血迹。 他摇摇头，问为什么在场的人里只有他在哭。 你耸耸肩，问他是否想要离开战团。 他又摇了摇头。%SPEECH_ON%我会做得更好的。我只是…我只是需要些时间，就这样。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],

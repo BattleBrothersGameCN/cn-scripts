@@ -13,7 +13,7 @@ this.how_far_is_the_sun_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 99999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_05.png[/img]在休息的时候，伙计们开启了一个关于太阳有多远的话题。%otherbrother% 抬头看着，咬紧牙关、呲牙咧嘴地，在眼睛快被晃瞎之前完成了测量。 最后，他低下头来。%SPEECH_ON%我敢打赌，它离我们大概十到十五英里远。%SPEECH_OFF%他在自认为非常正确的结论中点了点头。%SPEECH_ON%没错，甚至可能没有那么远。 我听说过这么一个故事，在遥远的国度里甚至有个弓箭手用弓箭击中了太阳。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_05.png[/img]在休息的时候，伙计们开启了一个关于太阳有多远的话题。%otherbrother% 抬头看着，咬紧牙关、龇牙咧嘴地在眼睛快被晃瞎之前完成了测量。 最后，他低下头来。%SPEECH_ON%我敢打赌，它离我们大概十到十五英里远。%SPEECH_OFF%他对自己想必十分准确的结论点了点头。%SPEECH_ON%没错，甚至可能没有那么远。 我听说过这么一个故事，在遥远的国度里甚至有个弓箭手用弓箭击中了太阳。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Options = [],

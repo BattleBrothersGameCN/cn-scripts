@@ -15,9 +15,9 @@ this.kraken_cult_enter_event <- this.inherit("scripts/events/event", {
 		this.m.IsSpecial = true;
 		this.m.Texts.resize(4);
 		this.m.Texts[0] = "那么，你是谁？";
-		this.m.Texts[1] = "因此你到底知道些什么？";
+		this.m.Texts[1] = "那么，你到底知道些什么？";
 		this.m.Texts[2] = "你是个十足的疯子。";
-		this.m.Texts[3] = "所以, 我怎么能帮上忙？";
+		this.m.Texts[3] = "那么，我能帮上什么忙？";
 		this.m.Screens.push({
 			ID = "A",
 			Text = "[img]gfx/ui/events/event_120.png[/img]{你在沼泽中偶然发现一个女人，她孤身一人，背着行囊，挎篮里装着几卷像是地图的东西。左胯挂着一把匕首，右胯则挂着锅碗瓢盆。附近有一堆被踢散的篝火，还有塞在天鹅绒袜子里的一摞大部头。她和她所有的东西都被泥地中的绿色植物包围着。她站在那里看着你，你也盯着她看。在沼泽中，一个女人独自在外是不寻常的。她迟疑地露出一丝古怪的微笑。%SPEECH_ON%你好。%SPEECH_OFF%你手握剑柄，盯着周围寻找潜伏者。你问她在这条路上做什么，她说你不会相信。你见过的怪事够多了，她就算说出再疯狂的话，你也愿意信上几分。女人点了点头。%SPEECH_ON%好吧，那么过来吧，我给你看看。%SPEECH_OFF%}",

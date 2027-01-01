@@ -76,7 +76,7 @@ this.education_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_15.png[/img]{你发现 %dumbguy% 正盯着桌上的一摞硬币沉思中。 询问之下得到的回答是正在计算自己未来的退休金。 首先，他居然说出了退休这个词。 其次，他还真学会算账了？看来待会儿得请 %scholar% 好好喝一顿。 | 你看到 %dumbguy% 正坐在树墩上在羊皮纸上写着什么东西。 好奇之下你不禁出言相询，得到的回答是写信。 当你问到寄信对象时，这老兄有点不好意思地说，寄给谁重要吗？ 与此同时，你看见不远处的 %scholar%，正双手抱胸，一脸的志得意满。}",
+			Text = "[img]gfx/ui/events/event_15.png[/img]{你发现 %dumbguy% 正盯着桌上的一摞硬币沉思中。 询问之下得到的回答是正在计算得攒多少钱才能退休。 首先，他居然说出了退休这个词。 其次，他还真学会算账了？看来待会儿得请 %scholar% 好好喝一顿。 | 你看到 %dumbguy% 正坐在树墩上在羊皮纸上写着什么东西。 好奇之下你不禁出言相询，得到的回答是写信。 当你问到寄信对象时，这老兄有点不好意思地说，寄给谁重要吗？ 与此同时，你看见不远处的 %scholar%，正双手抱胸，一脸的志得意满。}",
 			Image = "",
 			List = [],
 			Characters = [],

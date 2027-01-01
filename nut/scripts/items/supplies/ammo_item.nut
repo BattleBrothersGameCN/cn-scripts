@@ -62,7 +62,7 @@ this.ammo_item <- this.inherit("scripts/items/item", {
 			{
 				id = 2,
 				type = "description",
-				text = "品相良好的各类弹药[color=" + this.Const.UI.Color.PositiveValue + "]" + this.m.Amount + "[/color]单位，包括弓箭、弩箭、标枪等，用于在战后自动补充弹药。返回世界地图即会加入全局库存。"
+				text = "各类弹药足有[color=" + this.Const.UI.Color.PositiveValue + "]" + this.m.Amount + "[/color]单位，包括弓箭、弩箭、标枪等，用于在战后自动补充弹药。返回世界地图即会加入全局库存。"
 			}
 		];
 

@@ -15,7 +15,7 @@ this.optimist_lost_battle_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "一个可以一起战斗下去的伙伴。",
+					Text = "一个可以并肩死战到底的伙伴。",
 					function getResult( _event )
 					{
 						return 0;

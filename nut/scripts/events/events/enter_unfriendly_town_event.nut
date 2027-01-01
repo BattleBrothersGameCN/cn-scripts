@@ -15,7 +15,7 @@ this.enter_unfriendly_town_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "我不能在这里待下去了。",
+					Text = "我受不了这座镇子。",
 					function getResult( _event )
 					{
 						return 0;

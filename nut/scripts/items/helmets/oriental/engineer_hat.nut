@@ -5,7 +5,7 @@ this.engineer_hat <- this.inherit("scripts/items/helmets/helmet", {
 		this.helmet.create();
 		this.m.ID = "armor.head.engineer_hat";
 		this.m.Name = "工程师帽";
-		this.m.Description = "一条精心缠绕的布制包头巾，上面的徽章彰显着穿戴者城邦博学工程师身份。";
+		this.m.Description = "一条精心缠绕的布制包头巾，上面的徽章表明穿戴者是一位来自城邦的博学工程师。";
 		this.m.ShowOnCharacter = true;
 		this.m.IsDroppedAsLoot = true;
 		this.m.HideHair = true;

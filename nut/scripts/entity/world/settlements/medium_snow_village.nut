@@ -67,7 +67,7 @@ this.medium_snow_village <- this.inherit("scripts/entity/world/settlement", {
 			"cripple_background"
 		];
 		this.m.UIDescription = "全年大部分时间被雪覆盖的中型村庄";
-		this.m.Description = "全年大部分时间被雪覆盖的中型村庄.";
+		this.m.Description = "全年大部分时间被雪覆盖的中型村庄。";
 		this.m.UIBackgroundCenter = "ui/settlements/townhall_02_snow";
 		this.m.UIBackgroundLeft = "ui/settlements/bg_houses_02_left_snow";
 		this.m.UIBackgroundRight = "ui/settlements/bg_houses_02_right_snow";
