@@ -16,7 +16,7 @@ this.alp_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这名角色的眼睛已经突变，可以更快、更剧烈地对低光环境做出反应。拜其所赐，他们夜间的视力可以与白天相当。";
+		return "这名角色的眼睛已经突变，可以更快、更剧烈地对低光环境做出反应。因此，他在夜里的视力几乎能与白天媲美。";
 	}
 
 	function getTooltip()

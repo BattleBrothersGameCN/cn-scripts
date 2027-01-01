@@ -11,7 +11,7 @@ this.treasure_in_rock_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 120.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_66.png[/img]%randombrother%带你来到一个卡里奇峰侧面的裂缝处。你可以看到昏暗中闪烁的物体。不管那是什么，都需要费很大的力气才能挖穿它的泥土包裹。佣兵点点头。%SPEECH_ON%我知道它很结实，但我认为那是值得拿回去的东西。你怎么想?%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_66.png[/img]%randombrother%带你来到一道石灰质土埂侧面的裂缝前。你可以看到昏暗中闪烁的物体。不管那是什么，要挖穿裹着它的土层都得费一番工夫。佣兵点点头。%SPEECH_ON%我知道它埋得很牢，但我认为那是值得拿回去的东西。你怎么想？%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -71,7 +71,7 @@ this.treasure_in_rock_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Miner",
-			Text = "[img]gfx/ui/events/event_66.png[/img]%miner%在你的请求下点头。他收拾好工具，观察堡垒了几分钟。他朝岩石吐了口口水，点点头，然后开始工作。过了几分钟，这个开石匠已经找出了脆弱点，将坚硬的土壤变成了粉碎的灰尘，隐藏的宝藏也显露出来，矿工将其取出并交给了你。%SPEECH_ON%队长，锻炼身体不错，我觉得这是值得的。感谢你信任我，我是认真的。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_66.png[/img]%miner%在你的请求下点头。他备好工具，花了几分钟观察土埂。他朝岩石吐了口口水，点点头，然后开始工作。过了几分钟，这位采石好手已经找出了脆弱点，将坚硬的土壤变成了齑粉，隐藏的宝藏也显露出来，矿工将其取出并交给了你。%SPEECH_ON%队长，锻炼身体不错，我觉得这是值得的。感谢你信任我，我是认真的。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -117,7 +117,7 @@ this.treasure_in_rock_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Tiny",
-			Text = "[img]gfx/ui/events/event_66.png[/img]小个子%tiny%走到堤坝的裂缝前，凝视着它。他像个陀螺一样转过身来。%SPEECH_ON%我不是一个轻易妥协的人，但我感觉被轻视了。%SPEECH_OFF%你向他保证，你的请求并没有对他的身材开玩笑的意思。他点点头，开始轻松地钻进裂缝里，就像他天生就为此而生一样。最终只剩下一双靴子露在地上。其中一位雇佣兵扫了一眼，悄悄问道，他有想挠脚的冲动是否很奇怪。你问他这是什么意思，并无意得到答案。幸好，%tiny%大喊他拿到了物品，众人帮忙将他拉出。%tiny%翻了个身，双手高举着宝藏，躺在他的小手中。",
+			Text = "[img]gfx/ui/events/event_66.png[/img]小个子%tiny%走到土埂的裂缝前，凝视着它。他像个陀螺一样转过身来。%SPEECH_ON%我可不是喜欢瞎猜的人，可怎么觉得有人在小瞧我呢。%SPEECH_OFF%你向他保证，你的请求并没有对他的身材开玩笑的意思。他点点头，开始轻松地钻进裂缝里，就像他天生就为此而生一样。最终只剩下一双靴子露在地上。其中一位雇佣兵扫了一眼，悄悄问道，他有想挠脚的冲动是否很奇怪。你问他这是什么意思，并无意得到答案。幸好，%tiny%大喊他拿到了物品，众人帮忙将他拉出。%tiny%翻了个身，一双小手高高举起宝藏。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -163,7 +163,7 @@ this.treasure_in_rock_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "DigGood",
-			Text = "[img]gfx/ui/events/event_66.png[/img]你下令佣兵们利用任何可用的工具挖开壕沟。挖掘坚硬的黄土很费时间，但最终 %randombrother% 成功松动土壤，将隐藏的宝藏取了出来。里面有一个金杯和其他几件可以在市场上卖掉的物品。",
+			Text = "[img]gfx/ui/events/event_66.png[/img]你下令佣兵们利用任何可用的工具挖开土埂。挖掘坚硬的石灰质土层很费时间，但最终 %randombrother% 成功松动土壤，将隐藏的宝藏取了出来。里面有一个金杯和其他几件可以在市场上卖掉的物品。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -198,7 +198,7 @@ this.treasure_in_rock_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "DigBad",
-			Text = "[img]gfx/ui/events/event_66.png[/img]你命令一些雇佣兵用任何工具进攻码头。他们尽力而为，但当他们刚开始挖掘时，一块岩盐滑落并砸中了%hurtbro%，把他击倒晕厥。期望的财宝随之滚落，结果只是一块锈迹斑斑几乎毫无用处的铁片。",
+			Text = "[img]gfx/ui/events/event_66.png[/img]你命令一些雇佣兵用合适的工具开挖土埂。他们尽力而为，但当他们刚开始挖掘时，一块石灰质硬土滑落并砸中了%hurtbro%，当场把他砸晕了。期望的财宝随之滚落，结果只是一块锈迹斑斑几乎毫无用处的铁片。",
 			Image = "",
 			List = [],
 			Characters = [],

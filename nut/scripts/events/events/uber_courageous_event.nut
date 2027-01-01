@@ -9,7 +9,7 @@ this.uber_courageous_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 100.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_50.png[/img]%juggernaut% 带着勇气的烙印一部分来自胆量，另一部分来自疯狂。 他给敌人带来的紧迫感将鼓舞人心，如果不去怀疑有理智和理性的头脑是愚蠢的。 但这就是 %companyname%，一群被剑与金钱的简单生活吸引的人。%juggernaut% 不屈不挠的天性已经在为了杀与被杀斗争的佣兵生活中消磨掉了。",
+			Text = "[img]gfx/ui/events/event_50.png[/img]%juggernaut% 身上有股勇气，一半是无畏，一半是疯狂。他那股恨不得立刻扑向敌人的劲头，在头脑冷静的人看来无疑是犯傻，却着实鼓舞人心。可这里是 %companyname%，一群向往靠刀剑挣钱这种简单日子的人。在这场你死我活的争斗中，%juggernaut% 那股不屈不挠的劲头也感染了几名佣兵。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -37,7 +37,7 @@ this.uber_courageous_event <- this.inherit("scripts/events/event", {
 
 					if (this.Math.rand(1, 100) <= 75)
 					{
-						bro.improveMood(0.5, "受启发于" + _event.m.Juggernaut.getName() + "的勇气");
+						bro.improveMood(0.5, "受到" + _event.m.Juggernaut.getName() + "的勇气鼓舞");
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{

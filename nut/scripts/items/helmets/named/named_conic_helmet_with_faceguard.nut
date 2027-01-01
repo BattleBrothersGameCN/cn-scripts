@@ -4,7 +4,7 @@ this.named_conic_helmet_with_faceguard <- this.inherit("scripts/items/helmets/na
 	{
 		this.named_helmet.create();
 		this.m.ID = "armor.head.named_conic_helmet_with_faceguard";
-		this.m.Description = "这顶锥形盔安装了一具护面，以及一块细密鳞状甲片排列成的护颈。护面上的雕饰神似一位磨刀霍霍的战士。";
+		this.m.Description = "这顶锥形盔配有护面和用细密鳞片拼成的护颈。护面宛如一名即将向敌人发动攻击的骁勇战士。";
 		this.m.NameList = [
 			"羽饰锥形盔",
 			"铁面具",

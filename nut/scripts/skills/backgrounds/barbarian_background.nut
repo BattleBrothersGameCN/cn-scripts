@@ -59,7 +59,7 @@ this.barbarian_background <- this.inherit("scripts/skills/backgrounds/character_
 
 	function onBuildDescription()
 	{
-		return "{在你和他部落的战斗中，%name%幸存了下来。他要求加入你的战团，或是接受你的处决。你被他的勇敢打动，收留了他。作为一个化外之民，他不会说你的话，也不受战团里的人待见。但要说有什么能把两个人联系在一起，那无疑是并肩作战，携手杀敌，然后在酒馆里痛饮一夜。}";
+		return "{在你和他部落的战斗中，%name%幸存了下来。他要求加入你的战团，或是接受你的处决。你被他的勇敢打动，收留了他。作为一个化外之民，他只会说几句你的家乡话，也不受战团里的人待见。但要说有什么能把两个人联系在一起，那无疑是并肩作战，紧要关头合力杀敌，然后在酒馆里痛饮一夜。}";
 	}
 
 	function onAdded()

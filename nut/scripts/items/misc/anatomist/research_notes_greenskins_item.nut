@@ -5,7 +5,7 @@ this.research_notes_greenskins_item <- this.inherit("scripts/items/item", {
 		this.item.create();
 		this.m.ID = "misc.research_notes_greenskins";
 		this.m.Name = "绿皮研究笔记";
-		this.m.Description = "一系列的目击者报告、实验日志和研究笔记，里面详细介绍了各种绿皮的躯体构造以及对样本的解剖记录。";
+		this.m.Description = "一套整理得井井有条的目击报告、实验日志和研究日记，详尽记录了各类绿皮标本的身体构造。";
 		this.m.Icon = "misc/inventory_anatomists_book_01.png";
 		this.m.SlotType = this.Const.ItemSlot.None;
 		this.m.ItemType = this.Const.Items.ItemType.Misc | this.Const.Items.ItemType.Quest;
@@ -54,13 +54,13 @@ this.research_notes_greenskins_item <- this.inherit("scripts/items/item", {
 			id = 11,
 			type = "text",
 			icon = "ui/icons/papers.png",
-			text = "记录着战团对兽人与地精的研究成果"
+			text = "记录着战团对兽人和地精身体构造的研究成果"
 		});
 		local buffAcquisitions = [
 			{
 				flag = "isGoblinGruntPotionDiscovered",
 				creatureName = "地精",
-				potionName = "扁平足药剂"
+				potionName = "健步药剂"
 			},
 			{
 				flag = "isGoblinOverseerPotionDiscovered",

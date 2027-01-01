@@ -10,7 +10,7 @@ this.cultist_origin_finale_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 999999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_33.png[/img]%cultist% 进入你帐篷，一阵强劲、凛冽的风紧随其后，刮起你的卷轴和其他文件。 他走上前，双手交叉在胸前，看起来相当虔诚地走近。%SPEECH_ON%先生，我被喻示了，而且是件我被赋予责任的大事。%SPEECH_OFF%你举起手来，叫他安静。 小心地，你走到帐篷里的每一根蜡烛前面，把它们一一熄灭，直到有一根还剩下。 你把蜡烛拿到面前…",
+			Text = "[img]gfx/ui/events/event_33.png[/img]%cultist% 进入你的帐篷，一阵强劲、凛冽的风紧随其后，刮起你的卷轴和其他文件。 他走上前，双手交叉在胸前，俨然一副祭司模样。%SPEECH_ON%长官，我领受了神谕，受托办一件至关重大的事。%SPEECH_OFF%你举起手来，叫他安静。 小心地，你走到帐篷里的每一根蜡烛前面，把它们一一熄灭，直到有一根还剩下。 你把蜡烛拿到面前……",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -32,7 +32,7 @@ this.cultist_origin_finale_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_33.png[/img]你跪在蜡烛前，把手放在火焰上，火就停了下来，笔直而不动。 你见过的冰柱似乎比它更生动。 你凝视着夜光，帐篷融化了，堕入一片无尽的黑暗中。 邪教徒离开了。 在他的之前的位置上是一件黑色斗篷，它保护你的双肩，一片花岗岩作为头部，它的边缘破碎并裂开着。 在这张面具的背后似乎有什么东西，在这徒劳的努力背后保护你的思想不受其真实面目的影响。 你伸手去拿面具，但是一些看不见的力量阻止了你。%SPEECH_ON%在一个好时候，你会看到我的全部。%SPEECH_OFF%这声音是隆隆的，但变小成一种只有你才能听到的粗野的低语。%SPEECH_ON%我将赐予你死亡，凡人，和它温暖的慰藉，死亡将会造访你的敌人们。%sacrifice% 不会消失，他与你同在，这是我向你保证的。%SPEECH_OFF%一股白浪卷回你身上，一阵狂风，帐篷的襟翼向外卷曲，蜡烛的火焰倾斜着，难以置信的没有熄灭，当你开始用喉咙呼吸的时候，感到阵阵凉意。%cultist% 不见了踪影。 你迅速站起来，触摸你的脸和皮肤，确保你就是你本来的样子。 令你失望的是，达库尔走了，而你还是你。",
+			Text = "[img]gfx/ui/events/event_33.png[/img]你跪在蜡烛前，把手放在火焰上，火就停了下来，笔直而不动。 你见过的冰柱似乎比它更生动。 你凝视着烛光，帐篷融化了，堕入一片无尽的黑暗中。 邪教徒离开了。 原处出现了一袭黑斗篷，双臂搭在你肩头，头部是一块边缘崩裂的花岗岩板。面具后似乎藏着什么。这张面具徒劳地试图保护你的心智，使你免受其真容的冲击。 你伸手去拿面具，但是一些看不见的力量阻止了你。%SPEECH_ON%时机一到，你会看到我的全部。%SPEECH_OFF%这声音是隆隆的，但变小成一种只有你才能听到的粗野的低语。%SPEECH_ON%我将赐予你死亡，凡人，当你在死亡的慰藉中感到温暖时，死亡也将降临到你的敌人头上。%sacrifice% 不会消失，他与你同在，这是我向你保证的。%SPEECH_OFF%眼前猛然一白，狂风卷起帐帘，烛焰歪斜得不可思议，却没有熄灭。寒意刺骨，你呼出的第一口气化作白雾，在空中飘荡。%cultist% 不见了踪影。 你迅速站起来，触摸你的脸和皮肤，确保你就是你本来的样子。 令你失望的是，达库尔走了，而你还是你。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -62,13 +62,13 @@ this.cultist_origin_finale_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_33.png[/img]达库尔会对你的不服从感到最不高兴，不是因为你除了按要求去做之外，还有其他的要求。 你和 %cultist% 一起去了 %sacrifice%的帐篷。 他探起身子，就好像已经在等着你了，他看着你们部队马车上的刀，目光坚定的点头。%cultist% 跪在这个人旁边，你意识到他们在此之前已经谈过了，这个问题对你来说很可能是对你是否忠于达库尔的考验。 你很高兴你通过了考验。\n\n%sacrifice% 解开了他的衬衫扣子，%cultist% 刺穿了他的胸膛，就好像他把钥匙插进了锁里一样，他还是拧开了锁。 这种献祭让人喘不过气来，也让人紧张，因为任何对达库尔的忠诚都无法抛开死亡的可能，那是一种痛苦和折磨。 但他微笑着，眼中的光芒并没有很快消失，一种你从未见过的黑暗，取代了它。 就这样，他死了。\n\n %cultist% 开始在仍然温暖的尸体上工作，沿着皮肤和坚硬的肌肉把尸体上的肉快速切成薄片。 他把尸体的胸腔拉开。 刀锋的每一个动作都带着一团黑雾，似乎在每一个动作之后都欢快地摇摆着。当 %cultist% 完成后，%sacrifice% 变成了一块盔甲，肉体被撕裂和拉伸，牙齿变成了铆钉，肌腱变成了捆扎带，骨头变成了肩甲，一个绝对屠杀的胸甲。 它像脉搏一样跳动着，好像它仍然有生命力一样。%cultist% 转向你，双手被鲜血染红了。%SPEECH_ON%达库尔即将降临到我们。%SPEECH_OFF%你点头并拥抱你的战友。",
+			Text = "[img]gfx/ui/events/event_33.png[/img]违命定会让达库尔大为不悦。当然，除了照办，你压根没有别的念头。 你和 %cultist% 一起去了 %sacrifice%的帐篷。 他探起身子，就好像已经在等着你了，一看见你们带来的刀，他就点了点头。%cultist% 跪在这个人旁边，你意识到他们在此之前已经谈过了，这个问题对你来说很可能是对你是否忠于达库尔的考验。 你很高兴你通过了考验。\n\n%sacrifice% 解开了他的衬衫扣子，%cultist% 刺穿了他的胸膛，就好像他把钥匙插进了锁里一样，又像转动钥匙一样拧了一下刀。祭品倒抽一口气，浑身绷紧。无论对达库尔多么虔诚，都无法免去赴死必经的痛苦和折磨。 但他微笑着，眼中的光芒与其说是熄灭了，不如说是被一种你从未见过的黑暗取代了。 就这样，他死了。\n\n %cultist% 开始在仍然温暖的尸体上工作，飞快划开皮肉，狠狠切断肌腱。 他把尸体的胸腔拉开。 刀锋的每一个动作都带着一团黑雾，似乎在每一个动作之后都欢快地摇摆着。当 %cultist% 完成后，%sacrifice% 变成了一块盔甲，肉体被撕裂和拉伸，牙齿变成了铆钉，肌腱变成了捆扎带，骨头变成了肩甲，好一副血肉淋漓的胸甲。 它像脉搏一样跳动着，好像它仍然有生命力一样。%cultist% 转向你，双手被鲜血染红了。%SPEECH_ON%达库尔在等着我们所有人。%SPEECH_OFF%你点头并拥抱你的战友。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "它被做出来了，而且它很好。",
+					Text = "事已成，甚善。",
 					function getResult( _event )
 					{
 						return 0;
@@ -99,7 +99,7 @@ this.cultist_origin_finale_event <- this.inherit("scripts/events/event", {
 				this.World.getPlayerRoster().remove(_event.m.Sacrifice);
 				this.World.Assets.getStash().makeEmptySlots(1);
 				local item = this.new("scripts/items/armor/legendary/armor_of_davkul");
-				item.m.Description = "骇人的达库尔神体，是来自异界的古老力量，也是" + _event.m.Sacrifice.getName() + "身体最后的遗留和重塑。它永远不会破裂，而是在原地不断地再生它那伤痕累累的皮肤。";
+				item.m.Description = "骇人的达库尔神体，是来自异界的古老力量，也是" + _event.m.Sacrifice.getName() + "最后的遗骸。这副甲胄以他的躯体制成，永不破碎，伤痕累累的皮肤随损随生。";
 				this.World.Assets.getStash().add(item);
 				this.List.push({
 					id = 10,
@@ -142,13 +142,13 @@ this.cultist_origin_finale_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_33.png[/img]你觉得这是个考验。 没有人会用牺牲其中一个战友的方法来通过考验，这是绝对应该反对的。 达库尔可能派了错误的信徒来查看你是否按他们说的做了，仅仅因为他们说过。 你不知道你是怎么知道这些的，你只知道，这正是一个男人最应该遵循的。 正当你准备告诉 %cultist% 你的决定时，房间里的一半蜡烛突然熄灭了。 缕缕青烟在残留的黑暗中飘荡，那是一种扭曲的烟雾，你发誓，在那烟雾中，你能看到一张发黑的脸，一会儿就从帐篷的出口消失了。 你会有这样一种感觉，%cultist% 早就已经知道你的选择了。 你呆在帐篷里，等着达库尔的出现。 当感觉不到的时候，你只是再次点燃蜡烛，对着空无一人的房间说话。%SPEECH_ON%达库尔即将降临到我们。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_33.png[/img]你觉得这是个考验。 通过考验的办法恰恰是拒绝献祭自己的队员。达库尔或许派了伪信徒来试探你，看你会不会仅凭他们一句话就对他们言听计从。 你不知道你是怎么知道这些的，你只知道，这正是一个男人最应该遵循的。 正当你准备告诉 %cultist% 你的决定时，房间里的一半蜡烛突然熄灭了。 缕缕青烟在残留的黑暗中飘荡，那是一种扭曲的烟雾，你发誓，在那烟雾中，你能看到一张发黑的脸，一会儿就从帐篷的出口消失了。 你会有这样一种感觉，%cultist% 早就已经知道你的选择了。 你呆在帐篷里，等着达库尔的出现。 当感觉不到的时候，你只是再次点燃蜡烛，对着空无一人的房间说话。%SPEECH_ON%达库尔在等着我们所有人。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "还有和他在一起的，黑暗。",
+					Text = "随他而来的，还有黑暗。",
 					function getResult( _event )
 					{
 						return 0;

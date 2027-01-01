@@ -10,7 +10,7 @@ this.cultist_vs_uneducated_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 30.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_05.png[/img]有几个兄弟来找你，看上去很着急。 他们说 %cultist% 和 %uneducated% 坐在一起已经几个小时了。 当你问他们担心什么时，他们会提醒你，那个额头有伤疤的邪教徒，说着令人难以置信的怪事。 Ah, right.\n\n你去看看那两个人。%uneducated% 抬头看着你，微笑着，说这个邪教徒有很多东西要教他。 做了个鬼脸，你不知道你是否应该停止这些…课程。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]有几个兄弟来找你，看上去很着急。 他们说 %cultist% 和 %uneducated% 坐在一起已经几个小时了。 当你问他们担心什么时，他们会提醒你，那个额头有伤疤的邪教徒，说着令人难以置信的怪事。 啊，想起来了。\n\n你去看看那两个人。%uneducated% 抬头看着你，微笑着，说这个邪教徒其实有很多东西可以教他。 你皱了皱眉，琢磨着要不要叫停这些…课程。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -41,7 +41,7 @@ this.cultist_vs_uneducated_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_05.png[/img]你点头，转身走开了。 其余的兄弟们摇着头。 第二天早上，%uneducated% 被发现在他的额头上有一个新伤口，血液结了痂。 你问他感觉如何，他只说了几句话。%SPEECH_ON%达库尔就要来了。%SPEECH_OFF%好吧，太好了。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]你点头，转身走开了。 其余的兄弟们摇着头。 第二天早上，你发现 %uneducated% 额头多了一道新伤，那是皈依时流的血。 你问他感觉如何，他只说了几句话。%SPEECH_ON%达库尔就要来了。%SPEECH_OFF%好吧，太好了。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -83,7 +83,7 @@ this.cultist_vs_uneducated_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_05.png[/img]你把这两个人分开，让 %uneducated% 去清点一些存货。 当他离开时，邪教徒对你冷笑。%SPEECH_ON%达库尔即将降临。你在梦中看到他了。 你在夜晚看到他了。 他的黑暗就要来了。 没有永远燃烧的光明。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_05.png[/img]你把这两个人分开，让 %uneducated% 去清点一些存货。 当他离开时，邪教徒对你冷笑。%SPEECH_ON%达库尔在等着。你在梦中看到他了。 你在夜晚看到他了。 他的黑暗就要来了。 没有永远燃烧的光明。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -101,7 +101,7 @@ this.cultist_vs_uneducated_event <- this.inherit("scripts/events/event", {
 			{
 				this.Characters.push(_event.m.Cultist.getImagePath());
 				this.Characters.push(_event.m.Uneducated.getImagePath());
-				_event.m.Cultist.worsenMood(2.0, "被剥夺了转化的机会，准备转化的是 " + _event.m.Uneducated.getName());
+				_event.m.Cultist.worsenMood(2.0, "未获准劝化" + _event.m.Uneducated.getName());
 
 				if (_event.m.Cultist.getMoodState() < this.Const.MoodState.Neutral)
 				{

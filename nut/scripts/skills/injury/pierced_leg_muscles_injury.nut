@@ -5,7 +5,7 @@ this.pierced_leg_muscles_injury <- this.inherit("scripts/skills/injury/injury", 
 		this.injury.create();
 		this.m.ID = "injury.pierced_leg_muscles";
 		this.m.Name = "腿部肌肉穿孔";
-		this.m.Description = "被刺穿的腿部肌肉使得突然快速行动即使可能，也会是一段痛苦的经历。";
+		this.m.Description = "腿部肌肉被刺穿，想突然发力做个快速动作，即便勉强办得到，也会疼得要命。";
 		this.m.Type = this.m.Type | this.Const.SkillType.TemporaryInjury;
 		this.m.DropIcon = "injury_icon_11";
 		this.m.Icon = "ui/injury/injury_icon_11.png";

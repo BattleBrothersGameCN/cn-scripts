@@ -22,7 +22,7 @@ this.shellshocked_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色在附近的臼炮炮火中受到冲击。他们头晕耳鸣，他们视力模糊，他们有点找不着北。效果会在 [color=" + this.Const.UI.Color.NegativeValue + "]" + this.m.TurnsLeft + "[/color] 回合中慢慢消退。";
+		return "一发臼炮弹在该角色附近爆炸，震得他耳鸣眼花，一时有些辨不清方向。效果会在 [color=" + this.Const.UI.Color.NegativeValue + "]" + this.m.TurnsLeft + "[/color] 回合中慢慢消退。";
 	}
 
 	function getTooltip()

@@ -12,7 +12,7 @@ this.march_wear_and_tear_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 50.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "%terrainImage%{周游世界对士兵们造成了一定的磨损。每当雇佣兵脱下靴子时，你都能看到血液透过他的袜子渗出来。他们积累了疮痛和疖子。一名士兵剥下他的脚趾肉，表示他后悔这样做，你点了点头。总的来说，这是长期在路上付出的代价。}",
+			Text = "%terrainImage%{连日四处行军，队员们的脚都磨坏了。每当雇佣兵脱下靴子时，你都能看到血液透过他的袜子渗出来。他们脚上生满了疮和疖子。一个队员从脚趾上撕下一块皮肉，随即就说后悔了，你点了点头。总的来说，这是长期在路上付出的代价。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -31,7 +31,7 @@ this.march_wear_and_tear_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Tailor != null)
 				{
 					this.Options.push({
-						Text = "也许我们可以用现有的东西做些新鲜的包装？",
+						Text = "要不就用手头的东西做些新裹脚布？",
 						function getResult( _event )
 						{
 							return "Tailor";
@@ -55,7 +55,7 @@ this.march_wear_and_tear_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Thief != null)
 				{
 					this.Options.push({
-						Text = "Wait. %streetrat%，你看起来有话要说？",
+						Text = "等等，%streetrat%，你看起来有话要说？",
 						function getResult( _event )
 						{
 							return "Thief";
@@ -116,13 +116,13 @@ this.march_wear_and_tear_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Tailor",
-			Text = "%terrainImage%{%tailor% 裁缝用两根手指摩擦下巴，终于伸手指向前方。%SPEECH_ON%我想到了！各位，把你们所有没用或破烂的衣服都给我。每一件都要。拿过来。没错，那确实是破烂，%otherbrother%。你最喜欢的衬衫？见神就拜，还是先给我。谢谢。%SPEECH_OFF%裁缝收集了一大堆废弃的衣服，并开始他的工作。他剪来剪去，不时停顿。常常不确定自己的工作。但是最终他展示了成果。一堆新的袜子和足够的小碎布撕成可以用来绷带的大小。他还穿着一套令人惊讶的花哨新装，你完全不知道他是如何制造的。}",
+			Text = "%terrainImage%{裁缝%tailor%用两根手指摩擦下巴，终于伸手指向前方。%SPEECH_ON%我想到了！各位，把你们所有没用或破烂的衣服都给我。每一件都要。拿过来。没错，那确实是破烂，%otherbrother%。你最喜欢的衬衫？诸神在上，赶紧给我吧。谢谢。%SPEECH_OFF%裁缝收集了一大堆废弃的衣服，并开始他的工作。他剪剪停停，总是拿不定主意。最后他终于亮出了成果——一堆新袜子，剩下的布头还够再做些绷带。他还穿着一套令人惊讶的花哨新装，你完全不知道他是如何制造的。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "如果我以前见过的话现在那是一个魔法师。",
+					Text = "这可真是个变戏法的高手。",
 					function getResult( _event )
 					{
 						return 0;
@@ -133,7 +133,7 @@ this.march_wear_and_tear_event <- this.inherit("scripts/events/event", {
 			function start( _event )
 			{
 				this.Characters.push(_event.m.Tailor.getImagePath());
-				_event.m.Tailor.improveMood(1.0, "用布屑给自己做点好东西");
+				_event.m.Tailor.improveMood(1.0, "用碎布给自己做了件好衣裳");
 
 				if (_event.m.Tailor.getMoodState() >= this.Const.MoodState.Neutral)
 				{
@@ -157,7 +157,7 @@ this.march_wear_and_tear_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Vagabond",
-			Text = "%terrainImage%{在行走这个世界方面，%travelbro%可谓老当益壮。他嘲笑着身为佣兵的同伴们的困境。%SPEECH_ON%啊，这才像话！别管疼痛，伙计们，拥抱酸痛吧！%SPEECH_OFF%战团一致反驳他，但这名路人却高高兴兴地蹬动着脚趾。你甚至没有注意到他脱下了鞋，他的脚已经被老茧包裹着，让你误以为是鞋子的皱褶和骨头隆起！}",
+			Text = "%terrainImage%{论起走南闯北，没人比%travelbro%更有经验。他看着同伴的窘态笑了起来。%SPEECH_ON%啊，这才像话！别管疼痛，伙计们，拥抱酸痛吧！%SPEECH_OFF%队员们异口同声地叫他闭嘴，可这老行家还在乐呵呵地扭着脚趾。你这才发现他早就脱了靴子。他脚上的茧子厚得让你把那些骨节分明的脚趾当成了靴皮上的褶子！}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -217,7 +217,7 @@ this.march_wear_and_tear_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Thief",
-			Text = "%terrainImage%{%thief% 小偷靠近你，你走开，把手放进口袋里，问他想干啥。他咧嘴一笑，回答道。%SPEECH_ON%好吧，队长，我跟你说实话。上次我们在镇上停留时，我拿了一个盲和平主义者的东西。什么？我有个疼牙。没必要花钱修复老天爷给我的东西。不过，我把我的牙齿修好了。看见了吗? 真是个好笑容，对吧？但是，之后我觉得浑身都疼，真的哪儿都疼！所以我又去拜访了那个和平主义者，然后…%SPEECH_OFF% 你打断了这个男人，询问他偷了多少东西。他拿出了一袋药物。他骄傲地双手叉腰，用他扭曲的笑容凝视着这个世界。%SPEECH_ON%不用多说，我现在不再疼了。%SPEECH_OFF%} ",
+			Text = "%terrainImage%{小偷%thief%悄悄凑到你身旁。你往旁边挪了挪，把手放进口袋里，问他想干啥。他咧嘴一笑，回答道。%SPEECH_ON%好吧，队长，我跟你说实话。上次我们在镇上停留时，我顺了个瞎眼和事佬的货。什么？我牙疼。旧神给的牙，凭什么还得花钱修？反正我的牙是治好了。看见没？这笑容多好看，对吧？但是，之后我觉得浑身都疼，真的哪儿都疼！所以我又去拜访了那个和事佬，然后……%SPEECH_OFF%你打断了这个男人，询问他偷了多少东西。他拿出了一袋药物。他骄傲地双手叉腰，用他扭曲的笑容凝视着这个世界。%SPEECH_ON%不用多说，我现在不再疼了。%SPEECH_OFF%} ",
 			Image = "",
 			List = [],
 			Characters = [],

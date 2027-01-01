@@ -3,7 +3,7 @@ this.unhold_potion_effect <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "effects.unhold_potion";
-		this.m.Name = "细胞高活性增长";
+		this.m.Name = "细胞急速增殖";
 		this.m.Icon = "skills/status_effect_145.png";
 		this.m.IconMini = "";
 		this.m.Overlay = "status_effect_145";
@@ -16,7 +16,7 @@ this.unhold_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "该角色的身体已经变异，以非自然的速度生长。在战斗中，这会导致他们的伤口在瞬间关闭和愈合。在战斗之外，它会导致不可理喻的生长，无法满足的口渴和令人作呕的长指甲。你曾经看见他们用菜刀割破了两只胳膊，疯狂地尖叫着这是“唯一的控制方式”。奇怪。";
+		return "该角色的身体发生了突变，以异乎寻常的速度生长。打起仗来，伤口转眼便能愈合。平时却会长出难看的肉瘤，渴得喝多少水都不够，指甲也长得令人作呕。有一次你亲眼见他用切肉刀划破双臂，发疯似的尖叫，说“只有这样才压得住”。怪事。";
 	}
 
 	function getTooltip()

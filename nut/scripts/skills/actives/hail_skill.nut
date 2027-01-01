@@ -4,7 +4,7 @@ this.hail_skill <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.ID = "actives.hail";
 		this.m.Name = "劈头盖脸";
-		this.m.Description = "瞄准对手的头。三个头的每一个都可以单独命中并造成武器伤害的三分之一，并能绕过盾牌的掩护。";
+		this.m.Description = "瞄准对手的头部。三颗锤头分别判定是否命中，每颗命中时造成武器伤害的三分之一，并能越过或绕开盾牌的掩护。";
 		this.m.Icon = "skills/active_126.png";
 		this.m.IconDisabled = "skills/active_126_sw.png";
 		this.m.Overlay = "active_126";
@@ -50,7 +50,7 @@ this.hail_skill <- this.inherit("scripts/skills/skill", {
 				id = 9,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = "有 [color=" + this.Const.UI.Color.PositiveValue + "]100%[/color] 几率命中头部\'"
+				text = "有 [color=" + this.Const.UI.Color.PositiveValue + "]100%[/color] 几率命中头部"
 			},
 			{
 				id = 7,

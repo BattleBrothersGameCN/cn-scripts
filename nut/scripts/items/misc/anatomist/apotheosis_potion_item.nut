@@ -5,7 +5,7 @@ this.apotheosis_potion_item <- this.inherit("scripts/items/misc/anatomist/anatom
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.apotheosis_potion";
 		this.m.Name = "登神长阶药剂";
-		this.m.Description = "这种神奇的混合物是人体解剖学研究成果的顶峰。很少有人知道它的存在，他们声称，喝下它就能让人升华到一种更高的境界，一种超越人类的东西。";
+		this.m.Description = "这种神奇的混合物是人体解剖学研究成果的顶峰。很少有人知道它的存在，他们声称，喝下它就能让人升华到超越凡人的境界。";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_10.png";
 		this.m.Value = 0;

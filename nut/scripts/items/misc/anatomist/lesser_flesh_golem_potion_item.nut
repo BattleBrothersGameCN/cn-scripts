@@ -5,7 +5,7 @@ this.lesser_flesh_golem_potion_item <- this.inherit("scripts/items/misc/anatomis
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.lesser_flesh_golem_potion";
 		this.m.Name = "变化药剂";
-		this.m.Description = "这种难闻的合剂由一头血肉魔像的遗体蒸馏而成，具有治疗关节肿痛，健体增肌，提高视力等功效！疗效因个体有所差异。";
+		this.m.Description = "这种味道糟透的合剂从血肉魔像的残骸中蒸馏而来，据称能缓解关节疼痛、增长肌肉，甚至改善视力！效果概不保证。";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_42.png";
 		this.m.Value = 0;

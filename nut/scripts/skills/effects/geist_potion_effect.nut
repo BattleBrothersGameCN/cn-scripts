@@ -16,7 +16,7 @@ this.geist_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色能够分泌一种在受刺激时快速振动的物质。当应用于武器时，这会产生强大的动能力量，有助于穿透护甲。";
+		return "该角色能分泌一种受到刺激就会快速振动的物质。将它涂在武器上，便能产生强劲的冲力，帮助武器穿透护甲。";
 	}
 
 	function getTooltip()

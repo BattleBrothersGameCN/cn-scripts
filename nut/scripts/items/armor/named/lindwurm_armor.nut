@@ -9,7 +9,7 @@ this.lindwurm_armor <- this.inherit("scripts/items/armor/named/named_armor", {
 			"林德蠕龙鳞片",
 			"龙皮",
 			"蜥蜴外衣",
-			"林德蠕龙胄",
+			"林德蠕龙甲胄",
 			"林德蠕龙外衣",
 			"蠕龙鳞片",
 			"林德蠕龙外套"

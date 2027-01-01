@@ -53,7 +53,7 @@ this.skeleton_warrior_potion_item <- this.inherit("scripts/items/misc/anatomist/
 			id = 11,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "\'盾墙\' 技能的疲劳值产生量降低 [color=" + this.Const.UI.Color.PositiveValue + "]" + 100 * (1 - this.Const.Combat.WeaponSpecFatigueMult) + "%[/color]"
+			text = "使用“盾墙”产生的疲劳值减少 [color=" + this.Const.UI.Color.PositiveValue + "]" + 100 * (1 - this.Const.Combat.WeaponSpecFatigueMult) + "%[/color]"
 		});
 		result.push({
 			id = 65,

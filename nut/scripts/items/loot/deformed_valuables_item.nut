@@ -5,7 +5,7 @@ this.deformed_valuables_item <- this.inherit("scripts/items/item", {
 		this.item.create();
 		this.m.ID = "misc.deformed_valuables";
 		this.m.Name = "变形的财宝";
-		this.m.Description = "巨魔虽笨但体格强壮，他们喜欢把值钱的东西揉捏变形成方便携带的球。";
+		this.m.Description = "巨魔虽笨拙，力气却大得惊人。它们常把找到的财宝揉成一团，扭曲变形，倒是方便携带。";
 		this.m.Icon = "loot/southern_05.png";
 		this.m.SlotType = this.Const.ItemSlot.None;
 		this.m.ItemType = this.Const.Items.ItemType.Misc | this.Const.Items.ItemType.Loot;

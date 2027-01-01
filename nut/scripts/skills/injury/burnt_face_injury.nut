@@ -5,7 +5,7 @@ this.burnt_face_injury <- this.inherit("scripts/skills/injury/injury", {
 		this.injury.create();
 		this.m.ID = "injury.burnt_face";
 		this.m.Name = "面部烧伤";
-		this.m.Description = "脸部和眼睛上的烧伤结痂导致难以看到和聚焦目标。";
+		this.m.Description = "脸部和眼部多处烧伤，让人难以看清目标、集中注意力。";
 		this.m.Type = this.m.Type | this.Const.SkillType.TemporaryInjury;
 		this.m.DropIcon = "injury_icon_48";
 		this.m.Icon = "ui/injury/injury_icon_48.png";

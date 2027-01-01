@@ -5,7 +5,7 @@ this.trader_follower <- this.inherit("scripts/retinue/follower", {
 		this.follower.create();
 		this.m.ID = "follower.trader";
 		this.m.Name = "商人";
-		this.m.Description = "南方商人以他们的易货技巧闻名。能说服这样一位讨价还价的高手加入你的战团，你肯定是捡了个大便宜。";
+		this.m.Description = "南方商人以讨价还价的本事闻名。你竟能说动这么一位砍价高手加入战团，真够走运的。还只花了这么点钱！";
 		this.m.Image = "ui/campfire/trader_01";
 		this.m.Cost = 3500;
 		this.m.Effects = [

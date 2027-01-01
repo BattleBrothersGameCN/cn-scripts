@@ -5,7 +5,7 @@ this.brain_damage_injury <- this.inherit("scripts/skills/injury_permanent/perman
 		this.permanent_injury.create();
 		this.m.ID = "injury.brain_damage";
 		this.m.Name = "脑损伤";
-		this.m.Description = "这个角色头部受到过的重击把里面的东西震到了，确切的说是震坏了，降低了他的认知能力。从好的方面来说，他可能蠢到想不起来逃跑了。";
+		this.m.Description = "头上挨的那记重击把脑袋里的东西震得够呛，反正没让该角色变得更聪明。好处是，他如今也许已经蠢到不知道什么时候该逃命了。";
 		this.m.Icon = "ui/injury/injury_permanent_icon_12.png";
 	}
 

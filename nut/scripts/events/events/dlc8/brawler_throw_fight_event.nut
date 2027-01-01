@@ -10,7 +10,7 @@ this.brawler_throw_fight_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 100.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_51.png[/img]{没有提前通知你，斗士%brawler%自作主张地参加了一场武斗比赛，并已经进入了决赛。他在第一轮比赛中轻易地击败了所有对手，成为夺冠的热门人选。 \n\n然而，一些非常强大的博彩经纪人对%brawler%已经让他们损失了大量的资金感到不满。知道他与你在一起，他们请求你告诉%brawler%放弃比赛并故意输掉比赛。作为回报，你将获得他们的获胜份额，这无疑会相当可观...}",
+			Text = "[img]gfx/ui/events/event_51.png[/img]{格斗家%brawler%招呼都没跟你打一声，就擅自报了场搏斗锦标赛，如今已经一路打进了决赛。此前每一场他都在第一回合就轻松打垮对手，成了夺冠的头号热门。\n\n不过，几个很有势力的赌局庄家已经在%brawler%身上赔了一大笔钱，对此很不高兴。他们知道他是你的手下，便请你吩咐%brawler%假装被击倒，故意输掉比赛。作为回报，你能从他们赢的钱里分到一定比例的抽头，那肯定是笔不小的数目……}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -24,7 +24,7 @@ this.brawler_throw_fight_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "他不会认输。",
+					Text = "他不会故意输的。",
 					function getResult( _event )
 					{
 						local outcome = this.Math.rand(1, 100);
@@ -45,7 +45,7 @@ this.brawler_throw_fight_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "什么？根本就不会有战斗！",
+					Text = "什么？这场比赛干脆别打了！",
 					function getResult( _event )
 					{
 						return "G";
@@ -61,13 +61,13 @@ this.brawler_throw_fight_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_06.png[/img]{你让 %brawler% 故意输掉比赛。不出所料，他对此不满，但你提醒他，你是战团的队长，虽然上场打架的是他。但现在因为第三方与你做生意，所以这场比赛也就成了战团的事情。他叹了口气并点了点头。\n\n当打斗开始后，正如指示的那样，%brawler% 故意吃了几个拳头，然后“假装”被击倒，避开了一招弱弱的拳击。观众欢呼，弱者欢呼，在擂台上跑来跑去，举手欢呼。比赛结束后，赌博经纪人过来为刚刚”交易“支付了 %reward% 克朗。其中一位经纪人瞥向 %brawler%。%SPEECH_ON%该死，伙计，如果刚刚被人识穿了得引发骚乱。你真应该去学学怎样演戏，刚刚 KO 你的那拳还不如媳妇打屁股。下次等到有力的勾拳才演，好吗？%SPEECH_OFF% 格斗家笑了笑，但他的笑容很勉强。他为了一些克朗而丢尽了自尊。在 %townname% 某个地方，你能听到人们欢呼着另一位格斗家的名字。}",
+			Text = "[img]gfx/ui/events/event_06.png[/img]{你让 %brawler% 故意输掉比赛。不出所料，他对此不满，但你提醒他，你是战团的队长。虽说打拳是他的事，可既然有人找你谈起了这笔生意，他的事也就成了你的事。他叹了口气并点了点头。\n\n比赛一开始，%brawler%按吩咐挨了几拳，接着吃了一记软绵绵的刺拳，便打着转儿倒下，演了出“当场昏厥”的好戏。观众席上吼声震天，原本不被看好的对手高举双手，欢叫着绕场奔跑。赛后，赌局庄家送来%reward%克朗，酬谢他故意输拳。其中一人瞥了眼%brawler%。%SPEECH_ON%他娘的，伙计，刚才要是有人细看，非得闹翻天不可。你该去学学演戏，那记定胜负的拳头连个婊子的嘴唇都打不破。下次等人家来记后手直拳，或者结结实实的勾拳再倒，成不？%SPEECH_OFF%格斗家笑了笑，笑得很勉强。他为了几枚克朗丢尽了脸。你能听见%townname%某处的镇民正高呼着另一位拳手的名字。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "他会克服的。",
+					Text = "他会想开的。",
 					function getResult( _event )
 					{
 						return 0;
@@ -85,7 +85,7 @@ this.brawler_throw_fight_event <- this.inherit("scripts/events/event", {
 					text = "你获得了[color=" + this.Const.UI.Color.PositiveEventValue + "]400[/color]克朗"
 				});
 				_event.m.Brawler.worsenMood(0.5, "被告知放水");
-				_event.m.Brawler.worsenMood(2.0, "输掉了一场战斗比赛。");
+				_event.m.Brawler.worsenMood(2.0, "输掉了一场搏斗锦标赛");
 
 				if (_event.m.Brawler.getMoodState() < this.Const.MoodState.Neutral)
 				{
@@ -100,13 +100,13 @@ this.brawler_throw_fight_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_06.png[/img]{你让 %brawler% 故意输掉比赛。不出所料，他对此不满，但你提醒他，你是战团的队长，虽然上场打架的是他。但现在因为第三方与你做生意，所以这场比赛也就成了战团的事情。他叹了口气并点了点头。\n\n当打斗开始后，%brawler%按照指示在被一拳打中后迅速倒下。他趴着擂台地上盯着你，眼中仿佛燃烧着火焰。你示意他别再起来，但他却站起来，很快用一连串的勾拳和上勾拳将另一位斗士击败。他赢得了比赛，被人群抬出了竞技场。你急忙跟着他们去看他去哪里，却在小巷里找到他被打得面目全非。他冲你露出了一个微笑。%SPEECH_ON%那些博彩经纪人不高兴了，但去他们的。他们本应该在我的荣誉上下注。%SPEECH_OFF% 他失去了知觉。}",
+			Text = "[img]gfx/ui/events/event_06.png[/img]{你让 %brawler% 故意输掉比赛。不出所料，他对此不满，但你提醒他，你是战团的队长。虽说打拳是他的事，可既然有人找你谈起了这笔生意，他的事也就成了你的事。他叹了口气并点了点头。\n\n当打斗开始后，%brawler%按照指示在被一拳打中后迅速倒下。他倒在场地上，抬眼盯着你，眼中仿佛燃烧着火焰。你示意他别再起来，但他却站起来，很快用一连串的平勾拳和上勾拳将另一位斗士击败。他赢得了比赛，被人群抬出了竞技场。你赶紧追上去找他，结果在一条小巷里发现了他，已被打得面目全非。他冲你露出了一个微笑。%SPEECH_ON%那帮庄家不乐意了，去他妈的。他们早该押我这点儿自尊心的。%SPEECH_OFF%他昏了过去。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "我已经厌倦了赌博，我自己也是。",
+					Text = "反正我这阵子算是赌够了。",
 					function getResult( _event )
 					{
 						return 0;
@@ -139,7 +139,7 @@ this.brawler_throw_fight_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_06.png[/img]{你告诉赌博经纪人，%brawler%会按他的意愿打架。经纪人们不想与雇佣兵为敌，不再争论这个问题。他们离开了，甚至没有让你下注。不过，你现在知道了有一场比赛，于是你去观看这场%brawler%彻底战胜%townname% 最好的格斗家的比赛。比赛的结果是多么的显而易见，以至于几乎所有人都押注在 %brawler% 身上，这导致赌博经纪人出现了挤兑。冲突爆发，一些赌徒和经纪人开始互相殴打。虽然这场比赛没有赚到钱，但%brawler%很高兴能成为%townname%的冠军。}",
+			Text = "[img]gfx/ui/events/event_06.png[/img]{你告诉赌局庄家，%brawler%想怎么打就怎么打。他们不想得罪佣兵，没再争辩，没等你给自己人下注就走了。既然知道有比赛，你便去观战，亲眼看着%brawler%把%townname%最好的格斗家打得落花流水。胜负早就明摆着，所有人都押了%brawler%，这下全都涌去找庄家兑钱。场面一乱，几个赌徒和庄家干脆打了起来。虽然这场比赛没有赚到钱，但%brawler%很高兴能成为%townname%的冠军。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -201,7 +201,7 @@ this.brawler_throw_fight_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_06.png[/img]{你告诉赌博经纪人，%brawler% 会随心所欲地打战斗。他们不想和雇佣军队长纠缠在一起，只是点了点头，退了回去。正如预料的那样，%brawler% 赢得了这场战斗，而且结果很明显。他成了%townname%的话题，你让他去和农民们一起庆祝。几个小时过去了，你意识到你有一段时间没有见到他了。你走进城里去找他，发现他躺在一个小巷里，膝盖被砸碎了，主手已经被锤成了肉泥，眼睛肿成了一条缝。你向他喊话并跑过去。他抬起头来。%SPEECH_ON%队长？Ayy队长，很高兴听到你的声音。不用担心我，这是值得的。%SPEECH_OFF%他晕了过去。你把他带回了战团考虑追杀经纪人，但是你知道他们不会这么做，除非他们事先准备好了后路。}",
+			Text = "[img]gfx/ui/events/event_06.png[/img]{你告诉赌局庄家，%brawler%想怎么打就怎么打。他们不想跟佣兵队长纠缠，只是点点头就退开了。不出所料，%brawler%赢了比赛，双方实力悬殊，压根没什么悬念。他成了%townname%的话题，你让他去和农民们一起庆祝。几个小时过去了，你意识到你有一段时间没有见到他了。你走进城里去找他，发现他躺在一个小巷里，膝盖被砸碎了，打前手拳的那只手被锤成了肉泥，眼睛肿得睁不开。你向他喊话并跑过去。他抬起头来。%SPEECH_ON%队长？哎，队长，很高兴听到你的声音。不用担心我，这是值得的。%SPEECH_OFF%他晕了过去。你把他背回战团，寻思着要不要去追杀那几个庄家。可你知道，他们要不是事先安排好了怎么出城跑路，绝不会下这个手。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -267,7 +267,7 @@ this.brawler_throw_fight_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "F",
-			Text = "[img]gfx/ui/events/event_06.png[/img]{你告诉赌博经纪人，%brawler%会按他的意愿打架。经纪人们不想与雇佣兵为敌，不再争论这个问题。他们离开了，甚至没有让你下注。然而，你现在知道了有一个比赛，于是你去观看比赛。%brawler%这个家伙丝毫不顾对手的动作，一上场就胡乱打出左右勾拳。没有一个勾拳可以威胁到他的对手，他的对手认真起来，然后尖叫着打出了一击绝望的勾拳。%brawler%的头被打歪了，他失去了意识倒在地上。群众顿时沸腾起来，至少那些没有输钱的人是这样。一名赌徒数他的钱时走到你面前，面带微笑地说到。%SPEECH_ON%最好还是去接你的伙计吧。%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_06.png[/img]{你告诉赌局庄家，%brawler%想怎么打就怎么打。他们不想得罪佣兵，没再争辩，没等你给自己人下注就走了。既然知道有比赛，你便去观战。%brawler%一开场就左右勾拳连发，压根没把对手的本事放在眼里，连记铺垫的刺拳都没打。对手抱紧架势防守，随后大吼一声，拼命挥出一记勾拳。%brawler%的脑袋猛地转向一旁，当场昏倒在地。观众顿时沸腾起来，至少那些没输掉一大堆克朗的人是这样。一名赌徒边数钱边走到你面前，咧嘴笑道。%SPEECH_ON%最好还是去接你的伙计吧。%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -306,7 +306,7 @@ this.brawler_throw_fight_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "G",
-			Text = "[img]gfx/ui/events/event_64.png[/img]{你突然宣布 %brawler% 不再参加比赛。两个派系都感到震惊。经纪人们轻松了口气并叹了口气。他们损失巨大，但至少现在有一些模糊的理由来止损。至于 %brawler%，他对你的决定非常失望。你跟他解释说 %companyname% 需要他们所有的战斗人员在最佳状态下完成实际任务。你不能冒着他在某个乡间冠军争夺战中受伤的风险。}",
+			Text = "[img]gfx/ui/events/event_64.png[/img]{你突然宣布%brawler%不再参加比赛。两边都吃了一惊。庄家们擦了擦额头，叹了口气。他们虽赔了不少钱，但至少现在总算有个模糊的由头能止损了。至于%brawler%，他对你的决定大为光火。你跟他解释说%companyname%得让所有弟兄保持最佳状态，好去干佣兵的正经活儿。你不能冒着他在某个乡间冠军争夺战中受伤的风险。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -323,7 +323,7 @@ this.brawler_throw_fight_event <- this.inherit("scripts/events/event", {
 			function start( _event )
 			{
 				this.Characters.push(_event.m.Brawler.getImagePath());
-				_event.m.Brawler.worsenMood(2.0, "被拒绝参加战斗比赛");
+				_event.m.Brawler.worsenMood(2.0, "没能获准参加搏斗锦标赛");
 
 				if (_event.m.Brawler.getMoodState() < this.Const.MoodState.Neutral)
 				{

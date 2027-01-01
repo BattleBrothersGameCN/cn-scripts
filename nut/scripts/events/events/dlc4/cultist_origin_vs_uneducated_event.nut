@@ -101,7 +101,7 @@ this.cultist_origin_vs_uneducated_event <- this.inherit("scripts/events/event", 
 			{
 				this.Characters.push(_event.m.Cultist.getImagePath());
 				this.Characters.push(_event.m.Uneducated.getImagePath());
-				_event.m.Cultist.worsenMood(1.0, "被剥夺了转化他人为邪教徒的机会，本将转化" + _event.m.Uneducated.getName());
+				_event.m.Cultist.worsenMood(1.0, "未获准劝化" + _event.m.Uneducated.getName());
 
 				if (_event.m.Cultist.getMoodState() < this.Const.MoodState.Neutral)
 				{

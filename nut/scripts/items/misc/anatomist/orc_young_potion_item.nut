@@ -53,7 +53,7 @@ this.orc_young_potion_item <- this.inherit("scripts/items/misc/anatomist/anatomi
 			id = 11,
 			type = "text",
 			icon = "ui/icons/armor_damage.png",
-			text = "攻击有[color=" + this.Const.UI.Color.PositiveValue + "]+10%[/color] 抗甲效果"
+			text = "攻击有[color=" + this.Const.UI.Color.PositiveValue + "]+10%[/color] 的对甲伤害加成"
 		});
 		result.push({
 			id = 65,

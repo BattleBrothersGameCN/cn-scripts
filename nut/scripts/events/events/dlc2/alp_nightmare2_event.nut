@@ -11,7 +11,7 @@ this.alp_nightmare2_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 100.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_05.png[/img]{你去查看库存，却发现%addict%半垂不挂地躺在一个桶里，四肢悬在桶外，他的肚子上收集了许多小瓶。他用昏暗、红肿的眼睛盯着你，抱着他的眼窝，就像所有的血液都涌到那里一样。你问他到底发生了什么，%addict%只是微笑着说。%SPEECH_ON%做吧，队长，做你必须做的事情。因为我已经赢了。%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_05.png[/img]{你去查看库存，却发现%addict%半个身子陷在桶里，四肢悬在桶外，肚子上堆了好些药瓶。他用昏暗、红肿的眼睛盯着你，眼窝发紫，就像所有的血液都涌到那里一样。你问他到底发生了什么，%addict%只是微笑着说。%SPEECH_ON%做吧，队长，做你必须做的事情。因为我已经赢了。%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -33,7 +33,7 @@ this.alp_nightmare2_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "够了。我要把这个该死的恶魔从你身上赶出来！",
+					Text = "够了。我要用鞭子把这个该死的恶魔从你身上抽出去！",
 					function getResult( _event )
 					{
 						return "B";
@@ -54,7 +54,7 @@ this.alp_nightmare2_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_38.png[/img]{你们把%addict%押到了临时的鞭刑柱边。他无力地倚靠在木头上，指尖散开着，还不停地捏着和握着。他看起来像在追蝴蝶，当%otherbrother%用鞭子狠狠地抽打他时，他带着那种缺席的神情。\n\n起初，鞭打没有任何效果，即使它扫过那人的背部，留下了新月形的血痕。但几次鞭打之后，他清醒了过来开始尖叫。你走过去面对他，问他是否愿意戒掉他的瘾。他急忙点头。你让他再次挨鞭子，并再次询问。他又点点头。再一次的鞭打，再一次的问题，再一次的答案。最后，%otherbrother%收紧鞭子，将它卷起来。%SPEECH_ON%他死了，长官。%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_38.png[/img]{你们把%addict%押到了临时的鞭刑柱边。他无力地倚靠在木头上，指尖散开着，还不停地捏着和握着。他看起来像在追蝴蝶，当%otherbrother%用鞭子狠狠地抽打他时，他带着那种茫然的神情。\n\n起初，鞭打没有任何效果，即使它扫过那人的背部，留下了新月形的血痕。但几次鞭打之后，他清醒了过来开始尖叫。你走过去面对他，问他是否愿意戒掉他的瘾。他急忙点头。你让他再次挨鞭子，并再次询问。他又点点头。再一次的鞭打，再一次的问题，再一次的答案。最后，%otherbrother%松了鞭子，将它卷起来。%SPEECH_ON%他死了，长官。%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -103,7 +103,7 @@ this.alp_nightmare2_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_39.png[/img]{你冲上前去，想抬起那个人的头，只发现那是一只系在长矛上的陶罐。退后一步，你撞到了%addict%，他正在整理库存。%SPEECH_ON%队长，你还好吧？%SPEECH_OFF%你点点头，询问他药水的存货情况。他笑了笑%。%SPEECH_ON%已经全都统计清楚了。我要再数一遍吗？%SPEECH_OFF%你叫他去数其他的东西，然后去帐篷里喝一杯。转身时，一道苍白的身影从箱子边上飘了出来。你拔出剑，追了过去，只发现是一张在风中飘荡的布片。}",
+			Text = "[img]gfx/ui/events/event_39.png[/img]{你冲上前去，想抬起那个人的头，只发现那是一只系在长矛上的陶罐。退后一步，你撞到了%addict%，他正在整理库存。%SPEECH_ON%队长，你还好吧？%SPEECH_OFF%你点点头，询问他药剂的存货情况。他笑了笑。%SPEECH_ON%已经全都统计清楚了。我要再数一遍吗？%SPEECH_OFF%你叫他去数其他的东西，然后去帐篷里喝一杯。转身时，一道苍白的身影从箱子边上飘了出来。你拔出剑，追了过去，只发现是一张在风中飘荡的布片。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -147,7 +147,7 @@ this.alp_nightmare2_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_05.png[/img]{你让那个人走了，但是当你转过身去的时候，你听到了玻璃破裂的声音和那个人的喉咙发出的咕噜声。你回过头来，发现%addict%弯下腰，脖子上挂着绞肉机，正在从露出来的喉咙里挑玻璃。你冲过去帮他止血，手感受到他的喉咙像一条搁浅的鱼一样撮动。那个人倒在了地上，他沉重的，死去的身体压在你身上。}",
+			Text = "[img]gfx/ui/events/event_05.png[/img]{你没去管他，但是当你转过身去的时候，你听到了玻璃破裂的声音和那个人的喉咙发出的咕噜声。你回过头来，发现%addict%弯下腰，脖子上的肉被割成了一条条，正在从露出来的喉咙里挑玻璃。你冲过去帮他止血，能感觉到他的喉咙抵着你的手指一张一合，像搁浅的鱼嘴。那个人倒在了地上，带着他全部的重量、毫无生气的重量、死尸般的重量。}",
 			Image = "",
 			List = [],
 			Characters = [],

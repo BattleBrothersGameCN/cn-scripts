@@ -11,13 +11,13 @@ this.hedge_knight_vs_refugee_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 60.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_52.png[/img]%hedgeknight%这个寒鸦骑士走到一位正在吃饭的%refugee%身边。那名前难民看到他耸立的身影，缓缓地转过身来。%SPEECH_ON%干嘛？%SPEECH_OFF%寒鸦骑士哼了一声，吐出一团巨大的痰。他再次哼了一声。%SPEECH_ON%你从家里逃了出来。你看着它被火焰吞噬，却选择了背对火源逃走。这个战团现在是你的家，那么现在是什么使你停止逃离火焰？%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_52.png[/img]流浪骑士%hedgeknight%走到正在吃饭的%refugee%身边。那名前难民看到他耸立的身影，缓缓地转过身来。%SPEECH_ON%干嘛？%SPEECH_OFF%流浪骑士哼了一声，吐出一口婴儿胳膊那么大的浓痰。他再次哼了一声。%SPEECH_ON%你从家里逃了出来。你看着它被火焰吞噬，却扭头就跑，连救火都不肯。战团现在是你的家。再遇上大火，谁能保证你不会又撒腿就跑？%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "来吧，%hedgeknight%。 停下来！",
+					Text = "够了，%hedgeknight%。别说了！",
 					function getResult( _event )
 					{
 						return "B";
@@ -25,7 +25,7 @@ this.hedge_knight_vs_refugee_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "你可以自己解决这个问题。",
+					Text = "你们自己解决吧。",
 					function getResult( _event )
 					{
 						return "C";
@@ -41,7 +41,7 @@ this.hedge_knight_vs_refugee_event <- this.inherit("scripts/events/event", {
 				if (_event.m.OtherGuy != null)
 				{
 					this.Options.push({
-						Text = "Wait. %streetrat%，你看起来有话要说？",
+						Text = "等等，%streetrat%，你看起来有话要说？",
 						function getResult( _event )
 						{
 							return "D";
@@ -54,7 +54,7 @@ this.hedge_knight_vs_refugee_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_52.png[/img]你踏前一步，告诉这个乞丐骑士别把自己的自尊心挂在嘴边。战团不是为了满足他的虚荣心而来的。这个身材魁梧的男人大笑着下了车。%SPEECH_ON%正如您所说，先生。我可不想惹起和公主打架。%SPEECH_OFF%战团人大笑起来，但是难民只是凝视着他碗里的食物，就像有人在里面吐口水一样。",
+			Text = "[img]gfx/ui/events/event_52.png[/img]你上前一步，叫流浪骑士闭嘴。战团不是为了满足他的虚荣心而来的。这个身材魁梧的男人大笑着退到一旁。%SPEECH_ON%正如您所说，先生。我可不想跟咱们战团的小公主打架。%SPEECH_OFF%战团众人哄堂大笑，但是难民只是凝视着他碗里的食物，就像有人在里面吐口水一样。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -95,7 +95,7 @@ this.hedge_knight_vs_refugee_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_06.png[/img]你没有干涉。那个棘骑继续说道。%SPEECH_ON%我对你的痛苦没有任何同情心，明白吗？%SPEECH_OFF%难民点了点头。%SPEECH_ON%是啊，但谁又有同情你呢？%SPEECH_OFF%%refugee%的手臂迅速向前，将盘子翻到了篝火里。叉子卡在了 %hedgeknight% 的大腿上，%refugee% 拔也拔不出来，就像卡在橡木树干里一样。 棘骑咬紧牙关，扑倒在难民身上，将他摁在地上，让他呼吸着泥土。其它的战团成员都站起来退后了。你向前走了一步，但 %hedgeknight% 伸出手来阻止了你。%SPEECH_ON%好了，小子。你还有一战的资本。%SPEECH_OFF%他拿回叉子，并向外伸出。一滴血在叉齿间淌下来。%SPEECH_ON%你在吃什么？噢，对了，好吃吗？很好，我会和我的那一份加倍一起给你。来，坐下吧。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_06.png[/img]你没有干涉。那个流浪骑士继续说道。%SPEECH_ON%我对你的痛苦没有任何同情心，明白吗？%SPEECH_OFF%难民点点头，抬起头来。%SPEECH_ON%是啊，可谁又会同情你呢？%SPEECH_OFF%%refugee%的手臂迅速向前，将盘子翻到了篝火里。叉子卡在了 %hedgeknight% 的大腿上，%refugee% 拔也拔不出来，就像卡在橡木树干里一样。 流浪骑士咬紧牙关，扑倒在难民身上，将他压倒，两只大手把难民的脑袋死死摁进地里，直到这可怜人吸进满嘴泥土。其它的战团成员都站起来退后了。你向前走了一步，但 %hedgeknight% 伸手拦住你，自己站了起来。%SPEECH_ON%好了，小逃兵，好了。看来你还有点血性。%SPEECH_OFF%他拿回叉子，并向外伸出。一滴血在叉齿间淌下来。%SPEECH_ON%你在吃什么？哦，是吗？好。加上我那份，够你吃双份了。来，坐下吧。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -121,7 +121,7 @@ this.hedge_knight_vs_refugee_event <- this.inherit("scripts/events/event", {
 					icon = "ui/icons/bravery.png",
 					text = _event.m.Refugee.getName() + " 获得了 [color=" + this.Const.UI.Color.PositiveEventValue + "]+" + bravery + "[/color] 决心"
 				});
-				_event.m.Refugee.improveMood(1.0, "得到了一些认可 " + _event.m.HedgeKnight.getName());
+				_event.m.Refugee.improveMood(1.0, "得到了一些认可，来自" + _event.m.HedgeKnight.getName());
 
 				if (_event.m.Refugee.getMoodState() >= this.Const.MoodState.Neutral)
 				{
@@ -132,7 +132,7 @@ this.hedge_knight_vs_refugee_event <- this.inherit("scripts/events/event", {
 					});
 				}
 
-				_event.m.HedgeKnight.improveMood(0.5, "喜欢上了" + _event.m.Refugee.getName() + "一些");
+				_event.m.HedgeKnight.improveMood(0.5, "比以前更喜欢" + _event.m.Refugee.getName() + "一些");
 
 				if (_event.m.HedgeKnight.getMoodState() >= this.Const.MoodState.Neutral)
 				{
@@ -147,13 +147,13 @@ this.hedge_knight_vs_refugee_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_80.png[/img]%streetrat%迈步向前。他指着那个小地主骑士。%SPEECH_ON%你对火焰一窍不通。%SPEECH_OFF%%hedgeknight%笑了，转过身来，弹了弹手指。%SPEECH_ON%我当然知道。我就是火。%SPEECH_OFF%那个卑微的人挺胸直立，双臂交叉。%SPEECH_ON%而我们不是灰烬，而是木柴本身。你是贵族的娼妓，这才是你真正的身份。他们拿高价请你，你便以你的力量和残忍度日，并按照他们的吩咐行动。就像……像妓女一样……%SPEECH_OFF%另一个佣兵举起了手指。%SPEECH_ON%我觉得你在概括我们所有人。我们是雇佣兵。%SPEECH_OFF%另一个佣兵加入进来。%SPEECH_ON%你刚刚把自己跟引火物相比较了？%SPEECH_OFF%%streetrat%揉了揉头。%SPEECH_ON%是这样，对不起，那个小地主骑士刚刚吓到我了，让我忘了我想说的话。%SPEECH_OFF%战团看了看周围，然后爆笑起来，任何敌意都消失了。",
+			Text = "[img]gfx/ui/events/event_80.png[/img]%streetrat%迈步向前。他指着那个流浪骑士。%SPEECH_ON%你对火焰一窍不通。%SPEECH_OFF%%hedgeknight%笑了，转过身来，把指关节捏得咔咔响。%SPEECH_ON%我当然知道。我就是火。%SPEECH_OFF%那个出身低微的汉子不服气地抱起双臂。%SPEECH_ON%而我们不是灰烬，而是木柴本身。你是贵族的娼妓，这才是你真正的身份。他们拿高价请你，你就仗着一身蛮力和一副狠心肠，叫你干什么你就干什么。就像……像妓女一样……%SPEECH_OFF%另一个佣兵举起了手指。%SPEECH_ON%我觉得你在概括我们所有人。我们是雇佣兵。%SPEECH_OFF%另一个佣兵加入进来。%SPEECH_ON%你刚刚把自己跟引火物相比较了？%SPEECH_OFF%%streetrat%揉了揉头。%SPEECH_ON%是啊，说实话，那个流浪骑士刚刚吓到我了，让我忘了我想说的话。%SPEECH_OFF%战团看了看周围，然后爆笑起来，任何敌意都消失了。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "我们为什么要打来打去？",
+					Text = "咱们刚才是为了什么打起来着？",
 					function getResult( _event )
 					{
 						return 0;

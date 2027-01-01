@@ -4,7 +4,7 @@ this.lindwurm_helmet <- this.inherit("scripts/items/helmets/named/named_helmet",
 	{
 		this.named_helmet.create();
 		this.m.ID = "armor.head.lindwurm_helmet";
-		this.m.Description = "其余其上覆盖着的可怖林德蠕龙鳞片，这顶头盔的原主人肯定是一位勇敢而熟练的猎人。鳞片不仅能抵御攻击，还能免受林德蠕龙酸性血液的腐蚀。";
+		this.m.Description = "这顶头盔覆满了令人畏惧的林德蠕龙的鳞片，它的原主人想必是个胆识和身手都过人的猎人。鳞片不仅能抵御攻击，还能免受林德蠕龙酸性血液的腐蚀。";
 		this.m.NameList = [
 			"林德蠕龙之头",
 			"蜥蜴头冠",

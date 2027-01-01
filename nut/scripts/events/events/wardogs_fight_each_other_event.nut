@@ -12,7 +12,7 @@ this.wardogs_fight_each_other_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 100.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_37.png[/img]一连串的狗吠声，接着是压抑的低吼，打断了你的工作。 你离开帐篷看见两条战犬，%randomwardog1% 和 %randomwardog2%在打架。 他们咬在一起争锋相对谁也不让谁。 几个队友试图劝架，但每次当他们出手干预时，战犬就会短暂分开同时向劝架的人咆哮，好像在说这是它们之间的战斗，谁也不许插手。",
+			Text = "[img]gfx/ui/events/event_37.png[/img]一连串的狗吠声，接着是压抑的低吼，打断了你的工作。 你离开帐篷看见两条战犬，%randomwardog1% 和 %randomwardog2% 在打架。 它们死死咬住对方的后颈。 几个队友试图劝架，但每次当他们出手干预时，战犬就会暂时松口，扭头去咬劝架的人，好像在说这是它们之间的战斗，谁也不许插手。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -39,7 +39,7 @@ this.wardogs_fight_each_other_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Houndmaster != null)
 				{
 					this.Options.push({
-						Text = "%houndmaster% 你是驯犬师，把它处理好了！",
+						Text = "%houndmaster%，你是驯犬师，快管管它们！",
 						function getResult( _event )
 						{
 							return "I";
@@ -52,7 +52,7 @@ this.wardogs_fight_each_other_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_37.png[/img]你选择后退一步不去干预它，顺其自然。 等到战斗结束，分出胜负，你再视情况而定。",
+			Text = "[img]gfx/ui/events/event_37.png[/img]你选择后退一步不去干预它，顺其自然。 等尘埃落定，你走上前去看看结果如何。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -86,7 +86,7 @@ this.wardogs_fight_each_other_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_37.png[/img]你冲着 %otherbrother% 喊把那两条狗分开。 他拿起一根长棍子，捣进激烈的混战中，试图把它们分开。 当棍子夹在混战的两狗中间时，它们大叫起来。 其中一只咬住了棍子一头，把它往前一扯，那个可怜的劝架队友被拖进了战场。 人和兽混战着，都在为自己拼命。 当战斗结束，你在估算谁还会活着。",
+			Text = "[img]gfx/ui/events/event_37.png[/img]你冲着 %otherbrother% 喊把那两条狗分开。 他拿起一根长棍子，捣进激烈的混战中，试图把它们分开。 金属的一端插到两条战犬中间时，它们大叫起来。 其中一只咬住了棍子一头，把它往前一扯，那个可怜的劝架队友被拖进了战场。 一人两犬打得难分难解，各自为了活命轮番抵挡另外两个。等尘埃落定，你上前看看还有谁，或者还有什么东西站着。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -125,7 +125,7 @@ this.wardogs_fight_each_other_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_37.png[/img]不幸的是，两条狗都死了。 它们死的时候，嘴上咬着血淋淋的皮毛，每个人都分享着胜利和失败的经验。 你让 %randombrother% 埋葬它们的尸体，以免尸体的气味引来愤怒的野兽。",
+			Text = "[img]gfx/ui/events/event_37.png[/img]不幸的是，两条狗都死了。 它们死的时候，嘴里还紧咬着血淋淋的皮毛，算是双双获胜，又双双落败。 你让 %randombrother% 埋葬它们的尸体，以免尸体的气味引来更凶暴的野兽。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -160,7 +160,7 @@ this.wardogs_fight_each_other_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "F",
-			Text = "[img]gfx/ui/events/event_27.png[/img]战斗结束后，你让 %randombrother% 看看战犬。 当他走近时，它们咆哮着，但没有进一步动作，它们早已斗到精疲力尽。 他报告说，狗儿有几颗牙齿坏了，每只都有点瘸了，但它们不是真的瘸了。 随着时间的推移，他们会变得像没瘸的一样能够战斗。 我希望，别再打架了…",
+			Text = "[img]gfx/ui/events/event_27.png[/img]战斗结束后，你让 %randombrother% 看看战犬。 当他走近时，它们咆哮着，但没有进一步动作，它们早已斗到精疲力尽。 他报告说，战犬断了几颗牙，走起路来都有点跛，不过腿没废。将养一阵，它们又能像从前一样战斗了。但愿下回别再互咬…",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -181,7 +181,7 @@ this.wardogs_fight_each_other_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "G",
-			Text = "[img]gfx/ui/events/event_37.png[/img]一只战犬一瘸一拐地从混战中逃离，留下一只死狗。 胜利者甚至没有吃或尝试吃失败者，这表明你需要重新认识一下这些动物。 你让 %randombrother% 照顾活下来的狗，而其他几个兄弟埋葬死狗的尸体。",
+			Text = "[img]gfx/ui/events/event_37.png[/img]一只战犬一瘸一拐地从混战中逃离，留下一只死狗。 赢的那条连吃掉败者的意思都没有。光凭这一点，你就明白它们为何叫战犬了。 你让 %randombrother% 照顾活下来的狗，而其他几个兄弟埋葬死狗的尸体。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -209,13 +209,13 @@ this.wardogs_fight_each_other_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "H",
-			Text = "[img]gfx/ui/events/event_34.png[/img]%otherbrother% 设法在这两条狗互相残杀之前将它们分开。 不幸的是，他付出了沉重的代价。 他会活下来，但你发现他现在对狗充满戒备。",
+			Text = "[img]gfx/ui/events/event_34.png[/img]%otherbrother% 设法在这两条狗互相残杀之前将它们分开。 不幸的是，他为此付出了惨重的代价，满身都是抓伤和咬伤。命是保住了，可你发现他现在一见狗就紧张，处处提防着它们。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "它们是凶猛的野兽，好吧。",
+					Text = "它们果然是凶猛的野兽。",
 					function getResult( _event )
 					{
 						return 0;
@@ -237,7 +237,7 @@ this.wardogs_fight_each_other_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "I",
-			Text = "[img]gfx/ui/events/event_27.png[/img]你就命令驯犬师%houndmaster%做点什么阻止它们。 他点头，向前走去，平静地走在两只斗狗之间。 它们互相吠叫，互相攻击，但两狗都停下来看着进来的人。 一只在咆哮，但实际上慢慢坐下。 另一只后退了，它的尾巴拼命地摇着，虽然它任然有怒气。 那驯犬师蹲下来，摸摸狗头。 一只狗低下头，另一只跟着。\n\n 他慢慢地把两只狗拉在一起，先摸了摸鼻子，然后低声对它们说。 慢慢的，不错所料，狗的狂暴因子消失了，它们的温顺的性情似乎更适合看孩子，而不是在一个铁血交织的雇佣兵团战斗。 驯兽师站了起来，狗很高兴地跟着他。他点头。%SPEECH_ON%哈哈，只是狗儿之间的小吵闹。%SPEECH_OFF%他说完就走了，而队伍里的其他人惊掉下巴地看着他，就像是看到一种德鲁伊魔法。",
+			Text = "[img]gfx/ui/events/event_27.png[/img]你就命令驯犬师 %houndmaster% 设法阻止它们。 他点头，向前走去，平静地走在两只斗狗之间。 它们互相吠叫，互相攻击，但两狗都停下来看着进来的人。 一只在咆哮，但实际上慢慢坐下。 另一只后退了，它的尾巴拼命地摇着，眼里却仍有怒火。 那驯犬师蹲下来，摸摸狗头。 一条狗趴了下来，另一条也跟着趴下。\n\n 他慢慢地把两只狗拉在一起，让它们的鼻尖几乎碰到一起，然后对它们低语了几句。两条狗的凶性果然渐渐消退，看它们这副温顺模样，比起跟着战团厮杀，似乎更适合去照看孩子。驯犬师站了起来，狗很高兴地跟着他。他点头。%SPEECH_ON%哈哈，只是狗儿之间的小吵闹。%SPEECH_OFF%他说完就走了，而队伍里的其他人惊掉下巴地看着他，就像是看到一种德鲁伊魔法。",
 			Image = "",
 			List = [],
 			Characters = [],

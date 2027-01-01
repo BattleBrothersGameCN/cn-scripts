@@ -5,7 +5,7 @@ this.broken_elbow_joint_injury <- this.inherit("scripts/skills/injury_permanent/
 		this.permanent_injury.create();
 		this.m.ID = "injury.broken_elbow_joint";
 		this.m.Name = "肘关节骨折";
-		this.m.Description = "无法完全愈合的肘关节拖累了手臂的各向运动，严重降低了战斗力。";
+		this.m.Description = "肘关节骨折后一直没能完全愈合，整条手臂动起来都不方便，战斗力也大打折扣。";
 		this.m.Icon = "ui/injury/injury_permanent_icon_08.png";
 	}
 

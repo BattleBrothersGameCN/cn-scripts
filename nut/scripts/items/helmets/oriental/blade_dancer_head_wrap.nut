@@ -5,7 +5,7 @@ this.blade_dancer_head_wrap <- this.inherit("scripts/items/helmets/helmet", {
 		this.helmet.create();
 		this.m.ID = "armor.head.blade_dancer_head_wrap";
 		this.m.Name = "刀锋舞者头巾";
-		this.m.Description = "惹眼的红黑拼色头巾，传统上，游牧部落中最娴熟勇士才能佩戴。";
+		this.m.Description = "这条红黑相间的头巾十分醒目。按传统，游牧部落中武艺最高强的战士才会佩戴它。";
 		this.m.ShowOnCharacter = true;
 		this.m.IsDroppedAsLoot = true;
 		this.m.HideHair = true;

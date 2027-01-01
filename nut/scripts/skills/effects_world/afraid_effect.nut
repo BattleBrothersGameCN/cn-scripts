@@ -4,7 +4,7 @@ this.afraid_effect <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.ID = "effects.afraid";
 		this.m.Name = "害怕";
-		this.m.Description = "最近的事件使这个角色担心自己的小命。要么他的担忧是对的，他真的就要死了，要么就会被时间冲淡。";
+		this.m.Description = "最近发生的事让该角色担心起自己的小命。也许他预感没错，死期真的快到了。要不然，这份担忧迟早也会消散。";
 		this.m.Icon = "skills/status_effect_52.png";
 		this.m.IconMini = "status_effect_52_mini";
 		this.m.Type = this.Const.SkillType.StatusEffect;

@@ -16,7 +16,7 @@ this.fallen_hero_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色的身体面对物理创伤会反应式的分泌一种含钙物质，使被冲击处的肌肉反射式的收缩从而最小化肌肉损伤。";
+		return "该角色受到外伤时，身体会分泌一种含钙物质，使受击部位的肌肉反射性地绷紧、收缩，尽量减轻肌肉损伤。";
 	}
 
 	function getTooltip()

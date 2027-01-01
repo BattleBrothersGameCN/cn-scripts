@@ -7,7 +7,7 @@ this.undead_plague_or_infected_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 40.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_59.png[/img]你偶然遇到一群坐在路边的农民。 男人，女人，孩子。衣服很脏，靴子满是泥泞，皮肤都溃烂了。 有些人带着像是咬痕的伤口。 队伍的长者说。%SPEECH_ON%拜托了，先生，你有吃的或水能给我们吗？%SPEECH_OFF%他似乎看到你在盯着脓疱和咬痕。他摇了摇头。%SPEECH_ON%噢，别介意那些。 仅仅是的猎狐出了点问题。 我们只需要一点点帮助，然后我们就可以自己走了。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_59.png[/img]你偶然遇到一群坐在路边的农民。 男人，女人，孩子。衣服很脏，靴子满是泥泞，皮肤都溃烂了。 有些人带着像是咬痕的伤口。 队伍的长者说。%SPEECH_ON%拜托了，先生，你有吃的或水能给我们吗？%SPEECH_OFF%他似乎看到你在盯着脓疱和咬痕。他摇了摇头。%SPEECH_ON%噢，别介意那些。 只是猎狐时出了点岔子。 我们只需要一点点帮助，然后我们就可以自己走了。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -51,7 +51,7 @@ this.undead_plague_or_infected_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_59.png[/img]你命令手下善待他们－通过把他们全部杀掉。 长者带着妇女和小孩离开，一边男人们从地上站了起来。 其中一个，摇晃着泛着碧绿色开始蜕皮的腿，指着你。%SPEECH_ON%你这混蛋可真是个大善人啊。 我真希望我会复活成亡灵。 这样我的尸体就能杀死你们这些该死的野蛮人。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_59.png[/img]你下令让这些染病的灵魂“痊愈”－方法是命令手下把他们全部杀掉。 长者带着妇女和小孩离开，男人们则起身准备抵抗。 其中一个，摇晃着泛着碧绿色开始蜕皮的腿，指着你。%SPEECH_ON%你这混蛋可真是个大善人啊。 我真希望我会复活成亡灵。 好让我的尸体杀光你们这帮该死的野蛮人。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -84,7 +84,7 @@ this.undead_plague_or_infected_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_59.png[/img]你让 %randombrother% 分发一些食物和用品。 长者一边感谢一边说，无论他走到哪里，他都会高度赞扬 %companyname%。 有几个人因为你没有做过分的事，似乎松了一口气。",
+			Text = "[img]gfx/ui/events/event_59.png[/img]你让 %randombrother% 分发一些食物和用品。 长者一边感谢一边说，无论他走到哪里，他都会高度赞扬 %companyname%。 几个队员似乎松了口气，庆幸你没让他们干什么可怕的事。",
 			Image = "",
 			List = [],
 			Characters = [],

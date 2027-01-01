@@ -12,7 +12,7 @@ this.quiver_of_coated_arrows <- this.inherit("scripts/items/ammo/ammo", {
 		this.ammo.create();
 		this.m.ID = "ammo.arrows";
 		this.m.Name = "放血者之触";
-		this.m.Description = "这件奇异的箭筒不需要特制的箭，因而可以搭配各种弓使用。其底部藏着某种机关，会从隔舱里释放出某种奇异物质，将箭头浸润，使之能造成特别严重的撕裂伤。反复调查也没能发现涂层来源的明显解释，更找不到完全拆开箭筒以外的提取涂层的方法。弹药充足时，会在战斗后自动补充。";
+		this.m.Description = "这件奇异的箭筒不需要特制的箭，因而可以搭配各种弓使用。其底部藏着某种机关，会从隔舱里释放出某种奇异物质，将箭头浸润，使之能造成特别严重的撕裂伤。反复查看也弄不清这种涂料从何而来。除非把箭筒整个拆开，恐怕没办法将它取出来。弹药充足时，会在战斗后自动补充。";
 		this.m.Icon = "ammo/quiver_05.png";
 		this.m.IconEmpty = "ammo/quiver_05_empty.png";
 		this.m.SlotType = this.Const.ItemSlot.Ammo;

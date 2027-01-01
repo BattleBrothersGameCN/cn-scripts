@@ -16,7 +16,7 @@ this.lindwurm_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色的血液压力极高，并且长时间暴漏于空气时会有腐蚀性。击破他表皮的攻击者通常会在惊讶中被喷溅一脸。";
+		return "该角色的血压极高，血液长时间暴露在空气中便会产生灼蚀作用。谁要是划破他的皮肤，喷出来的鲜血可够他受的。";
 	}
 
 	function getTooltip()
@@ -36,7 +36,7 @@ this.lindwurm_potion_effect <- this.inherit("scripts/skills/skill", {
 				id = 11,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = "这个角色的血液含酸，近身攻击者对其造成生命值伤害时都会被喷溅酸液"
+				text = "该角色的血液具有强酸性。每当相邻的攻击者对他造成生命值伤害时，也会受到酸血的伤害"
 			},
 			{
 				id = 12,

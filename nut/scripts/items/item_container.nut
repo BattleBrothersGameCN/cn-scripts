@@ -851,7 +851,7 @@ this.item_container <- {
 	function print()
 	{
 		this.logInfo("##############################################");
-		this.logInfo("# 展示库存" + this.getActor().getName());
+		this.logInfo("# 显示物品栏 · " + this.getActor().getName());
 
 		for( local i = 0; i < this.Const.ItemSlot.COUNT; i = ++i )
 		{

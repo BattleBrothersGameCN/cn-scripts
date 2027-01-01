@@ -48,7 +48,7 @@ this.retired_soldier_tale_event <- this.inherit("scripts/events/event", {
 
 					if (this.Math.rand(1, 100) <= 50)
 					{
-						bro.improveMood(1.0, "感到振奋。" + _event.m.Soldier.getName() + "的战争故事");
+						bro.improveMood(1.0, "令他勇气倍增的是" + _event.m.Soldier.getName() + "的战争故事");
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{

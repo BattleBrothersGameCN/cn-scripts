@@ -34,7 +34,7 @@ this.horn_plate_upgrade <- this.inherit("scripts/items/armor_upgrades/armor_upgr
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "减少对身体的任何近战伤害 [color=" + this.Const.UI.Color.NegativeValue + "]-10%[/color]"
+			text = "躯干受到的近战伤害 [color=" + this.Const.UI.Color.NegativeValue + "]-10%[/color]"
 		});
 		return result;
 	}
@@ -45,7 +45,7 @@ this.horn_plate_upgrade <- this.inherit("scripts/items/armor_upgrades/armor_upgr
 			id = 7,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "减少对身体的任何近战伤害 [color=" + this.Const.UI.Color.NegativeValue + "]-10%[/color]"
+			text = "躯干受到的近战伤害 [color=" + this.Const.UI.Color.NegativeValue + "]-10%[/color]"
 		});
 	}
 

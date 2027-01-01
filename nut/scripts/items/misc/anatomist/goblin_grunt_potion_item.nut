@@ -4,8 +4,8 @@ this.goblin_grunt_potion_item <- this.inherit("scripts/items/misc/anatomist/anat
 	{
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.goblin_grunt_potion";
-		this.m.Name = "扁平足药剂";
-		this.m.Description = "这种混合物由在地精前线步兵身上携带的药物研制而成，可以让人类拥有在小个子的绿皮身上常见的敏捷性。副作用是可能会导致皮肤轻微变色。";
+		this.m.Name = "健步药剂";
+		this.m.Description = "这种混合物由地精前线士兵随身携带的药物研制而成，可以让人类拥有在小个子的绿皮身上常见的敏捷性。副作用是可能会导致皮肤轻微变色。";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_11.png";
 		this.m.Value = 0;

@@ -9,7 +9,7 @@ this.pessimist_won_battle_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 35.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_64.png[/img]令人沮丧的是，%pessimist% 没精打采地闲逛着，就像所有令人讨厌的悲观者一样破坏我们胜利的喜悦。 他轻蔑地举起一只手。%SPEECH_ON%我们在享受着胜利，但那又怎样呢？ 我们的胜利就意味着他们的失败，所以没准有一天会有人将他们的胜利建立在我们的失败的基础上，你们不这样认为吗？ 所以我们不要本末倒置，以免将来的阴影在我们享受着现在着荣耀的阳光时偷偷笼罩我们。%SPEECH_OFF%一些佣兵呵斥他不要这么沮丧，但是他那冲击性的事实还是影响到了其他人的热情。",
+			Text = "[img]gfx/ui/events/event_64.png[/img]令人沮丧的是，%pessimist% 没精打采地闲逛着，就像所有令人讨厌的悲观者一样破坏我们胜利的喜悦。 他轻蔑地举起一只手。%SPEECH_ON%我们在享受着胜利，但那又怎样呢？ 我们的胜利就意味着他们的失败，所以没准有一天会有人将他们的胜利建立在我们的失败的基础上，你们不这样认为吗？ 所以我们不要本末倒置，以免将来的阴影在我们沐浴在眼下这所谓的荣耀之光中时偷偷笼罩我们。%SPEECH_OFF%几个佣兵叫他别这么讨人嫌，但他这番直白的大实话还是给其他人泼了盆冷水。",
 			Image = "",
 			List = [],
 			Characters = [],

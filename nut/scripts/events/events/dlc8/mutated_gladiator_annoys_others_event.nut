@@ -9,13 +9,13 @@ this.mutated_gladiator_annoys_others_event <- this.inherit("scripts/events/event
 		this.m.Cooldown = 65.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_26.png[/img]{自从角斗士%gladiator%服用了解剖学家的一种好奇药物，这名地下赛斗士就一直在不停地展示自己的肌肉。许多人对这个铜色、闪闪发光、过度肌肉化的男人感到恼火，因为他要求其他佣兵和他一对一进行裸体搏斗比赛。当他不在争夺grabass的比赛时，他在做锻炼，每次做完都会尖叫，仿佛他正在进行一场激烈的战斗。希望他的生命中的这个阶段很快就会结束。}",
+			Text = "[img]gfx/ui/events/event_26.png[/img]{自从角斗士%gladiator%灌下解剖学家们调制的一种怪药，这位角斗场上的好手就没停止过炫耀肌肉。这个皮肤古铜、浑身油亮、肌肉多得过了头的家伙，老缠着其他佣兵，要他们跟自己脱光了衣服一对一摔跤，惹得不少人越来越烦。他不找人来场摸屁股大赛的时候就在锻炼，每练完一组就大吼大叫，仿佛正置身一场恶战。希望他这股劲头赶快过去。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "至少他感觉有精力...",
+					Text = "至少他倒是精神十足……",
 					function getResult( _event )
 					{
 						return 0;
@@ -72,7 +72,7 @@ this.mutated_gladiator_annoys_others_event <- this.inherit("scripts/events/event
 						continue;
 					}
 
-					bro.worsenMood(1.0, "烦恼于" + _event.m.Gladiator.getName() + "的恶作剧");
+					bro.worsenMood(1.0, "烦恼于" + _event.m.Gladiator.getName() + "那些胡闹的举动");
 
 					if (bro.getMoodState() < this.Const.MoodState.Neutral)
 					{

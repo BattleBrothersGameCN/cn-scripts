@@ -4,7 +4,7 @@ this.manhunters_scenario <- this.inherit("scripts/scenarios/world/starting_scena
 	{
 		this.m.ID = "scenario.manhunters";
 		this.m.Name = "猎奴者";
-		this.m.Description = "[p=c][img]gfx/ui/events/event_172.png[/img][/p][p]城邦和游牧民族之间不断的冲突有利于生意的发展。 你队伍大部分都是俘虏构成，为了获得自由被迫战斗，他们的队伍在每次战斗后都会增加。\n\n[color=#bcad8c]俘虏大军：[/color] 从两个搜捕者和四个负债者开始。 一次最多可携带16人参战。 负债者与非负债者相等或更少会使你的人不满意。\n[color=#bcad8c]监工：[/color] 所有非负债者都可以在战斗中鞭打负债者的来重置他们的士气和增加他们的属性。\n[color=#bcad8c]俘虏：[/color] 负债者获得的经验增加10%，上限为7级，如果被击倒将直接死亡。[/p]";
+		this.m.Description = "[p=c][img]gfx/ui/events/event_172.png[/img][/p][p]城邦与游牧民冲突不断，正是做生意的好时候。你手下大多是俘虏，为了重获自由而被迫战斗。每打完一仗，他们的行列就会壮大几分。\n\n[color=#bcad8c]俘虏大军：[/color] 开局有两名猎奴者和四名负债者。每场战斗最多可派16人参战。负债者人数少于或等于非负债者人数时，队员会心生不满。\n[color=#bcad8c]监工：[/color] 所有非负债者都能在战斗中鞭打负债者，重置其士气并提高其属性。\n[color=#bcad8c]俘虏：[/color] 负债者获得的经验增加10%，上限为7级，如果被击倒将直接死亡。[/p]";
 		this.m.Difficulty = 3;
 		this.m.Order = 89;
 		this.m.IsFixedLook = true;
@@ -32,8 +32,8 @@ this.manhunters_scenario <- this.inherit("scripts/scenarios/world/starting_scena
 		bros[0].setStartValuesEx([
 			"manhunter_background"
 		]);
-		bros[0].setTitle("斯多葛学派信徒");
-		bros[0].getBackground().m.RawDescription = "{从某种意义上说，你并不特别关心 %name%。他对俘虏、罪犯之类的人既不憎恨也不宽恕。 他只是处理他的生意。 但他对你也是如此平静，坚定，这有点麻烦。 这个人很有潜力，这就是为什么你让他加入 %companyname%，但你只是希望他时不时表现出一些激情。}";
+		bros[0].setTitle("铁面人");
+		bros[0].getBackground().m.RawDescription = "{说起来，你并不怎么喜欢%name%。他对战俘、罪犯之流既无恨意，也不留情，只管公事公办。可他对你也是这副冷静得雷打不动的模样，多少叫你有点恼火。这人潜力非凡，所以你才让他加入%companyname%。只是你真希望他偶尔也能露出几分热情。}";
 		bros[0].setPlaceInFormation(12);
 		local items = bros[0].getItems();
 		items.unequip(items.getItemAtSlot(this.Const.ItemSlot.Mainhand));
@@ -60,7 +60,7 @@ this.manhunters_scenario <- this.inherit("scripts/scenarios/world/starting_scena
 			"manhunter_background"
 		]);
 		bros[1].setTitle("鞭子");
-		bros[1].getBackground().m.RawDescription = "{%name% 是你认识的最糟糕的人之一。 他对负债者毫不留情地残暴，即使以你的标准来衡量，他也要对你的一些捕获物负责。 也就是说，他的刻薄作风将对战团很有好处。 考虑到你已经因为失去库存而鞭打了他一到三次，你知道他也能承受打击。}";
+		bros[1].getBackground().m.RawDescription = "{%name%是你认识的人里最恶劣的几个之一。就连你也觉得他对负债者下手太狠，有几个俘虏竟被他活活打死了。话说回来，这股狠劲儿对战团倒是大有用处。他害你折损了货物，你也为此抽过他好几回。你知道这家伙打人够狠，挨打也一样在行。}";
 		bros[1].setPlaceInFormation(13);
 		local items = bros[1].getItems();
 		items.unequip(items.getItemAtSlot(this.Const.ItemSlot.Mainhand));
@@ -69,7 +69,7 @@ this.manhunters_scenario <- this.inherit("scripts/scenarios/world/starting_scena
 		items.equip(this.new("scripts/items/helmets/oriental/southern_head_wrap"));
 		items.equip(this.new("scripts/items/weapons/battle_whip"));
 		bros[1].getSkills().add(this.new("scripts/skills/actives/whip_slave_skill"));
-		bros[1].worsenMood(0.0, "对你最近对不要虐待俘虏的训斥而感到恼火");
+		bros[1].worsenMood(0.0, "因你最近训斥他、告诫他不得虐待俘虏而恼火");
 		bros[1].m.Talents = [];
 		talents = bros[1].getTalents();
 		talents.resize(this.Const.Attributes.COUNT, 0);
@@ -80,7 +80,7 @@ this.manhunters_scenario <- this.inherit("scripts/scenarios/world/starting_scena
 			"slave_southern_background"
 		]);
 		bros[2].setTitle("博学者");
-		bros[2].getBackground().m.RawDescription = "{你发现 %name% 正受到城市警卫的法律制裁。 看起来他们要用他的手腕玩一个“接住弯刀”的游戏，直到你介入，他认为他欠镀金者的钱远比欠任何人的钱还多。 你希望把他高价卖给的维齐尔，但没有人会接受他，因为他太“博学”了，而且似乎正是那种会引发起义的威胁。 对一个地位如此之高的人来说，他确实对你怀有一点尊敬。}";
+		bros[2].getBackground().m.RawDescription = "{你撞见城卫兵正要惩治%name%。眼看他们就要拿他的手腕玩一出“接弯刀”的把戏，你出面拦住了他们，说这人欠镀金者的债，得排在欠任何人的债前头。你本想把他高价转卖给维齐尔们，谁知没人肯要。他实在太“博学”，一看就是能煽动叛乱的那种人。像他这样的人竟然对你颇为敬重，倒叫人意外。}";
 		bros[2].setPlaceInFormation(2);
 		bros[2].getSkills().removeByID("trait.dumb");
 		bros[2].getSkills().add(this.new("scripts/skills/traits/bright_trait"));
@@ -94,31 +94,31 @@ this.manhunters_scenario <- this.inherit("scripts/scenarios/world/starting_scena
 			"slave_background"
 		]);
 		bros[3].setTitle("北方人");
-		bros[3].getBackground().m.RawDescription = "{无论如何不是一个友好的人，但这就是枷锁的作用。当你碰巧碰到他时，%name% 正因为一系列的犯罪而被送上了绞架。 你为他的生命付出了投资，说他现在应该努力工作才能在镀金者的目光中找到救赎。 他对你的虔诚信仰不太有把握，但你却雇了一位牧师来证实他的汗水确实来自于更高的崇高境界。}";
+		bros[3].getBackground().m.RawDescription = "{这人一点儿也不友善，不过有镣铐就行了。你碰见%name%时，他因犯下多桩罪行已被押上了断头台。你掏钱买下他的命，权当一笔投资，还告诉他，从今往后得卖力干活，才能在镀金者眼里获得救赎。他不太相信你有这般虔诚，不过你花钱请来一位祭司作证，说他的确欠上天一身血汗。}";
 		bros[3].setPlaceInFormation(3);
 		bros[3].getSprite("miniboss").setBrush("bust_miniboss_indebted");
 		local items = bros[3].getItems();
 		items.unequip(items.getItemAtSlot(this.Const.ItemSlot.Mainhand));
 		items.equip(this.new("scripts/items/weapons/bludgeon"));
 		bros[3].worsenMood(2.0, "差点被处决");
-		bros[3].improveMood(2.0, "他逃脱了处决");
+		bros[3].improveMood(2.0, "因逃过处决而松了口气");
 		bros[3].worsenMood(0.0, "担心接下来会发生什么");
 		bros[4].setStartValuesEx([
 			"slave_southern_background"
 		]);
 		bros[4].setTitle("逃兵");
-		bros[4].getBackground().m.RawDescription = "{%name% 是异端的传家宝，是维齐尔的一位牧师送给你的。 这个人在大领主的军队里是个逃兵，但通过富有的关系设法避免了处决。 然而，只有一种方法可以避免地狱之火，那就是通过负债感恩。 他会为你工作，直到他找到救赎，什么时候会发生完全取决于你。}";
+		bros[4].getBackground().m.RawDescription = "{%name%是异端留下的一份遗产，由维齐尔麾下的一名祭司送给了你。他曾从这位大人的军中逃走，仗着结识了几位有钱人，才躲过一死。可要逃过地狱烈火的炙烤，就只有一条路可走，做个负债者，感恩偿债。他会为你效力，直到获得救赎。至于那一天何时到来，全由你说了算。}";
 		bros[4].setPlaceInFormation(4);
 		bros[4].getSprite("miniboss").setBrush("bust_miniboss_indebted");
 		local items = bros[4].getItems();
 		items.unequip(items.getItemAtSlot(this.Const.ItemSlot.Mainhand));
 		items.equip(this.new("scripts/items/weapons/militia_spear"));
-		bros[4].worsenMood(0.5, "觉得自己被诅咒了，逃离了一支军队，却在另一支军队中当负债者");
+		bros[4].worsenMood(0.5, "刚从一支军队里逃出来，又成了另一支军队的负债者，觉得自己准是受了诅咒");
 		bros[5].setStartValuesEx([
 			"slave_southern_background"
 		]);
 		bros[5].setTitle("要饭的");
-		bros[5].getBackground().m.RawDescription = "{在街上发现的，%name% 根本没机会。 作为一个乞丐，在身体上很容易给他戴上镣铐，在社会上没有人会在意。 镀金者不关心那些不工作的人，他们每天浪费金钱，不付出汗水，只会欠下债务。 现在必须付出代价，以免他永远尝到沙漠之火的滋味。 他现在看起来比你找到他的时候更健康，尽管他似乎从来没有为此感谢过你。}";
+		bros[5].getBackground().m.RawDescription = "{你在街头逮住%name%时，他几乎毫无还手之力。给个乞丐套上镣铐轻而易举，也没人会管。镀金者可不眷顾游手好闲之人。他每虚度一天、不流一滴汗，就多欠一天的债。现在他必须还债，否则就得永世受那沙漠烈火的煎熬。其实他现在的气色比你找到他时好多了，可他好像从来没为此谢过你。}";
 		bros[5].setPlaceInFormation(5);
 		bros[5].getSprite("miniboss").setBrush("bust_miniboss_indebted");
 		local items = bros[5].getItems();

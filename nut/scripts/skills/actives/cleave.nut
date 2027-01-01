@@ -15,7 +15,7 @@ this.cleave <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.ID = "actives.cleave";
 		this.m.Name = "劈砍";
-		this.m.Description = "一记暴力劈斩攻击，如果没有护甲吸收则会造成流血伤口，当然，前提是目标有血可流。";
+		this.m.Description = "一记势大力沉的劈砍。若没有护甲吸收这一击，就有可能撕开流血的伤口。当然，前提是目标有血可流。";
 		this.m.KilledString = "劈开";
 		this.m.Icon = "skills/active_19.png";
 		this.m.IconDisabled = "skills/active_19_sw.png";

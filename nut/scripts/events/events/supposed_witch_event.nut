@@ -11,7 +11,7 @@ this.supposed_witch_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 200.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_79.png[/img]你穿过小路来到一个小村庄。 这是一个相当普通的地方，除了一个女人被绑在即将点燃的篝火处。 她被一群农民包围着，这是处于这种地位的女人通常的状况。 一个来自乌合之众的修道士诵读了一本圣经，显然是想更有道义性地让每个人都知道她的罪行。 另一名男子拿着火把筒尽职地站在旁边，他已经巴不得要动手了。\n\n 看到你，那个女人大喊救命。%SPEECH_ON%他们要把我烧了！ 你必须做点什么！ 我在这里没有做错任何事！%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_79.png[/img]你走进路边的一个小村庄。若非那堆即将点燃的木柴上绑着个女人，这地方实在没什么特别的。和碰上这种事的女人一样，她身边围满了农民。人群中一名僧侣正诵读圣典，显然是在向众人解释她的罪行违背了哪些道义。另一名男子举着火把尽职地守在旁边，他已经巴不得要动手了。\n\n 看到你，那个女人大喊救命。%SPEECH_ON%他们要把我烧了！ 你必须做点什么！ 我在这里没有做错任何事！%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Options = [
@@ -48,7 +48,7 @@ this.supposed_witch_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Monk != null)
 				{
 					this.Options.push({
-						Text = "古老神明有什么喻示，%monkfull%？",
+						Text = "旧神有何旨意，%monkfull%？",
 						function getResult( _event )
 						{
 							return "Monk";
@@ -60,7 +60,7 @@ this.supposed_witch_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Cultist != null)
 				{
 					this.Options.push({
-						Text = "你奇怪的神会对此做些什么，%cultistfull%？",
+						Text = "你那位奇怪的神怎么看这件事，%cultistfull%？",
 						function getResult( _event )
 						{
 							return "Cultist";
@@ -82,7 +82,7 @@ this.supposed_witch_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Good",
-			Text = "[img]gfx/ui/events/event_79.png[/img]当一个无辜的女人因为虚构的罪行而被烧死时，你不会袖手旁观的。 手里拿着利刃，你爬上柴火堆，割断绳子救了她。 她急忙跑开，寻找安全的地点。 人群被激怒了，立刻向战团进攻。 农民和佣兵之间的混战对前者来说结局并不好，但却造成了一定的伤害。\n\n 因为失去了对人群的控制，你打了那个僧侣，还有那个拿火把的人。 有几个兄弟认为这么做是对的，他们很满意你的决定。",
+			Text = "[img]gfx/ui/events/event_79.png[/img]当一个无辜的女人因为虚构的罪行而被烧死时，你不会袖手旁观的。 手里拿着利刃，你爬上柴火堆，割断绳子救了她。 她急忙跑开，寻找安全的地点。 人群被激怒了，立刻向战团进攻。 农民和佣兵之间的混战对前者来说结局并不好，但他们确实造成了一定的伤害。\n\n 你命人把没能管住人群的僧侣痛打了一顿，连那个举火把的也没放过。 有几个兄弟认为这么做是对的，他们很满意你的决定。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -144,7 +144,7 @@ this.supposed_witch_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Bad",
-			Text = "[img]gfx/ui/events/event_79.png[/img]当一个无辜的女人因为虚构的罪行而被烧死时，你不会袖手旁观的。 手里拿着利刃，你爬上柴火堆，割断绳子救了她。 当她获救的时候，她俯下身来用手拥抱你。 她的皮肤光滑而无雀斑。%SPEECH_ON%谢谢你，佣兵。%SPEECH_OFF%她吻了你一下，感觉嘴唇像冰一样。 你看着她从柴火堆上飘下去。呃哦。\n\n 村里的僧侣往后退，试图躲在人群中，但女巫尖叫起来，把人群分开，只留下僧侣一个人在地上。 他慢慢地滑过泥土，然后站起来，就像被一种看不见的力量推着。 他试图再次后退，但是徒劳的。 她吻了他，就像吻你一样，但男人的眼睛在他的脑袋里翻滚，你看到他的血管充血，猛烈地泛着紫色，当他颤抖的时候，他全身的每一个毛孔都流出血来。 他尖叫着，但这声音马上消失了，女巫呻吟着把用嘴在吃他。 当她松开手时，他倒在地上，变成一具湿透的红色尸体。\n\n 村民们四散而去，而你的人则试图与邪恶作斗争。 她大笑着缩进衣服中央，斗篷裹成一团，从中射出一个咯咯叫的幽灵。 它飞到最近的树林边，很可能永远不会再被看到了。",
+			Text = "[img]gfx/ui/events/event_79.png[/img]当一个无辜的女人因为虚构的罪行而被烧死时，你不会袖手旁观的。 手里拿着利刃，你爬上柴火堆，割断绳子救了她。 当她获救的时候，她俯下身来用手拥抱你。 她的皮肤光滑得不见一丝痕迹。%SPEECH_ON%谢谢你，佣兵。%SPEECH_OFF%她吻了你一下，感觉嘴唇像冰一样。 你看着她从柴火堆上飘下去。糟了。\n\n 村里的僧侣往后退，试图躲在人群中，但女巫尖叫起来，把人群分开，只留下僧侣一个人在地上。 他慢慢地滑过泥土，然后站起来，就像被一种看不见的力量推着。 他试图再次后退，但是徒劳的。 她吻了他，就像吻你一样，可他双眼一翻，血管暴起，转眼间就变成了深紫色。他浑身颤抖，每一个毛孔都在往外冒血。他发出尖叫，女巫却呻吟着把那声尖叫吞进了嘴里。等她松手时，倒在地上的只剩一具血淋淋的尸体。\n\n 村民们四散而去，而你的人则试图对抗这股邪祟。 她大笑着缩进衣服中央，斗篷裹成一团，从中射出一个咯咯叫的幽灵。 它飞到最近的树林边，但愿再也见不到它。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -183,7 +183,7 @@ this.supposed_witch_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Witchhunter",
-			Text = "[img]gfx/ui/events/event_79.png[/img]%witchhunter% 带着怀疑的眼光向前走。 他看着那个拼命说“请”的女人。 女巫猎人上下打量着她，然后转过身，用一把利刃刺穿了那个拿着火把的人。 他把刀刺进那个人喉咙里，双手使劲想把刀拔出来。%SPEECH_ON%不要再胡闹了，你骗不了我的。%SPEECH_OFF%女巫猎人说道。 他猛地拔出了刀，手持火把的人在那里站了一会儿，但他睁大的眼睛慢慢地平静下来，“血”在一瞬间停止了。 他的脸变宽了，皮肤绷得紧紧的，就像一个木偶师把最可怕的玩偶融化了的脸。 它的声音在尖叫，每一个音节都是垂死的猫的音调。%SPEECH_ON%我不是最后一个！ 你们永远都摆脱不了我们！%SPEECH_OFF%与此同时，%witchhunter% 将他的武器插入恶魔的头骨。 在剥落之前，皮肤会像沙漠里的泥土一样变硬。\n\n 那个女人被减免罪行并被释放了。 这名僧侣被愤怒的暴民剥去法衣，因为他们无处可去。 他赤身裸体，受尽屈辱，因为他的错误指控而被赶出了村子。",
+			Text = "[img]gfx/ui/events/event_79.png[/img]%witchhunter% 带着怀疑的眼光向前走。 他望着那女人，她正吃力地挤出一句“求求你”。 女巫猎人上下打量着她，然后转过身，用一把利刃刺穿了那个拿着火把的人。 那人喉咙里插着刀，咯咯作响，双手拼命想把刀拔出来。%SPEECH_ON%别演戏了，你骗不了我的。%SPEECH_OFF%女巫猎人说道。 他猛地拔出了刀，手持火把的人在那里站了一会儿，但他睁大的眼睛慢慢地平静下来，“血”在一瞬间停止了。 他的脸变宽了，皮肤绷得紧紧的，就像一个木偶师把最可怕的玩偶融化了的脸。 它的声音在尖叫，每一个音节都是垂死的猫的音调。%SPEECH_ON%我不是最后一个！ 你们永远都摆脱不了我们！%SPEECH_OFF%说罢，%witchhunter% 将他的武器插入邪灵的头骨。它的皮肤硬得像沙漠中干裂的土地，随即片片剥落。\n\n 真相大白，众人割断绳索放了那女人。愤怒的村民无处泄愤，便剥去了僧侣的法衣。 他赤身裸体，受尽屈辱，因为他的错误指控而被赶出了村子。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -249,7 +249,7 @@ this.supposed_witch_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Monk",
-			Text = "[img]gfx/ui/events/event_79.png[/img]这个僧侣，%monk%，和城镇的僧侣坐在一起谈了一会儿。 当他们完成时，向拿着火把负责点燃柴火堆的人点头。 女人尖叫着求饶，但火焰没有给她机柜，慢慢地，她的脚先动了起来。 这是一个可怕的场景，只有当烟雾变成令人窒息的云时，垂死的女人才会沉默。 当镇上的其他人都在欢呼雀跃时，大火把她烧得精光。%monk% 说她显然是个女巫，必须除掉。 你不确定。你所看到的只是一个被活活烧死的女人，但你相信他比你更了解古老的神明与巫术邪恶之间的战争。",
+			Text = "[img]gfx/ui/events/event_79.png[/img]僧侣 %monk% 和当地的僧侣坐下谈了一阵。谈完，两人点头示意，举着火把的男人便点燃了柴堆。女人尖叫着求饶，火焰却毫不留情，从她的双脚开始慢慢往上爬。 这是一个可怕的场景，只有当烟雾变成令人窒息的云时，垂死的女人才会沉默。 当镇上的其他人都在欢呼雀跃时，大火把她烧得精光。%monk% 说她显然是个女巫，必须除掉。 你不确定。你所看到的只是一个被活活烧死的女人，但你相信他比你更了解旧神与邪恶巫术之间的战争。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -269,7 +269,7 @@ this.supposed_witch_event <- this.inherit("scripts/events/event", {
 				local resolve = this.Math.rand(2, 3);
 				_event.m.Monk.getBaseProperties().Bravery += resolve;
 				_event.m.Monk.getSkills().update();
-				_event.m.Monk.improveMood(2.0, "有个女巫被烧死了");
+				_event.m.Monk.improveMood(2.0, "让人烧死了一名女巫");
 
 				if (_event.m.Monk.getMoodState() >= this.Const.MoodState.Neutral)
 				{
@@ -308,7 +308,7 @@ this.supposed_witch_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Cultist",
-			Text = "[img]gfx/ui/events/event_79.png[/img]%cultist% 走上前去，上下打量着村民。他摇了摇头。%SPEECH_ON%你们都该自杀。%SPEECH_OFF%村里的僧侣把斗篷晃的沙沙作响。%SPEECH_ON%你说啥？%SPEECH_OFF%邪教徒开始释放女人。 你的一些雇佣兵站出来阻止任何人的抗议。 当她自由后，被允许逃往安全的地方，%cultist% 又说了一遍。%SPEECH_ON%自尽吧。你们每个人。今晚。 你们激怒了达库尔，他的愤怒是你们最好的债务。%SPEECH_OFF%僧侣张开嘴想说点什么，但他的鼻子裂开了，就像被一块看不见的石头压出的凹痕。 他踉踉跄跄，鼻孔里血流不止。%cultist% 点头。%SPEECH_ON%哼，他比我想象的更生气。 达库尔即将降临到我们，但他现在就在你们的门前。%SPEECH_OFF%僧侣尖叫着倒在了地上，下巴裂成两半，嘴巴永远半掩着。 村民们尖叫着四散而逃就像兔子看到了鹰的影子。",
+			Text = "[img]gfx/ui/events/event_79.png[/img]%cultist% 走上前去，上下打量着村民。他摇了摇头。%SPEECH_ON%你们都该自杀。%SPEECH_OFF%村里的僧侣把斗篷抖得沙沙作响。%SPEECH_ON%你、你说什么？%SPEECH_OFF%邪教徒动手割开绑住女人的绳索。 你的一些雇佣兵站出来阻止任何人的抗议。 等她脱身逃往安全之处后，%cultist% 又说了一遍。%SPEECH_ON%自尽吧。你们每个人。今晚。 你们激怒了达库尔，他的怒火就是一笔债，你们最好亲自偿还。%SPEECH_OFF%僧侣张开嘴想说点什么，但他的鼻子裂开了，仿佛被一块看不见的石头砸瘪了一样。 他踉踉跄跄，鼻孔里血流不止。%cultist% 点头。%SPEECH_ON%哼，他比我想象的更生气。 达库尔在等着我们每一个人，可他现在已经到你们家门口了。%SPEECH_OFF%僧侣尖叫着倒在了地上，下巴裂成两半，嘴再也合不上了。 村民们尖叫着四散而逃就像兔子看到了鹰的影子。",
 			Image = "",
 			List = [],
 			Characters = [],

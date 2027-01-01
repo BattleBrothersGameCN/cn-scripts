@@ -75,7 +75,7 @@ this.witchhut_destroyed_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B3",
-			Text = "[img]gfx/ui/events/event_115.png[/img]{耸耸肩，向后靠斜，女巫让你重复名字。“达库尔。”她摇了摇头。%SPEECH_ON%我没有听说过这个达夫库尔。你说他是一个所谓的神？好吧，他没有与我交谈过。%SPEECH_OFF%你盯着她，试图从她的眼中窥探到一个隐藏的真相，但她的回答似乎很真诚，你改变了话题。}",
+			Text = "[img]gfx/ui/events/event_115.png[/img]{女巫耸耸肩，往后一靠，让你再说一遍那个名字。“达库尔。”她摇了摇头。%SPEECH_ON%我没有听说过这个达库尔。你说他是一个所谓的神？好吧，他没有与我交谈过。%SPEECH_OFF%你盯着她，试图从她的眼中窥探到一个隐藏的真相，但她的回答似乎很真诚，你改变了话题。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -144,7 +144,7 @@ this.witchhut_destroyed_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "我们完了，我应该离开了。",
+					Text = "那就到此为止，我告辞了。",
 					function getResult( _event )
 					{
 						return "Leave";
@@ -197,7 +197,7 @@ this.witchhut_destroyed_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Kill",
-			Text = "[img]gfx/ui/events/event_115.png[/img]{女巫交叠十指点头致意。你回以颔首，随即抓起黑曜石匕首刺入她的胸膛。她流血的样子与你熟知的凡人无异，呛咳着鲜血的模样与任何生灵别无二致。她踉跄后退时眼中迸发的惊惧，亦如你曾见过的无数将死之人。你抽出匕首抬脚猛踹，她哀嚎着向后倒去，双手胡乱抓扯下大把捕梦网与蛛网，手肘撞翻木制餐具架，器皿哗啦啦散落满屋。她用苍白的手指抓起一把黄油餐刀，目光如利箭穿透你。两声呛咳后，她扔下餐刀握拳捶打胸口，喷出一口鲜血。她抬起头来。%SPEECH_ON%我们有约定，佣兵。%SPEECH_OFF%你将匕首收回，并点点头。%SPEECH_ON%没错，你和雇佣兵有约定，你得到了你想要的。而我呢？我和这个世界达成了协议，要把你和你的同类消灭干净。说了这么多，祝你好运。%SPEECH_OFF%女巫的头低垂在地板上，身体变得无力。当你走出小屋时，战团问发生了什么事。你告诉他们焚烧小屋，准备上路。}",
+			Text = "[img]gfx/ui/events/event_115.png[/img]{女巫交叠十指点头致意。你回以颔首，随即抓起黑曜石匕首刺入她的胸膛。她流血的样子与你熟知的凡人无异，呛咳着鲜血的模样与任何生灵别无二致。她踉跄后退时眼中迸发的惊惧，亦如你曾见过的无数将死之人。你抽出匕首抬脚猛踹，她哀嚎着向后倒去，双手胡乱抓扯下大把捕梦网与蛛网，手肘撞翻木制餐具架，器皿哗啦啦散落满屋。她用苍白的手指抓起一把黄油餐刀，目光如利箭穿透你。两声呛咳后，她扔下餐刀握拳捶打胸口，一股鲜血喷上了下巴。她抬起头来。%SPEECH_ON%我们有约定，佣兵。%SPEECH_OFF%你将匕首收回，并点点头。%SPEECH_ON%没错，你和雇佣兵有约定，你得到了你想要的。而我呢？我和这个世界达成了协议，要把你和你的同类消灭干净。聊得很愉快，祝你往后的日子过得好。%SPEECH_OFF%女巫喉间咯咯作响，脑袋垂到地板上，身子瘫软下来。当你走出小屋时，战团问发生了什么事。你告诉他们焚烧小屋，准备上路。}",
 			Image = "",
 			List = [],
 			Characters = [],

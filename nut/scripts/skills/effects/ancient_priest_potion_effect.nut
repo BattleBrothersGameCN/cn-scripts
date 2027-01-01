@@ -16,7 +16,7 @@ this.ancient_priest_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色的身体发生了变异，使得他们的战逃反应发生了改变。在高压情况下，他们的边缘系统遮断了逃跑的策略，使得他们在战线中是事实上的牢不可破。";
+		return "该角色的身体发生突变，改变了他在危险面前战斗或逃跑的本能反应。即使压力再大，边缘系统也得不到发动逃跑反应所需的资源，所以他在阵线上几乎不会溃逃。";
 	}
 
 	function getTooltip()

@@ -5,7 +5,7 @@ this.southern_long_mail_with_padding <- this.inherit("scripts/items/armor/armor"
 		this.armor.create();
 		this.m.ID = "armor.body.southern_long_mail_with_padding";
 		this.m.Name = "衬垫南方链甲长衫";
-		this.m.Description = "一件带有厚实填充大衣的长而重的链甲衫。";
+		this.m.Description = "一件厚重的长身链甲衫，配有衬垫厚实的外衣。";
 		this.m.IsDroppedAsLoot = true;
 		this.m.ShowOnCharacter = true;
 		this.m.VariantString = "body_southern";

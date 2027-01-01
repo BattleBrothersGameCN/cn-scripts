@@ -5,7 +5,7 @@ this.wooden_flail <- this.inherit("scripts/items/weapons/weapon", {
 		this.weapon.create();
 		this.m.ID = "weapon.wooden_flail";
 		this.m.Name = "木制链枷";
-		this.m.Description = "木制链枷是一种农具，把两大根木棍用一小段铁链连接起来，作敲打谷堆打散谷壳之用。作为一种临时武器，其攻击叫人拿捏不准，倒是适合绕过盾牌打击敌人。";
+		this.m.Description = "木制链枷由一小段铁链连着两根粗木棍，本是用来拍打谷物脱壳的农具。临时拿来当武器，招数难以捉摸，倒是很适合越过或绕开盾牌打击敌人。";
 		this.m.Categories = "链枷, 单手持";
 		this.m.IconLarge = "weapons/melee/flail_02.png";
 		this.m.Icon = "weapons/melee/flail_02_70x70.png";

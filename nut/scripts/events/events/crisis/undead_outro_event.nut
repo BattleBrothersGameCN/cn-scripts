@@ -15,7 +15,7 @@ this.undead_outro_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "我还是个孩子呀。",
+					Text = "我不是天选之人。",
 					function getResult( _event )
 					{
 						return "B";
@@ -46,7 +46,7 @@ this.undead_outro_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_33.png[/img]你抬高声音。%SPEECH_ON%你们要找的不是我。%SPEECH_OFF%你的意思还未传达到位，她就开始啜泣起来。 夹杂在哭泣中她边打着嗝哭诉着。%SPEECH_ON%我－我知道…我原不想承认的，但我确实明白了。 帝国和我们一起消亡了。 亲爱的，我的帝王。%SPEECH_OFF%“帝王”的回音回荡着，每次重复都更加微弱，最终只留下黑暗和寂静。",
+			Text = "[img]gfx/ui/events/event_33.png[/img]你抬高声音。%SPEECH_ON%我不是天选之人。%SPEECH_OFF%你的意思还未传达到位，她就开始啜泣起来。 夹杂在哭泣中她边打着嗝哭诉着。%SPEECH_ON%我－我知道…我原不想承认的，但我确实明白了。 帝国和我们一起消亡了。 西莱斯·戴夫尼亚，我的帝王。%SPEECH_OFF%“帝王”的回音回荡着，每次重复都更加微弱，最终只留下黑暗和寂静。",
 			Image = "",
 			Characters = [],
 			Options = [
@@ -66,7 +66,7 @@ this.undead_outro_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_33.png[/img]一开始，你什么也没说。 她开始哭了。 你听到了泪水的声音，每一滴泪水都在你周围回响。%SPEECH_ON%你在吗，我的帝王？%SPEECH_OFF%你清了清喉咙回答到。%SPEECH_ON%是我，帝国不会再兴起了。 我们必须得接着走下去了，死亡没有什么可怕的。%SPEECH_OFF%那个女人还是在哭，但慢慢缓和下来。%SPEECH_ON%我并不害怕。 另一件事，是他的故事、他的故事，我的帝王。%SPEECH_OFF%当她的话从黑暗中消失，也许你的思想，你剩下的只有沉默。",
+			Text = "[img]gfx/ui/events/event_33.png[/img]一开始，你什么也没说。 她开始哭了。 你听到了泪水的声音，每一滴泪水都在你周围回响。%SPEECH_ON%你在吗，我的帝王？%SPEECH_OFF%你清了清喉咙回答道。%SPEECH_ON%我在，帝国不会再兴起了。 我们必须得接着走下去了，死亡没有什么可怕的。%SPEECH_OFF%那个女人还是在哭，但慢慢缓和下来。%SPEECH_ON%我并不害怕。 在彼岸，伊什尼亚，伊舍亚恩，我的帝王。%SPEECH_OFF%她的话音消散在黑暗中，也许也消散在你脑海里，只剩下一片寂静。",
 			Image = "",
 			Characters = [],
 			Options = [
@@ -86,7 +86,7 @@ this.undead_outro_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_33.png[/img]你转过身。%SPEECH_ON%那个丑男人是谁？%SPEECH_OFF%震惊让她结巴了。%SPEECH_ON%你，你都不记得了吗？%SPEECH_OFF%清了清喉咙，你假装承认你忘了。%SPEECH_ON%是的亲爱的，我什么都不记得了。%SPEECH_OFF%黑暗中传来一声长叹。 你能感受到蕴藏在之中的沮丧。 她恼了。%SPEECH_ON%我也知道我们不该相信他… 那个丑陋的男人在我们的孩子还没出生的那个晚上来找我们。 他说，如果他能取走我们的血，以及我们死去的孩子的血，他就能确保帝国永远不灭亡，我们也会永远统治下去。 但是…这有个代价。%SPEECH_OFF%你一下子就听懂了，回应道。%SPEECH_ON%他剥夺了你育子的能力。%SPEECH_OFF%那个女人继续哭。%SPEECH_ON%我们不应该相信他！ 我要抓住那个丑男人！ 毋庸置疑，凯瑞姆苏拉。 我会让他尝尝永恒的痛苦和折磨！%SPEECH_OFF%曾经漆黑的虚空开始泛红，闪出着一个深红色的世界，强烈的红。 你抬起一只手遮住眼睛。 她尖叫起来，刺痛你的耳朵，直到你剧烈耳鸣。",
+			Text = "[img]gfx/ui/events/event_33.png[/img]你转过身。%SPEECH_ON%那个丑男人是谁？%SPEECH_OFF%震惊让她结巴了。%SPEECH_ON%你，你都不记得了吗？%SPEECH_OFF%清了清喉咙，你假装承认你忘了。%SPEECH_ON%亲爱的，我什么都不记得了。%SPEECH_OFF%黑暗中传来一声长叹。 你能感受到蕴藏在之中的沮丧。 她恼了。%SPEECH_ON%我早知道我们不该相信他… 那个丑陋的男人在我们的孩子死产的那天夜里来找我们。 他说，如果他能取走我们的血，以及我们死去的孩子的血，他就能确保帝国永远不灭亡，我们也会永远统治下去。 但是…这有个代价。%SPEECH_OFF%你一下子就听懂了，回应道。%SPEECH_ON%他剥夺了你育子的能力。%SPEECH_OFF%那个女人继续哭。%SPEECH_ON%我们不应该相信他！ 我要抓住那个丑男人！ 毋庸置疑，凯瑞姆苏拉。 我会让他尝尝永恒的痛苦和折磨！%SPEECH_OFF%曾经漆黑的虚空开始泛红，眼前闪过一片猩红的世界，色泽凶烈。 你抬起一只手遮住眼睛。 她尖叫起来，刺痛你的耳朵，直到你剧烈耳鸣。",
 			Image = "",
 			Characters = [],
 			Options = [
@@ -106,7 +106,7 @@ this.undead_outro_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_33.png[/img]你醒来了。一阵狂风压弯了帐篷，卷起帐篷的皮革像浪潮一样拍打着顶棚。 微弱的烛光摇晃着驱赶着黑暗。%dude% 站在那里看着你，影子跳动着在他的胸前明灭不定。 他不断换着支撑的腿，脸上露出不安的神色。%SPEECH_ON%你刚在和谁说话？%SPEECH_OFF%翻下床，你把靴子叩在地上，打算在说事情之前先搞清楚是否处于现实世界。 泥土踩在你脚下咯吱作响。你回答道。%SPEECH_ON%我也不知道，但我认为…我想危机已经结束了。%SPEECH_OFF%佣兵点头，把手转向帐篷的入口。%SPEECH_ON%是啊，这就是我来这里的原因。 一分钟前一个高贵的信使来了。 他说亡灵已经停止从地面出现。 书记员相信这一切都结束了。 先生，你还好吧？%SPEECH_OFF%你挠挠头。 是时候退休了吗？ 既然你知道你在做什么，你能为这个世界做些什么？ 要么平静地度过你的余生，要么诅咒这一切，并率领 %companyname% 追寻更大的荣耀。\n\n%OOC%你已经胜利了！战场兄弟是为可重玩性和战役而设计的，直到你在游戏后期打败了一两次危机。 开始一个新的战役会让你在不同的世界尝试不同的东西。\n\n你可以选择继续你的战役，只要你想。 只是要意识到，战役并不是要永远持续下去的，你可能最终会尝尽所有的挑战。%OOC_OFF%",
+			Text = "[img]gfx/ui/events/event_33.png[/img]你醒来了。一阵狂风压弯了帐篷，卷起帐篷的皮革像浪潮一样拍打着顶棚。 微弱的烛光摇晃着驱赶着黑暗。%dude% 站在那里看着你，影子跳动着在他的胸前明灭不定。 他不断换着支撑的腿，脸上露出不安的神色。%SPEECH_ON%你刚在和谁说话？%SPEECH_OFF%翻下床，你把靴子叩在地上，打算在说事情之前先搞清楚是否处于现实世界。 泥土踩在你脚下咯吱作响。你回答道。%SPEECH_ON%我也不知道，但我认为…我想危机已经结束了。%SPEECH_OFF%佣兵点头，把手转向帐篷的入口。%SPEECH_ON%是啊，这就是我来这里的原因。 一分钟前一个贵族派来的信使来了。 他说亡灵已经停止从地面出现。 书记员相信这一切都结束了。 先生，你还好吧？%SPEECH_OFF%你挠挠头。 是时候退休了吗？ 如今知道了这些，你又该如何看待这个世界？ 要么平静地度过你的余生，要么诅咒这一切，并率领 %companyname% 追寻更大的荣耀。\n\n%OOC%你已经胜利了！《战场兄弟》鼓励多次游玩。一场战役通常以化解一到两次游戏后期的危机为目标。 开始一个新的战役会让你在不同的世界尝试不同的东西。\n\n你也可以选择继续当前战役，想玩多久都行。不过战役在设计时并未考虑无限期游玩，最终可能会无事可做、无险可冒。%OOC_OFF%",
 			Image = "",
 			Characters = [],
 			Options = [

@@ -76,7 +76,7 @@ gt.Const.Strings.CleaverNames <- [
 	"掠袭者",
 	"饮血者",
 	"渴血者",
-	"暴行",
+	"疯狂",
 	"血肉雕刻者",
 	"军用砍刀",
 	"断肠者",
@@ -193,12 +193,12 @@ gt.Const.Strings.PikeNames <- [
 	"龙卷",
 	"毒刺",
 	"脊刺",
-	"长峰矛",
+	"长枪",
 	"穿心矛",
 	"剜眼枪",
-	"尖旋",
+	"尖塔",
 	"白银之枪",
-	"针鞘"
+	"刺针"
 ];
 gt.Const.Strings.BillNames <- [
 	"狂舞者",
@@ -215,7 +215,7 @@ gt.Const.Strings.BillNames <- [
 	"斩劈者",
 	"破敌者",
 	"肢解者",
-	"割草机",
+	"重击者",
 	"碾压者",
 	"砍杀者"
 ];
@@ -241,7 +241,7 @@ gt.Const.Strings.GreatswordNames <- [
 ];
 gt.Const.Strings.WarbrandNames <- [
 	"布兰德战刃",
-	"寻战者",
+	"双手战刀",
 	"护手刀",
 	"刃",
 	"长刀",
@@ -264,7 +264,7 @@ gt.Const.Strings.DaggerNames <- [
 	"棘刺",
 	"楔子",
 	"凿子",
-	"钻子",
+	"凿子",
 	"毒针",
 	"长匕",
 	"锥子",
@@ -277,7 +277,7 @@ gt.Const.Strings.DaggerNames <- [
 	"复仇者",
 	"背刺者",
 	"掏心者",
-	"小剑",
+	"细刃匕首",
 	"靴里藏",
 	"毒刃",
 	"刺针",
@@ -290,7 +290,7 @@ gt.Const.Strings.CrossbowNames <- [
 	"钉刺者",
 	"投手",
 	"射手",
-	"弹射",
+	"投石机",
 	"弩弓",
 	"弩",
 	"破局者",
@@ -318,7 +318,7 @@ gt.Const.Strings.BowNames <- [
 	"风语者",
 	"出云",
 	"战歌",
-	"轰炮",
+	"齐射",
 	"穿心者",
 	"复仇者",
 	"疾风",
@@ -328,7 +328,7 @@ gt.Const.Strings.BowNames <- [
 	"彗星",
 	"天陨",
 	"风暴使者",
-	"唤雨者",
+	"唤雹者",
 	"雹暴",
 	"穿云",
 	"弦",
@@ -374,7 +374,7 @@ gt.Const.Strings.MaceNames <- [
 	"主宰",
 	"荒凉",
 	"战棒",
-	"警棍",
+	"短棍",
 	"节杖",
 	"皇家战棒",
 	"响炮",
@@ -442,13 +442,13 @@ gt.Const.Strings.PolehammerNames <- [
 	"雷霆"
 ];
 gt.Const.Strings.ThreeHeadedFlailNames <- [
-	"抽头者",
+	"群牛奔腾",
 	"九尾猫",
 	"凌迟者",
 	"唱诗班",
 	"冰雹",
 	"瀑布",
-	"惊怖",
+	"奔踏",
 	"激流",
 	"残虐者",
 	"战团"
@@ -459,12 +459,12 @@ gt.Const.Strings.SpetumNames <- [
 	"刺钎",
 	"方阵",
 	"脊刺",
-	"长峰矛",
+	"长枪",
 	"穿心矛",
 	"剜眼枪",
-	"尖旋",
+	"尖塔",
 	"白银之枪",
-	"针鞘"
+	"刺针"
 ];
 gt.Const.Strings.TwoHandedFlailNames <- [
 	"爆头者",
@@ -486,7 +486,7 @@ gt.Const.Strings.TwoHandedMaceNames <- [
 	"棍棒",
 	"大棒",
 	"擎天",
-	"割草机",
+	"重击者",
 	"战棒",
 	"巨人之棒",
 	"大地之拳",
@@ -586,7 +586,7 @@ gt.Const.Strings.SouthernPrefix <- [
 	"刺客的",
 	"镀金的",
 	"Desert",
-	"真神的",
+	"真正的",
 	"唯一的",
 	"致命",
 	"精工锻造的",
@@ -615,7 +615,7 @@ gt.Const.Strings.SouthernPrefix <- [
 ];
 gt.Const.Strings.SouthernSuffix <- [
 	"·南方",
-	"·镀金",
+	"·镀金者",
 	"·沙漠",
 	"·沙地",
 	"·旭日",
@@ -630,7 +630,7 @@ gt.Const.Strings.SouthernSuffix <- [
 ];
 gt.Const.Strings.GoblinWeaponPrefix <- [
 	"锋锐的",
-	"锋利的",
+	"迅捷的",
 	"尖锐的",
 	"刺芒的",
 	"倒钩的",
@@ -710,10 +710,10 @@ gt.Const.Strings.RandomArmorPrefix <- [
 	"庄严的",
 	"高贵的",
 	"崇高的",
-	"庄重的",
+	"珍爱的",
 	"绝妙的",
 	"不朽的",
-	"闪亮的"
+	"冷峻的"
 ];
 gt.Const.Strings.RandomShieldPrefix <- [
 	"唯一的",
@@ -728,10 +728,10 @@ gt.Const.Strings.RandomShieldPrefix <- [
 	"不可逾越的",
 	"辉煌的",
 	"沉重的",
-	"粗野的",
+	"坚实的",
 	"坚硬的",
 	"顽强的",
-	"防爆的",
+	"坚不可摧的",
 	"不可动摇的",
 	"不毁的",
 	"冰冷的",

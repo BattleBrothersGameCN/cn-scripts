@@ -17,7 +17,7 @@ this.dazed_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色受到了相当沉重的打击，感到头晕目眩，气喘吁吁。会在 [color=" + this.Const.UI.Color.NegativeValue + "]" + this.m.TurnsLeft + "[/color] 回合后消退。";
+		return "该角色遭到重击，陷入茫然，头昏脑涨，喘不过气来。效果将在 [color=" + this.Const.UI.Color.NegativeValue + "]" + this.m.TurnsLeft + "[/color] 回合后消退。";
 	}
 
 	function getTooltip()

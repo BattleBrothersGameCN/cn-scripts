@@ -10,7 +10,7 @@ this.juggler_tempts_fate_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 70.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_05.png[/img]%juggler% 这个手脚轻快、手脚敏捷的杂耍者正在转着圈，要求兄弟们给他扔几把刀子。 看起来他是想要炫耀自己的杂技。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]%juggler% 这个脚步轻快、双手敏捷的杂耍者正四处找弟兄们，请他们给他扔几把刀子。 看起来他是想要炫耀自己的杂技。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -72,7 +72,7 @@ this.juggler_tempts_fate_event <- this.inherit("scripts/events/event", {
 						text = _event.m.Juggler.getName() + " 遭受 " + injury.getNameOnly()
 					}
 				];
-				_event.m.Juggler.worsenMood(1.0, "行为失当，自残");
+				_event.m.Juggler.worsenMood(1.0, "表演失手，弄伤了自己");
 
 				if (_event.m.Juggler.getMoodState() < this.Const.MoodState.Neutral)
 				{
@@ -117,7 +117,7 @@ this.juggler_tempts_fate_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Fail3",
-			Text = "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% 拿起杂耍人想要的链枷，犹豫了一会儿，把它扔向 %juggler%。飞行途中，武器的链子缠绕在了手柄上。 杂耍者似乎在调整身姿想要接住，但在最后一刻，链子展开了，带着致命的意图甩了回来。 你看到那个杂耍者因为他看到了一场他无法阻止的灾难而睁大了眼睛。 链枷挟着金属漩涡，打在他的脸上。 他被打得不省人事，两绞着双腿，瘫倒在地。 一把掉落的匕首刺穿了他的腿，斧头翻转着砍进他的屁股。 人们吓得抽了一口凉气，很快所有人都站了起来，冲过去帮助他。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% 拿起杂耍人想要的链枷，犹豫了一会儿，把它扔向 %juggler%。飞行途中，武器的链子缠绕在了手柄上。 杂耍者似乎在调整身姿想要接住，但在最后一刻，链子展开了，带着致命的意图甩了回来。 你看到那个杂耍者因为他看到了一场他无法阻止的灾难而睁大了眼睛。 链枷穿过旋转的刀阵，打在他的脸上。 他被打得不省人事，原地打了个转，瘫倒在地。 一把掉落的匕首刺穿了他的腿，斧头翻转着砍进他的屁股。 人们吓得抽了一口凉气，很快所有人都站了起来，冲过去帮助他。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -147,7 +147,7 @@ this.juggler_tempts_fate_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_05.png[/img]你坐下来，让队员们给 %juggler% 扔几把小刀或匕首。 各种形状规格的刀子们被以各种角度掷向他，但他轻松接住它们，并把它们抛向空中，它们在阳光下旋转着，闪闪发光。 每一件武器重量都不同，但划圈的无缝衔接着实让你印象深刻，多么出类拔萃的能力啊。\n\n 当然，那不可能只是结束。 他的手交替地挥舞着手中的东西，要求有人给他一把斧头。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]你坐下来，让队员们给 %juggler% 扔几把小刀或匕首。 各种形状规格的刀子们被以各种角度掷向他，但他轻松接住它们，并把它们抛向空中，它们在阳光下旋转着，闪闪发光。 每一件武器重量都不同，但划圈的无缝衔接着实让你印象深刻，多么出类拔萃的能力啊。\n\n 当然，表演还没完。他趁抛接的间隙腾出一只手向众人招呼，要人扔一把斧头给他。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -195,7 +195,7 @@ this.juggler_tempts_fate_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% 站起来，向 %juggler% 奇妙表演的轨迹投出一把斧子。 杂耍者的危险武器圈圈似乎在一瞬间把斧头吃掉了，一个简单的过渡这把斧子和谐地加入把戏。 人们鼓掌欢呼，但也有几个人咧着嘴笑着，似乎在等待这副无比锋利的牌轰然倒下。\n\n 但显然这个把戏还没结束。 这次没有向任何人挥手，杂耍者只是专注于嗖嗖声，嗖嗖声武器盘旋在他周围，说话想要一个链枷。某人站起来。%SPEECH_ON%他说链枷？%SPEECH_OFF%杂耍者跺跺脚。%SPEECH_ON%是的，链枷，给我扔一个链枷！%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% 站起来，向 %juggler% 奇妙表演的轨迹投出一把斧子。 杂耍者的危险武器圈圈似乎在一瞬间把斧头吃掉了，斧子转眼就和其他小刀、匕首一起在空中翻飞，衔接得天衣无缝。 人们鼓掌欢呼，但也有几个人咧着嘴笑着，似乎在等待这副无比锋利的牌轰然倒下。\n\n 但显然这个把戏还没结束。 这次杂耍者没有向任何人招手，只是全神贯注地盯着周身嗖嗖盘旋的兵器，开口要了一把链枷。某人站起来。%SPEECH_ON%他说链枷？%SPEECH_OFF%杂耍者跺跺脚。%SPEECH_ON%是的，链枷，给我扔一个链枷！%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -256,7 +256,7 @@ this.juggler_tempts_fate_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_05.png[/img]一个链枷被取出并投向 %juggler%。当链枷一边旋转震荡着飞向杂耍者称为他的“表演”的武器风暴时，所有人都怪叫起来。 但是，就像斧头一样，它很快就被金属漩涡吸收了。 人们站起来以前更大声的地欢呼鼓掌。 一些人松了一口气，擦去额头上的汗水，而其他人只能笑着鼓掌，他们对没有发生什么可怕的事情感到很失望，但确实令人印象深刻。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]一个链枷被取出并投向 %juggler%。当链枷蜿蜒扭动、翻滚着飞向杂耍者称为他的“表演”的武器风暴时，所有人都紧张得皱起了脸。 但是，就像斧头一样，它很快就被金属漩涡吸收了。 人们起身欢呼鼓掌，声势比先前更大。 一些人松了一口气，擦去额头上的汗水，而其他人只能笑着鼓掌，他们对没有发生什么可怕的事情感到很失望，但还是佩服不已。",
 			Image = "",
 			List = [],
 			Characters = [],

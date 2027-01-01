@@ -9,7 +9,7 @@ this.drill_sergeant_follower <- this.inherit("scripts/retinue/follower", {
 		this.m.Image = "ui/campfire/drill_01";
 		this.m.Cost = 3500;
 		this.m.Effects = [
-			"使你的人获得更多的经验，1级时为20%，每提高一级就减少2%",
+			"1级队员额外获得20%的经验，此后每升一级，额外所得就减少基础经验的2%",
 			"使预备队中的角色不会因不能参战而降低心情"
 		];
 		this.m.Requirements = [

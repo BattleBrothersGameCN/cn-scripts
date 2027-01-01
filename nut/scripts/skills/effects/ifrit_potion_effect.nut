@@ -21,7 +21,7 @@ this.ifrit_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色的皮肤发生了变异，现在形成了坚硬的、如岩石般的难以刺穿的斑块。当这些斑块破损时，它们会通过一个明显又疼又不舒服的过程逐渐重新形成。你应该告诉他不要再扣那个痂了。";
+		return "该角色的皮肤发生了突变，长出一块块岩石般坚硬的硬斑，很难刺穿。硬斑破裂后会慢慢长回来，看得出这个过程相当痛苦。你该叫他别再抠那块痂了。";
 	}
 
 	function getTooltip()

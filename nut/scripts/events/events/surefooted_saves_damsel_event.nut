@@ -10,7 +10,7 @@ this.surefooted_saves_damsel_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 50.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_85.png[/img]几个兄弟带着最奇怪的故事回到你身边。 显然，%surefooted% 这位步伐沉稳的佣兵出名了，在 %townname%。\n\n 在一个小酒店的楼梯上与女士们谈笑时，栏杆断了，一位姑娘几乎要摔下去了。 一手拿着一壶酒，一手裹着姑娘的腰，这个雇佣兵用脚卡住这个正在摔倒的姑娘的靴子尖，毫不夸张说他赢得了醉酒人群的热烈掌声。 你问他现在在哪里。雇佣兵们大笑。%SPEECH_ON%掉进了被称赞的烦恼中，别提了？%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_85.png[/img]几个兄弟带着最奇怪的故事回到你身边。 看来，向来下盘稳当的佣兵 %surefooted% 在 %townname% 小有名气了。\n\n 他在酒馆楼梯上和姑娘们喝酒作乐时，扶手突然断了，一个姑娘失足摔了下去。佣兵一手端着盛满麦酒的牛角杯，另一手温柔地搂着个姑娘，只把脚一伸，竟用靴尖接住了摔下去的那位。这下姑娘可真拜倒在他脚下了，楼下的醉汉们掌声雷动。 你问他现在在哪里。雇佣兵们大笑。%SPEECH_ON%正跟那几个一哄就倾心的姑娘脱裤子呢，还能干嘛？%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -33,7 +33,7 @@ this.surefooted_saves_damsel_event <- this.inherit("scripts/events/event", {
 					_event.m.Town.getFactionOfType(this.Const.FactionType.Settlement).addPlayerRelation(this.Const.World.Assets.RelationCivilianContractSuccess, "你的一个手下在女士们中享有盛名");
 				}
 
-				_event.m.Surefooted.improveMood(2.0, "有点派对的味道");
+				_event.m.Surefooted.improveMood(2.0, "享受了一场四人风流小聚");
 
 				if (_event.m.Surefooted.getMoodState() >= this.Const.MoodState.Neutral)
 				{

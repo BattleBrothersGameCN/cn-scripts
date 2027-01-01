@@ -4,7 +4,7 @@ this.cascade_skill <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.ID = "actives.cascade";
 		this.m.Name = "连环打击";
-		this.m.Description = "把链枷的三个头倾泻向对手。能绕过盾牌掩护。";
+		this.m.Description = "挥动链枷，让三颗锤头接连砸向对手。能越过或绕开盾牌的掩护。";
 		this.m.KilledString = "砸碎";
 		this.m.Icon = "skills/active_125.png";
 		this.m.IconDisabled = "skills/active_125_sw.png";

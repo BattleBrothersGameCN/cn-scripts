@@ -5,7 +5,7 @@ this.orc_berserker_potion_item <- this.inherit("scripts/items/misc/anatomist/ana
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.orc_berserker_potion";
 		this.m.Name = "血腥玫瑰药剂";
-		this.m.Description = "由所谓的兽人“狂战士”的肾上腺研制而成，这种药剂因为会让饮用者情绪高涨、颜色变红而得名。";
+		this.m.Description = "由所谓的兽人“狂战士”的肾上腺研制而成，这种药剂因为会让饮用者情绪高涨、皮肤发红而得名。";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_16.png";
 		this.m.Value = 0;
@@ -53,7 +53,7 @@ this.orc_berserker_potion_item <- this.inherit("scripts/items/misc/anatomist/ana
 			id = 11,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "每当承受生命值伤害时获得可堆叠的“愤怒”效果，增加决心、主动值、伤害输出并减少所受的伤害"
+			text = "每当承受生命值伤害时获得可堆叠的“狂怒”效果，增加决心、主动值、伤害输出并减少所受的伤害"
 		});
 		result.push({
 			id = 65,

@@ -117,7 +117,7 @@ this.hidden_cache_forest_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_25.png[/img]在你准备离开的时候，盗墓贼 %graverobber% 叫住了你。%SPEECH_ON%等一下。%SPEECH_OFF%他跳进了那个曾经埋着藏匿物的坑里。 他开始在那里的地上四处走动。 哒。哒。哒。咔嚓。 他的手指用力敲着，随即露出了一个微笑。%SPEECH_ON%是的，跟我想的一样。%SPEECH_OFF%他向下又挖了挖，找到了另一个箱子并打开了它。 你为你所看见的东西而惊讶。盗墓贼点了点头。%SPEECH_ON%如果有人想藏一些好东西，他不仅仅将它藏在地下，他还会把它和一些没那么珍贵的东西藏在一起。 这样就算你找到了他们藏的财宝，也很有可能找不到真正珍贵的东西。 很聪明，但是它糊弄不了我。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_25.png[/img]在你准备离开的时候，盗墓贼 %graverobber% 叫住了你。%SPEECH_ON%等一下。%SPEECH_OFF%他跳进了那个曾经埋着藏匿物的坑里。 他开始用指节在泥地上四处敲打。 哒。哒。哒。咔嚓。 指节碰到了硬物，他随即露出了一个微笑。%SPEECH_ON%是的，跟我想的一样。%SPEECH_OFF%他向下又挖了挖，找到了另一个箱子并打开了它。 你为你所看见的东西而惊讶。盗墓贼点了点头。%SPEECH_ON%如果有人想藏一些好东西，他不仅仅将它藏在地下，他还会把它和一些没那么珍贵的东西藏在一起。 这样就算你找到了他们藏的财宝，也很有可能找不到真正珍贵的东西。 很聪明，但是它糊弄不了我。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],

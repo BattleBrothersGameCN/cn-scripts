@@ -9,7 +9,7 @@ this.holywar_crucified_1_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 999999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "{[img]gfx/ui/events/event_161.png[/img]{在荒芜的沙漠中，人必须要对任何他们经过的东西保持怀疑，特别是十字架上钉了一个人的时候。 被钉在上面的人看起来死透了，秃鹫像牧师似的啄过了两肩，但随着你靠近把鸟赶走时这个人抬起了头。 尽管手脚严重受伤，他还算是活着并且请求给点水。 比起给他水，你选择先问问为什么他在这里。他叹了叹气。%SPEECH_ON%我曾经是个十字军战士。为了旧神的荣誉随军来到这里。 只是当我到了这里，与当地人和牧师们交谈过了之后，我的想法改变了。%SPEECH_OFF%}",
+			Text = "{[img]gfx/ui/events/event_161.png[/img]{在荒芜的沙漠中，人必须要对任何他们经过的东西保持怀疑，特别是十字架上钉了一个人的时候。 被钉在上面的人看起来死透了，两肩各蹲着一只牧师般肃穆的秃鹫，可你一走近，鸟儿便振翅飞走，那人也抬起头来。 尽管手脚严重受伤，他倒还挺有精神，开口就向你讨水。 比起给他水，你选择先问问为什么他在这里。他叹了叹气。%SPEECH_ON%我曾经是个十字军战士。为了旧神的荣誉随军来到这里。 只是当我到了这里，与当地人和牧师们交谈过了之后，我的想法改变了。%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -59,7 +59,7 @@ this.holywar_crucified_1_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "{[img]gfx/ui/events/event_161.png[/img]{你掏出你的匕首把他放了下来。 他显然受了很多伤，但以他的体格他能恢复过来。 用一种对于差点丧命的人而言出奇温和的态度，他向你表示感谢。%SPEECH_ON%终于能伸展一下了。我是说，你懂的，对我而言的伸展。 带路吧，镀金者命运的领路人，他强大威严的指引者。%SPEECH_OFF%战团里的许多人对于带上一个不仅背叛了他的同胞，还背叛了他的神的人有些不满。}",
+			Text = "{[img]gfx/ui/events/event_161.png[/img]{你掏出你的匕首把他放了下来。 他显然受了很多伤，但以他的体格他能恢复过来。 用一种对于差点丧命的人而言出奇温和的态度，他向你表示感谢。%SPEECH_ON%终于能伸展一下了。我是说，你懂的，这回能由着我自己伸展了。 带路吧，镀金者命运的领路人，他强大威严的指引者。%SPEECH_OFF%战团里的许多人对于带上一个不仅背叛了他的同胞，还背叛了他的神的人有些不满。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -84,7 +84,7 @@ this.holywar_crucified_1_event <- this.inherit("scripts/events/event", {
 				_event.m.Dude.setStartValuesEx([
 					"crucified_background"
 				]);
-				_event.m.Dude.getBackground().m.RawDescription = "%name%来自北方，曾是一名的十字军战士，因背弃了旧神而被钉在了十字架上，就在这时你发现了他。放他下来之后，他保证会为你效劳。 尽管他试图隐瞒，你还是看得出，他的精神状态不太稳定。";
+				_event.m.Dude.getBackground().m.RawDescription = "你在沙漠深处发现了被钉在十字架上的%name%。他曾是北方的十字军战士，因背弃旧神而受刑。放他下来之后，他保证会为你效劳。 尽管他试图隐瞒，你还是看得出，他的精神状态不太稳定。";
 				_event.m.Dude.getBackground().buildDescription(true);
 				local trait = this.new("scripts/skills/traits/deathwish_trait");
 

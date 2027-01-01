@@ -9,13 +9,13 @@ this.fat_guy_gets_fit_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 30.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_75.png[/img]%fatguy%，曾经是双腿鼓鼓的大肚男人，自从在战团工作以来，他的体重已经减轻了不少。 不在是仅仅一场拳击比赛的强度就让他喘不过气来。 事实上，他的步伐更灵敏了，表现出一种你以前从未见过的敏捷。 看起来这一切是个奇迹。",
+			Text = "[img]gfx/ui/events/event_75.png[/img]%fatguy%，曾经活像一团长了两条腿、笨手笨脚的肥肉，自从在战团工作以来，他的体重已经减轻了不少。 他再也不会一想到要跟人切磋就喘不过气来了。 事实上，他的步伐更灵敏了，表现出一种你以前从未见过的敏捷。 看来这一路走下来还真有奇效。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "他也许已经成为一个出色的佣兵了。",
+					Text = "他以后没准能成为一名出色的佣兵。",
 					function getResult( _event )
 					{
 						return 0;

@@ -16,7 +16,7 @@ this.necromancer_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色有着关于事物过去和未来的奇怪幻视。虽然没法用来在营火边活跃气氛，但似乎确实能使他可以更快的将事物联系起来并吸收新的经验。";
+		return "该角色会看见奇异的幻象，有时是往昔的情景，有时是未来的事。虽说这让他坐在营火旁时不太讨喜，却似乎能帮他更快地融会贯通，吸收新的经验。";
 	}
 
 	function getTooltip()

@@ -5,7 +5,7 @@ this.night_vision_elixir_item <- this.inherit("scripts/items/item", {
 		this.item.create();
 		this.m.ID = "accessory.night_vision_elixir";
 		this.m.Name = "夜枭药剂";
-		this.m.Description = "饮用这瓶药剂之后，连夜晚也亮如白昼。谨慎服用。效果持续到下一场战斗。";
+		this.m.Description = "饮用这瓶药剂之后，连夜晚也亮如白昼。谨慎服用。效果持续整个下一场战斗。";
 		this.m.SlotType = this.Const.ItemSlot.None;
 		this.m.ItemType = this.Const.Items.ItemType.Usable;
 		this.m.IsDroppedAsLoot = true;

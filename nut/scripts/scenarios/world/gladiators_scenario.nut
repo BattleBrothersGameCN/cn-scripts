@@ -95,11 +95,11 @@ this.gladiators_scenario <- this.inherit("scripts/scenarios/world/starting_scena
 		bros[2].getItems().equip(this.new("scripts/items/weapons/oriental/qatal_dagger"));
 		bros[2].getItems().equip(this.new("scripts/items/tools/throwing_net"));
 		bros[2].improveMood(0.75, "渴望在竞技场外证明自己");
-		bros[0].getBackground().m.RawDescription = "{%fullname% 认为肌肉带来荣耀。大错特错。队长，我，" + bros[2].getName() + ", 才能让这里所有的女士言听计从。不用问我怎么做的。看啊！好好看看！看看它的大小！没错。我就是这么想的。 傻子们，随你们怎么练，你也练不出这个来！}";
+		bros[0].getBackground().m.RawDescription = "{%fullname% 认为肌肉带来荣耀。大错特错。队长，我，" + bros[2].getName() + "，才是让天下女人都拜倒在脚下的人！别问我是怎么做到的。瞧啊！好好瞧瞧！瞧这有多大！嘿，果然不出我所料。蠢货们，随你们怎么练，这个可练不出来！}";
 		bros[0].getBackground().buildDescription(true);
-		bros[1].getBackground().m.RawDescription = "{%fullname% 可不是这里最好的战士，让我们说清楚。队长，看我的肌肉，难道我， " + bros[0].getName() + "，不才是那个得到人生最大奖励的人吗：所有敌人都对我感到恐惧！看啊，只要涂上一点泡沫，跑到阳光底下，我的肌肉就会发光。 所有的女人都说她们就在这儿，特别是这儿，我美丽的胸脯上找到了天堂的时候，难道不是错把我的胸肌当成天堂了吗？}";
+		bros[1].getBackground().m.RawDescription = "{%fullname% 可不是这里最好的战士，让我们说清楚。队长，看我的肌肉，难道我， " + bros[0].getName() + "，没赢得人生最大的奖赏，让敌人一见我就胆寒吗？瞧，抹点泡沫，往光下一站，这肌肉就闪闪发亮。谁说天堂在天上？女人们可都说在这儿找到了天堂，尤其是这儿，我这两块了不起的胸肌上！}";
 		bros[1].getBackground().buildDescription(true);
-		bros[2].getBackground().m.RawDescription = "{你看%fullname%做什么？队长，我，" + bros[1].getName() + ", 正是你最伟大的角斗士. 我就是那个扫过林德蠕龙腿，让它用尾巴勒死自己的人！ 你们这些混蛋说什么？ 说我吹大牛？ 呸！那充其量就是一只倒着的蜥蜴。}";
+		bros[2].getBackground().m.RawDescription = "{你看%fullname%做什么？队长，我，" + bros[1].getName() + "，才是你手下最厉害的角斗士！我一记扫腿撂倒了林德蠕龙，又拿它自己的尾巴勒得它昏了过去！你们这帮混蛋说什么？说我把牛皮吹上天了？呸！那蜥蜴可一直在地上趴着呢。}";
 		bros[2].getBackground().buildDescription(true);
 		this.World.Assets.m.BusinessReputation = 100;
 		this.World.Assets.getStash().resize(this.World.Assets.getStash().getCapacity() - 9);
@@ -195,7 +195,7 @@ this.gladiators_scenario <- this.inherit("scripts/scenarios/world/starting_scena
 			{
 				if (bro.getFlags().get("IsPlayerCharacter"))
 				{
-					bro.getBackground().m.RawDescription = "{%fullname% 对一个好朋友的去世感到悲伤，但是他在展望未来的时候知道有一个人一直在他身后。以一种兄弟般的方式，就是这样。精神上的。只是兄弟般的精神上的。}";
+					bro.getBackground().m.RawDescription = "{%fullname%为挚友的离世黯然神伤，可一想到今后总有人在背后支持他，他就能继续向前看了。兄弟之间的那种支持，懂吧？精神上的。纯粹是兄弟之间、精神上的支持。}";
 					bro.getBackground().buildDescription(true);
 				}
 			}
@@ -208,7 +208,7 @@ this.gladiators_scenario <- this.inherit("scripts/scenarios/world/starting_scena
 			{
 				if (bro.getFlags().get("IsPlayerCharacter"))
 				{
-					bro.getBackground().m.RawDescription = "{你应该知道些什么，队长。 我很高兴你能置身事外。 大概有十年了，我头一次这么真切的感到自己活着。 如果你看到我快要倒下，请你不要管我，那正是我所要追求的。}";
+					bro.getBackground().m.RawDescription = "{队长，有句话我得告诉你。你不下场厮杀，我很高兴。我大概有十年没这么真切地感到自己活着了。要是你看见我快撑不住了，就好好待在原地。因为我所在的地方，正是我想待的地方。}";
 					bro.getBackground().buildDescription(true);
 				}
 			}

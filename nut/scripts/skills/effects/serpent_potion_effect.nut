@@ -16,7 +16,7 @@ this.serpent_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色的眼睛发生了突变，更容易发现目标的防御漏洞。它们似乎还会发出非常微弱的嘶嘶声。";
+		return "这个角色的眼睛发生了突变，更容易发现目标的防御漏洞。他说话时，遇到“嘶”这个音似乎还会带上一丝极轻的蛇嘶声。";
 	}
 
 	function getTooltip()

@@ -4,7 +4,7 @@ this.shieldwall_effect <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.ID = "effects.shieldwall";
 		this.m.Name = "盾墙";
-		this.m.Description = "将盾牌高举到防御架势，该角色获得了更高的防御。";
+		this.m.Description = "该角色举盾摆出防御架势，防御能力随之提高。";
 		this.m.Icon = "skills/status_effect_03.png";
 		this.m.IconMini = "status_effect_03_mini";
 		this.m.Overlay = "status_effect_03";

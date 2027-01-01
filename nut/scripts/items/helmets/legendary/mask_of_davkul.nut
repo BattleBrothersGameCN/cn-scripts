@@ -5,7 +5,7 @@ this.mask_of_davkul <- this.inherit("scripts/items/helmets/helmet", {
 		this.helmet.create();
 		this.m.ID = "armor.head.mask_of_davkul";
 		this.m.Name = "达库尔的凝视";
-		this.m.Description = "达库尔的凝视是远古黑暗力量赐予人类的礼物，是在最难以言表的仪式中，人类的皮肤和骨骼融合而成的一顶头盔。是对人类与其他世界的造物融为一体的未来的一瞥。它永远不会破裂，而是在原地不断地再生它那伤痕累累的皮肤。";
+		this.m.Description = "达库尔的凝视是远古黑暗力量赐给人类的礼物。一场不可言说的仪式将这顶头盔与人的皮肉骨骼融为一体。透过它，人们得以窥见未来的一角，届时人类将与异界的造物合而为一。它永不破损，伤痕累累的皮肤总能当即再生。";
 		this.m.ShowOnCharacter = true;
 		this.m.IsDroppedAsLoot = true;
 		this.m.HideHair = true;

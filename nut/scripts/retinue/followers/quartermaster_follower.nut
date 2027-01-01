@@ -10,7 +10,7 @@ this.quartermaster_follower <- this.inherit("scripts/retinue/follower", {
 		this.m.Cost = 3000;
 		this.m.Effects = [
 			"增加100的弹药携带量",
-			"增加各50的医疗用品和工具补给携带量"
+			"“医疗用品”与“工具和补给”的携带上限各提高50单位"
 		];
 		this.m.Requirements = [
 			{

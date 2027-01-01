@@ -9,7 +9,7 @@ this.oathtaker_happy_with_company_event <- this.inherit("scripts/events/event", 
 		this.m.Cooldown = 45.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "{[img]gfx/ui/events/event_183.png[/img]{誓言守护者%oathtaker%在篝火旁加入了你。他点了点头。%SPEECH_ON%尊敬的队长，要求一个人表现出真正的善良是一件大事。当我初次认识你时，我不认为你有这样的能力。我以为这个世界逐渐的黑暗会消磨你的意志，像将沙子磨成石头一般。但你在这里，坚定不移。一次次遵守誓言。干得好。我想Young Anselm也会为你感到自豪的。%SPEECH_OFF%你感谢誓言守护者的夸奖。}",
+			Text = "{[img]gfx/ui/events/event_183.png[/img]{执誓者%oathtaker%在篝火旁加入了你。他点了点头。%SPEECH_ON%尊敬的队长，要一个人真正做到心地善良，可不是个小要求。当我初次认识你时，我不认为你有这样的能力。我本以为这世间步步逼近的黑暗会让你日渐憔悴，像风沙磨蚀岩石一样磨垮你。但你在这里，坚定不移。一次次遵守誓言。干得好。我想小安瑟姆也会为你感到自豪的。%SPEECH_OFF%你感谢执誓者的夸奖。}",
 			Image = "",
 			List = [],
 			Characters = [],

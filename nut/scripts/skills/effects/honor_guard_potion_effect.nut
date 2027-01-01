@@ -16,7 +16,7 @@ this.honor_guard_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色的皮肤和皮下组织已经突变，能够迅速自发地缝合在一起。这种效果在小的穿刺伤口上最为明显，因为那里的肉可以从各个方向均匀地封闭伤口。";
+		return "该角色的皮肤和皮下组织发生了突变，能迅速自行缝合伤口。这种能力在细小的穿刺伤上最为明显，周围的血肉能从各个方向均匀地收拢，封住伤口。";
 	}
 
 	function getTooltip()
@@ -36,7 +36,7 @@ this.honor_guard_potion_effect <- this.inherit("scripts/skills/skill", {
 				id = 11,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = "每次遭受穿刺攻击（例如弓和矛）伤害时随机获得 [color=" + this.Const.UI.Color.PositiveValue + "]25%[/color]到[color=" + this.Const.UI.Color.PositiveValue + "]50%[/color] 的伤害减免。"
+				text = "受到弓箭、长矛等穿刺攻击时，根据攻击类型获得 [color=" + this.Const.UI.Color.PositiveValue + "]25%[/color]到[color=" + this.Const.UI.Color.PositiveValue + "]50%[/color] 的伤害减免。"
 			},
 			{
 				id = 12,

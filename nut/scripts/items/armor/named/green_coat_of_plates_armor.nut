@@ -4,7 +4,7 @@ this.green_coat_of_plates_armor <- this.inherit("scripts/items/armor/named/named
 	{
 		this.named_armor.create();
 		this.m.ID = "armor.body.green_coat_of_plates";
-		this.m.Description = "一件加强有链甲和额外衬垫的板甲衣。一件真正的艺术品！";
+		this.m.Description = "一件少见的加强有链甲和额外衬垫的板甲衣。一件真正的艺术品！";
 		this.m.NameList = [
 			"板甲衣",
 			"堡垒",

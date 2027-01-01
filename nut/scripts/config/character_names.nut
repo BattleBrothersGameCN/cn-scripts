@@ -88,7 +88,7 @@ gt.Const.Strings.CharacterNames <- [
 	"吉斯贝特",
 	"布鲁诺",
 	"威格马",
-	"特弗里德",
+	"戈特弗里德",
 	"哈康",
 	"高斯温",
 	"冈特伯特",
@@ -115,7 +115,7 @@ gt.Const.Strings.CharacterNames <- [
 	"阿尔瓦",
 	"布雷希特",
 	"威廉",
-	"希尔德",
+	"希尔德伯特",
 	"埃里克",
 	"托伊多巴尔德",
 	"哈瓦德",
@@ -307,10 +307,10 @@ gt.Const.Strings.BarbarianTitles <- [
 	"铁汉",
 	"·染血者",
 	"·猛兽",
-	"猛兽",
+	"兽血",
 	"·狼爪",
 	"·野蛮人",
-	"·血书",
+	"·放血者",
 	"·粉碎者",
 	"·永生者"
 ];
@@ -691,7 +691,7 @@ gt.Const.Strings.MasterArcherNames <- [
 ];
 gt.Const.Strings.OathbringerNames <- [
 	"守誓者",
-	"守誓者%randomname%",
+	"渡誓者%randomname%",
 	"安瑟姆之锤",
 	"安瑟姆之盾",
 	"安瑟姆之剑",
@@ -751,7 +751,7 @@ gt.Const.Strings.RatcatcherTitles <- [
 gt.Const.Strings.BastardTitles <- [
 	"私生子",
 	"过错",
-	"绿帽子",
+	"私生子",
 	"隐子",
 	"野种",
 	"污点"
@@ -910,7 +910,7 @@ gt.Const.Strings.BanditLeaderNames <- [
 	"猩红的%randomname%",
 	"咧嘴巩特尔",
 	"鬣狗%randomname%",
-	"秃鹰%randomname%",
+	"苍鹰%randomname%",
 	"疯子%randomname%",
 	"残忍者%randomname%",
 	"掠夺者%randomname%",

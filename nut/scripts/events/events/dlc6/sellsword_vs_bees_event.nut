@@ -10,7 +10,7 @@ this.sellsword_vs_bees_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 70.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "%terrainImage%{沙漠里几乎没有什么沙子以外东西。 所以一颗单独立在那的树很吸引眼球，更奇怪的是树枝上还有个肥厚的蜂巢和一片工蜂围绕着它。 这个距离上你已经可以看到蜂巢里蜂蜜金色的闪光…}",
+			Text = "%terrainImage%{沙漠里除了沙子几乎什么也没有，因此遇见一棵孤零零的树就已是桩稀罕事，更奇怪的是树枝上还有个肥厚的蜂巢和一片工蜂围绕着它。 哪怕隔着这段距离，你也看得见蜂蜜闪烁的金光……}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -18,7 +18,7 @@ this.sellsword_vs_bees_event <- this.inherit("scripts/events/event", {
 			function start( _event )
 			{
 				this.Options.push({
-					Text = "来个人拿住它！",
+					Text = "来个人把蜂蜜取回来！",
 					function getResult( _event )
 					{
 						return this.Math.rand(1, 100) <= 50 ? "Good" : "Fail";
@@ -39,7 +39,7 @@ this.sellsword_vs_bees_event <- this.inherit("scripts/events/event", {
 				}
 
 				this.Options.push({
-					Text = "我们走。这没我们好果子吃。",
+					Text = "走吧。掺和这事没好果子吃。",
 					function getResult( _event )
 					{
 						return 0;
@@ -51,13 +51,13 @@ this.sellsword_vs_bees_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Good",
-			Text = "%terrainImage%{%chosen% 自信的走向树，蜜蜂好似被他的存在驱赶开一样。 它们的振翅声带着愤怒的震动越来越大了，但是除此之外他们没有发起攻击。 他小心的挖些蜂蜜到罐子里并后撤回来。 他回到战团里。%SPEECH_ON%轻而易举，小伙子们。%SPEECH_OFF%}",
+			Text = "%terrainImage%{%chosen% 自信地走向树，蜜蜂好似被他的存在驱赶开一样。 它们的振翅声带着愤怒的震动越来越大了，不过它们并没有发动攻击。他小心地挖了些蜂蜜装进罐子，慢慢退回战团。%SPEECH_ON%抠点蜜，没难题，伙计们。%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "尽管显摆把，但蜂蜜我们都有份！",
+					Text = "尽管嗡嗡叫吧，这蜂蜜归我们了！",
 					function getResult( _event )
 					{
 						return 0;
@@ -91,13 +91,13 @@ this.sellsword_vs_bees_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Fail",
-			Text = "%terrainImage%{%chosen% 伸展了下他的手指。%SPEECH_ON%像从个婴儿手中偷糖果一样。%SPEECH_OFF%他走向树，站在蜂窝下。 他摆着姿势指向它，笑着，然后举起手－令所有人震惊的－去抓整个蜂窝。 蜜蜂们一瞬间就淹没了他，而他丢下蜂巢就开始跑，一片愤怒的嗡嗡着的云赶着他下了一个沙丘。 他滚啊滚，他的喊叫声每次飞出沙子的时候都会传出来，最后他落在底端，一层沙遮住他免于更多的叮刺。 你等了一会才去救他，不然蜜蜂们会知道你也是这场未遂盗窃的一份子。}",
+			Text = "%terrainImage%{%chosen% 十指交扣，伸了个大懒腰，指关节咔咔作响。%SPEECH_ON%像从个婴儿手中偷糖果一样。%SPEECH_OFF%他走向树，站在蜂窝下。 他摆着姿势指向它，笑着，然后举起手－令所有人震惊的－去抓整个蜂窝。 蜜蜂们一瞬间就淹没了他，而他丢下蜂巢就开始跑，一团蜂云愤怒地嗡嗡作响，追着他冲下沙丘。他一路翻滚，每次从沙里弹起来都发出一声惨叫，最后他落在底端，一层沙遮住他免于更多的叮刺。 你等了一会才去救他，不然蜜蜂们会知道你也是这场未遂盗窃的一份子。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "我们最好不要再来一次那个。",
+					Text = "下次可别再这么干了。",
 					function getResult( _event )
 					{
 						return 0;
@@ -109,7 +109,7 @@ this.sellsword_vs_bees_event <- this.inherit("scripts/events/event", {
 			{
 				this.Characters.push(_event.m.Dude.getImagePath());
 				_event.m.Dude.addHeavyInjury();
-				_event.m.Dude.worsenMood(2.0, "被蜜蜂残忍地对待");
+				_event.m.Dude.worsenMood(2.0, "被蜜蜂狠狠蜇了一通");
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/days_wounded.png",
@@ -129,7 +129,7 @@ this.sellsword_vs_bees_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Wildman",
-			Text = "%terrainImage%{你确定野人 %wildman% 在他森林生活中见过一个两个蜂窝。 他嘟囔着指向蜂窝然后他自己。你点头。 他再次嘟囔着走上沙丘到树那里，而你在安全距离观察着他。 在他站在蜂窝下的时候，他又一次喊了一声，手围在嘴边好让你听清楚。 他指着蜂窝。 你再次点头并对蜂窝做出进攻性的指指点点。 这是这几里内唯一一个蜂窝，有什么难理解的？ \n\n 野人转向蜂窝。 他把一个手臂弯向身后。 那…那不是你想看到的。 他打量着蜂窝，吐出舌头眯着眼。 你赶快向前跑，对着他喊，但他已经上了。 他击出一拳，绝对性的毁灭了蜜蜂。 蜂窝块黏糊糊的围绕他的手腕好像他毛茸茸的手臂是什么还没准备好节日装饰的柱子。 野人轻松的向回走下沙丘。 随着他靠近，你看到蜜蜂爬满了他的脸并且像他们应该的那样愤怒的叮着他，但是他好像根本没察觉到他们的存在似的。 他举起他的蜂蜜爆破留下的松脆的残留物就好像一头猛兽的心脏似的。}",
+			Text = "%terrainImage%{你确定野人 %wildman% 在林中独居时多少见过几个蜂巢。 他嘟囔着指向蜂窝然后他自己。你点头。 他再次嘟囔着走上沙丘到树那里，而你在安全距离观察着他。 在他站在蜂窝下的时候，他又一次喊了一声，手围在嘴边好让你听清楚。 他指着蜂窝。 你又点点头，用力朝蜂巢指了指。 这是这几里内唯一一个蜂窝，有什么难理解的？ \n\n 野人转向蜂窝。 他把一个手臂弯向身后。 那…那不是你想看到的。 他打量着蜂窝，吐出舌头眯着眼。 你赶快向前跑，对着他喊，可他已经瞄准了。他挥出一拳，把蜂巢砸了个粉碎。黏糊糊的蜂房碎片绕着他的手腕飞舞，仿佛那条毛茸茸的胳膊临时充当了五月节的花柱。野人若无其事地走下沙丘。 随着他靠近，你看到蜜蜂爬满了他的脸并且像群暴怒的蛮子一样拼命蜇他，他却像是压根没察觉到它们的存在。 他举着一拳砸下来的酥脆蜜脾，仿佛手中捧的是一头猛兽的心脏。}",
 			Image = "",
 			List = [],
 			Characters = [],

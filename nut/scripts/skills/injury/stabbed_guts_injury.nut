@@ -5,7 +5,7 @@ this.stabbed_guts_injury <- this.inherit("scripts/skills/injury/injury", {
 		this.injury.create();
 		this.m.ID = "injury.stabbed_guts";
 		this.m.Name = "肠胃捅伤";
-		this.m.Description = "肠道损伤会带来体质的损耗、极高的感染率和缓慢而痛苦的死亡。";
+		this.m.Description = "肠道受伤让人体质衰弱。伤口极易感染，还可能让人在痛苦中慢慢死去，这可没什么好处。";
 		this.m.Type = this.m.Type | this.Const.SkillType.TemporaryInjury;
 		this.m.DropIcon = "injury_icon_39";
 		this.m.Icon = "ui/injury/injury_icon_39.png";

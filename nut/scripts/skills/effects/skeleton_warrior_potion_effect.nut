@@ -16,7 +16,7 @@ this.skeleton_warrior_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色的身体发生变异，使他们能够将肢体无限期固定在某些位置上，这使他们能够轻松抵御攻击。";
+		return "该角色的身体发生了突变，能让四肢长时间锁定在某个姿势，几乎不费力就能架住攻势。";
 	}
 
 	function getTooltip()
@@ -36,7 +36,7 @@ this.skeleton_warrior_potion_effect <- this.inherit("scripts/skills/skill", {
 				id = 11,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = "减少“盾墙”技能疲劳值消耗[color=" + this.Const.UI.Color.PositiveValue + "]" + 100 * (1 - this.Const.Combat.WeaponSpecFatigueMult) + "%[/color]"
+				text = "使用“盾墙”产生的疲劳值减少 [color=" + this.Const.UI.Color.PositiveValue + "]" + 100 * (1 - this.Const.Combat.WeaponSpecFatigueMult) + "%[/color]"
 			},
 			{
 				id = 12,

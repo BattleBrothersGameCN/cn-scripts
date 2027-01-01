@@ -16,7 +16,7 @@ this.bright_vs_dumb_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "你终于走近他了。",
+					Text = "你总算让他听进去了。",
 					function getResult( _event )
 					{
 						return 0;
@@ -34,7 +34,7 @@ this.bright_vs_dumb_event <- this.inherit("scripts/events/event", {
 					icon = this.Const.MoodStateIcon[_event.m.Bright.getMoodState()],
 					text = _event.m.Bright.getName() + this.Const.MoodStateEvent[_event.m.Bright.getMoodState()]
 				});
-				_event.m.Dumb.improveMood(1.0, "建立友谊与 " + _event.m.Bright.getName());
+				_event.m.Dumb.improveMood(1.0, "结交了" + _event.m.Bright.getName());
 				this.List.push({
 					id = 10,
 					icon = this.Const.MoodStateIcon[_event.m.Dumb.getMoodState()],

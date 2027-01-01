@@ -17,7 +17,7 @@ this.lionheart_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "得益于一瓶混合各种精神活性物质的药水，这个角色的恐惧连同理性判断局势的能力都一起被抑制了，使他在面对不可能时依然能找到勇气。";
+		return "得益于一瓶混合各种精神活性物质的药水，这个角色的恐惧连同理性判断局势的能力都一起被抑制了，使他即使面对毫无胜算的局面也敢挺身而上。";
 	}
 
 	function getTooltip()

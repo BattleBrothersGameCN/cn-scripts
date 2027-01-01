@@ -10,13 +10,13 @@ this.manhunters_origin_capture_prisoner_event <- this.inherit("scripts/events/ev
 		this.m.IsSpecial = true;
 		this.m.Screens.push({
 			ID = "Nobles",
-			Text = "[img]gfx/ui/events/event_53.png[/img]{幸存者艰难的爬离你。他在咕哝这什么。 你听不清，但语言还是很明显的：他知道你是谁，你是什么。 | 战斗结束了，你在战场找到一个幸存者。 他有点伤但是还有用。 | %SPEECH_ON%奴隶混账，拿出本事吧。%SPEECH_OFF%尽管是最后一个人，这个北方人依然能战斗。 他将来可能会做得很好，在 %companyname%。 | 你找到最后一个人，受伤了，但还活着。 他是个北方人而且挂着锁链会很好看。 或许在南方卖到个好价钱，又或者在前线当炮灰？ | 北方士兵被斩到最后一人，一个苍白的人看起来在失败中沉浸多久。%SPEECH_ON%南方杂种，你们这些“镀金者”狗娘养的。 来啊，给我个武器，我会给你展示北方人怎么战死！%SPEECH_OFF%不得不说你喜欢他的精力。 比起在坟墓里，或许作为一个奴隶加入战团更合适？}",
+			Text = "[img]gfx/ui/events/event_53.png[/img]{幸存者连滚带爬地躲开你，嘴里嘟囔着什么。你听不清，可他的意思再明白不过：他知道你是谁，你是什么。 | 战斗结束了，你在战场找到一个幸存者。 他有点伤但是还有用。 | %SPEECH_ON%该死的奴隶贩子，有什么狠招尽管使出来吧。%SPEECH_OFF%尽管是最后一个人，这个北方人依然能战斗。 他在%companyname%里或许能派上大用场。 | 你找到最后一个人，受伤了，但还活着。 他是个北方人而且挂着锁链会很好看。 或许在南方卖到个好价钱，又或者在前线当炮灰？ | 北方士兵被斩到最后一人，那人面色苍白，看来却没在失败中消沉多久。%SPEECH_ON%南方杂种，叫你们的“镀金者”来舔老子的蛋吧。 来啊，给我个武器，我会给你展示北方人怎么战死！%SPEECH_OFF%不得不说你喜欢他的精力。 与其让他在坟里喂虫子，何不让他当个负债者，替战团效力？}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "将他作为镀金者的负债者这样他可以赢得他的救赎。",
+					Text = "把他收为镀金者的负债者，让他挣得救赎。",
 					function getResult( _event )
 					{
 						this.World.getPlayerRoster().add(_event.m.Dude);
@@ -47,7 +47,7 @@ this.manhunters_origin_capture_prisoner_event <- this.inherit("scripts/events/ev
 				_event.m.Dude.setStartValuesEx([
 					"slave_background"
 				]);
-				_event.m.Dude.getBackground().m.RawDescription = "随着他的战团被屠杀殆尽，忠于贵族的士兵%name%成为了负债者。不久他就精神崩溃，被迫为你而战。";
+				_event.m.Dude.getBackground().m.RawDescription = "%name%曾是效忠贵族领主的士兵。他所在的部队被你的手下屠戮殆尽，他则被俘，沦为负债者。你没费多少力气就击垮了他的意志，迫使他为你而战。";
 				_event.m.Dude.getBackground().buildDescription(true);
 				this.Characters.push(_event.m.Dude.getImagePath());
 			}
@@ -55,13 +55,13 @@ this.manhunters_origin_capture_prisoner_event <- this.inherit("scripts/events/ev
 		});
 		this.m.Screens.push({
 			ID = "Civilians",
-			Text = "[img]gfx/ui/events/event_53.png[/img]{幸存者艰难的爬离你。他在咕哝这什么。 你听不清，但语言还是很明显的：他知道你是谁，你是什么。 | 战斗结束了，你在战场找到一个幸存者。 他有点伤但是还有用。}",
+			Text = "[img]gfx/ui/events/event_53.png[/img]{幸存者连滚带爬地躲开你，嘴里嘟囔着什么。你听不清，可他的意思再明白不过：他知道你是谁，你是什么。 | 战斗结束了，你在战场找到一个幸存者。 他有点伤但是还有用。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "将他作为镀金者的负债者这样他可以赢得他的救赎。",
+					Text = "把他收为镀金者的负债者，让他挣得救赎。",
 					function getResult( _event )
 					{
 						this.World.getPlayerRoster().add(_event.m.Dude);
@@ -100,13 +100,13 @@ this.manhunters_origin_capture_prisoner_event <- this.inherit("scripts/events/ev
 		});
 		this.m.Screens.push({
 			ID = "Bandits",
-			Text = "[img]gfx/ui/events/event_53.png[/img]{幸存者艰难的爬离你。他在咕哝这什么。 你听不清，但语言还是很明显的：他知道你是谁，你是什么。 | 战斗结束了，你在战场找到一个幸存者。 他有点伤但是还有用。 | 孤独的土匪幸存者呼喊着旧神，你手中拿着锁链，心想合不合他的脖子。 | %SPEECH_ON%这是当土匪的惩罚吗？%SPEECH_OFF%北方人看着你掂量手中的锁链问道。 你还不太确定你会怎么处理他，但还是回答了。%SPEECH_ON%这不是惩罚，这只是生意。%SPEECH_OFF% | 土匪试着躲起来，但是作为最后的幸存者他就像片鲜红的战场上的白兔子。 他呼喊着旧神不会容忍你这样的人。你耸耸肩。%SPEECH_ON%旧神们现在不在这，不是吗？%SPEECH_OFF%然后你拿出了锁链绕在他的脖子上。%SPEECH_ON%不过我在想，你会愿意为了和你的其中一个神换位置付出多少，哼？%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_53.png[/img]{幸存者连滚带爬地躲开你，嘴里嘟囔着什么。你听不清，可他的意思再明白不过：他知道你是谁，你是什么。 | 战斗结束了，你在战场找到一个幸存者。 他有点伤但是还有用。 | 唯一幸存的土匪呼喊着旧神，你手中拿着锁链，心想合不合他的脖子。 | %SPEECH_ON%这是当土匪的惩罚吗？%SPEECH_OFF%北方人看着你掂量手中的锁链问道。 你还不太确定你会怎么处理他，但还是回答了。%SPEECH_ON%这不是惩罚，这只是生意。%SPEECH_OFF% | 土匪试着躲起来，但是作为最后的幸存者他就像血染的战场上一只白兔那样显眼。 他呼喊着旧神不会容忍你这样的人。你耸耸肩。%SPEECH_ON%旧神现在可没站在我的位置上，对吧？%SPEECH_OFF%然后你拿出了锁链比量着他的脖子。%SPEECH_ON%不过我在想，你会愿意为了和你的其中一个神换位置付出多少，哼？%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "将他作为镀金者的负债者这样他可以赢得他的救赎。",
+					Text = "把他收为镀金者的负债者，让他挣得救赎。",
 					function getResult( _event )
 					{
 						this.World.getPlayerRoster().add(_event.m.Dude);
@@ -145,13 +145,13 @@ this.manhunters_origin_capture_prisoner_event <- this.inherit("scripts/events/ev
 		});
 		this.m.Screens.push({
 			ID = "Nomads",
-			Text = "[img]gfx/ui/events/event_172.png[/img]{幸存者艰难地爬离你。他在咕哝这什么。 你听不清，但语言还是很明显的：他知道你是谁，你是什么。 | 战斗结束了，你在战场找到一个幸存者。 他有点伤但是还有用。 | 你向游牧民伸出锁链，在远处用它的闭锁抓住了他的头。%SPEECH_ON%有时候在沙漠里，一个人可能经过了一些他不该打扰的人。 有时候他能走开。%SPEECH_OFF%你紧紧的抓住锁链。%SPEECH_ON%有时候他只是走着。%SPEECH_OFF% | 沙漠滑动着，一个受伤的游民试着逃跑。 你轻松的把靴子踩在他身上并按住他，你的另只手用奴隶锁链圈住他的脖子。 | 游牧民恳求原谅。%SPEECH_ON%通过远离你的阴暗，镀金者的光辉将我们都照亮！%SPEECH_OFF%你举起锁链并告诉他不是所有阴暗都是我们生来的一部分。}",
+			Text = "[img]gfx/ui/events/event_172.png[/img]{幸存者连滚带爬地躲开你，嘴里嘟囔着什么。你听不清，可他的意思再明白不过：他知道你是谁，你是什么。 | 战斗结束了，你在战场找到一个幸存者。 他有点伤但是还有用。 | 你向游牧民伸出锁链，晃动扣好的链圈，隔空比量他脑袋的大小。%SPEECH_ON%有时候在沙漠里，一个人可能经过了一些他不该打扰的人。 有时候他能走开。%SPEECH_OFF%你攥紧锁链。%SPEECH_ON%有时候他只能跟着走。%SPEECH_OFF% | 受伤的游牧民挣扎着想逃，身下的沙子纷纷滑落。你轻易地一脚踩住他，另一只手拿奴隶锁链比量他的脖子。 | 游牧民恳求原谅。%SPEECH_ON%愿你我的影子就此分开，让镀金者的光辉照耀我们二人！%SPEECH_OFF%你举起锁链并告诉他并非所有影子都天生与我们相连。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "将他作为镀金者的负债者这样他可以赢得他的救赎。",
+					Text = "把他收为镀金者的负债者，让他挣得救赎。",
 					function getResult( _event )
 					{
 						this.World.getPlayerRoster().add(_event.m.Dude);
@@ -190,13 +190,13 @@ this.manhunters_origin_capture_prisoner_event <- this.inherit("scripts/events/ev
 		});
 		this.m.Screens.push({
 			ID = "CityState",
-			Text = "[img]gfx/ui/events/event_172.png[/img]{幸存者艰难的爬离你。他在咕哝这什么。 你听不清，但语言还是很明显的：他知道你是谁，你是什么。 | 战斗结束了，你在战场找到一个幸存者。 他有点伤但是还有用。 | %SPEECH_ON%镀金者不会允许这种事的。%SPEECH_OFF%他是南方士兵的最后一人，一个受伤的可怜虫，乞求仁慈。 你举起了锁链。%SPEECH_ON%只因为这些东西戴到你身上不意味着你的道路被阴影遮蔽了，旅行者伙计。 只意味着我的稍微更亮了一点。%SPEECH_OFF% | %SPEECH_ON%啊，求你了不要！%SPEECH_OFF%你的靴子踩着最后的南方士兵，然后抓起他加入负债者。 他乞求仁慈或者自由，或者说保持自由的死去。 你摇了摇头。%SPEECH_ON%金子可没法活也没法死，旅行者，它只能被衡量重量。重。或是轻。 我的决策与你无关。 你在乞求你与我相遇时就失去的东西。%SPEECH_OFF% | 最后的南方士兵在你脚下。 他在向镀金者祈祷给他的道路带来光明。 不幸的是，这里只有你说了算，而你在锁链中有个位置给他，如果你想让他“加入” %companyname%。}",
+			Text = "[img]gfx/ui/events/event_172.png[/img]{幸存者连滚带爬地躲开你，嘴里嘟囔着什么。你听不清，可他的意思再明白不过：他知道你是谁，你是什么。 | 战斗结束了，你在战场找到一个幸存者。 他有点伤但是还有用。 | %SPEECH_ON%镀金者不会允许这种事的。%SPEECH_OFF%他是南方士兵的最后一人，一个受伤的可怜虫，乞求仁慈。 你举起了锁链。%SPEECH_ON%戴上锁链可不代表你的路就蒙上了阴影，同行者。只不过我的路又亮了一点。%SPEECH_OFF% | %SPEECH_ON%啊，求你了不要！%SPEECH_OFF%你的靴子踩着最后的南方士兵，打量着他，掂量他适不适合当负债者。他先是求饶，又乞求自由，最后只求能以自由之身死去。 你摇了摇头。%SPEECH_ON%金子可没法活也没法死，旅行者，它只能被衡量重量。重。或是轻。 我的决策与你无关。 你在乞求你与我相遇时就失去的东西。%SPEECH_OFF% | 最后的南方士兵在你脚下。 他在向镀金者祈祷给他的道路带来光明。 不幸的是，这里只有你说了算，而你在锁链中有个位置给他，如果你想让他“加入” %companyname%。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "将他作为镀金者的负债者这样他可以赢得他的救赎。",
+					Text = "把他收为镀金者的负债者，让他挣得救赎。",
 					function getResult( _event )
 					{
 						this.World.getPlayerRoster().add(_event.m.Dude);
@@ -235,13 +235,13 @@ this.manhunters_origin_capture_prisoner_event <- this.inherit("scripts/events/ev
 		});
 		this.m.Screens.push({
 			ID = "Barbarians",
-			Text = "[img]gfx/ui/events/event_145.png[/img]{幸存者艰难的爬离你。他在咕哝这什么。 你听不清，但语言还是很明显的：他知道你是谁，你是什么。 | 战斗结束了，你在战场找到一个幸存者。 他有点伤但是还有用。 | 啊，最后的幸存者。 他挺大个儿的，这个野蛮人，而且可以为你效劳。 当然，戴着锁链。 | %companyname% 很少过手这些北方野蛮人。 当最后一个幸存者留在战场上时，你思索把他作为负债者会不会对你有利。 | 最后一个野蛮人站立着。 他用一种你从没有时间去学习的语言向你说话。 嘟囔着，低吼着，一些其他语言会当做威胁的东西，但是这里你知道他在试图说什么比较重要的事情。 但是，你的回应只有锁链，还有这个野人可能会是个非常棒的负债者在 %companyname%。}",
+			Text = "[img]gfx/ui/events/event_145.png[/img]{幸存者连滚带爬地躲开你，嘴里嘟囔着什么。你听不清，可他的意思再明白不过：他知道你是谁，你是什么。 | 战斗结束了，你在战场找到一个幸存者。 他有点伤但是还有用。 | 啊，最后的幸存者。 他挺大个儿的，这个野蛮人，而且可以为你效劳。 当然，戴着锁链。 | %companyname%很少碰上北方野蛮人这样的货色。 当最后一个幸存者留在战场上时，你思索把他作为负债者会不会对你有利。 | 这是最后一个还站着的野蛮人。 他用一种你从没有时间去学习的语言向你说话。 嘟囔着，低吼着，一些其他语言会当做威胁的东西，但是这里你知道他在试图说什么比较重要的事情。 不过你能给他的回应只有锁链。这个野蛮人兴许能成为%companyname%里很出色的负债者。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "将他作为镀金者的负债者这样他可以赢得他的救赎。",
+					Text = "把他收为镀金者的负债者，让他挣得救赎。",
 					function getResult( _event )
 					{
 						this.World.getPlayerRoster().add(_event.m.Dude);

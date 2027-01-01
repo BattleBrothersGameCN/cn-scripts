@@ -5,7 +5,7 @@ this.direwolf_pelt_upgrade <- this.inherit("scripts/items/armor_upgrades/armor_u
 		this.armor_upgrade.create();
 		this.m.ID = "armor_upgrade.direwolf_pelt";
 		this.m.Name = "恐狼皮斗篷";
-		this.m.Description = "由凶恶恐狼经过鞣制的毛皮缝合而成，常被野兽猎手作为战利品戴在脖子上。穿上这样一件兽皮显得穿戴者杀气腾腾。";
+		this.m.Description = "将凶猛恐狼的毛皮鞣制后缝成斗篷，常被野兽猎手作为战利品戴在脖子上。穿上这样一件兽皮显得穿戴者杀气腾腾。";
 		this.m.ArmorDescription = "一件恐狼狼皮斗篷附在盔甲上，显得穿戴者杀气腾腾。";
 		this.m.Icon = "armor_upgrades/upgrade_01.png";
 		this.m.IconLarge = this.m.Icon;
@@ -35,7 +35,7 @@ this.direwolf_pelt_upgrade <- this.inherit("scripts/items/armor_upgrades/armor_u
 			id = 15,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "将所有近战对手的决心减少[color=" + this.Const.UI.Color.NegativeValue + "]-5[/color]"
+			text = "与穿戴者近战缠斗的所有敌人的决心 [color=" + this.Const.UI.Color.NegativeValue + "]-5[/color]"
 		});
 		return result;
 	}
@@ -46,7 +46,7 @@ this.direwolf_pelt_upgrade <- this.inherit("scripts/items/armor_upgrades/armor_u
 			id = 15,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "将所有近战对手的决心减少[color=" + this.Const.UI.Color.NegativeValue + "]-5[/color]"
+			text = "与穿戴者近战缠斗的所有敌人的决心 [color=" + this.Const.UI.Color.NegativeValue + "]-5[/color]"
 		});
 	}
 

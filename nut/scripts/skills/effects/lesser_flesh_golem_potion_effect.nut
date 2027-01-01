@@ -16,7 +16,7 @@ this.lesser_flesh_golem_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "使用了一种人工激素以后，该角色的身体发生了变化 — 按理说是变得更好了吧。";
+		return "使用了一种怪异的激素以后，该角色的身体发生了变化 — 按理说是变得更好了吧。";
 	}
 
 	function onDeath( _fatalityType )

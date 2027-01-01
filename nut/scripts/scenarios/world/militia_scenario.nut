@@ -4,7 +4,7 @@ this.militia_scenario <- this.inherit("scripts/scenarios/world/starting_scenario
 	{
 		this.m.ID = "scenario.militia";
 		this.m.Name = "农民民兵";
-		this.m.Description = "[p=c][img]gfx/ui/events/event_141.png[/img][/p][p]它最初是由勇敢或绝望的人组成的一支破烂民兵组织，他们自愿保卫家园，但现在已经成长为一支小型军队。 一支每天都需要补给的军队。 也许民兵的服务可以租出去？\n\n[color=#bcad8c]农民军：[/color] 从12个装备不良的农民开始。\n[color=#bcad8c]人海[/color]: 一次最多可带16人参加战斗，花名册中最多可有25人。\n[color=#bcad8c]肮脏农民[/color]: 不能雇佣任何不是低贱农民的人。[/p]";
+		this.m.Description = "[p=c][img]gfx/ui/events/event_141.png[/img][/p][p]起初，这不过是一群临时凑起来的民兵。有人是胆子够大，有人是走投无路，都自愿站出来保卫家园。如今他们已成了一支小小的军队，天天有这么多张嘴等着吃饭。也许，可以让人出钱雇这支民兵打仗？\n\n[color=#bcad8c]农民军：[/color] 开局有12名装备简陋的乡民。\n[color=#bcad8c]人海战术[/color]： 一次最多可带16人参加战斗，花名册中最多可有25人。\n[color=#bcad8c]脏兮兮的农民[/color]：只能雇佣出身低微的平民。[/p]";
 		this.m.Difficulty = 1;
 		this.m.Order = 20;
 	}
@@ -24,7 +24,7 @@ this.militia_scenario <- this.inherit("scripts/scenarios/world/starting_scenario
 			local bro;
 			bro = roster.create("scripts/entity/tactical/player");
 			bro.worsenMood(1.5, "在战斗中失去了许多朋友");
-			bro.improveMood(0.5, "民兵的一部分");
+			bro.improveMood(0.5, "民兵中的一员");
 			bro.m.HireTime = this.Time.getVirtualTimeF();
 
 			while (names.find(bro.getNameOnly()) != null)
@@ -67,7 +67,7 @@ this.militia_scenario <- this.inherit("scripts/scenarios/world/starting_scenario
 			"thief_background",
 			"gambler_background"
 		]);
-		bros[3].getBackground().m.RawDescription = "你注意到 %name% 对某些贵族有些躲闪。 他很可能是一个普通的罪犯，因为犯了一些小罪而逍遥法外，但只要他打得好，对你来说就没什么大不了的。";
+		bros[3].getBackground().m.RawDescription = "你发现%name%总躲着某几位贵族。他多半是犯了点小事、还在逃的普通罪犯。不过只要他能打，那就不关你的事。";
 		bros[3].improveMood(1.5, "偷了别人的撒克逊短刀");
 		items = bros[3].getItems();
 		items.unequip(items.getItemAtSlot(this.Const.ItemSlot.Mainhand));
@@ -81,7 +81,7 @@ this.militia_scenario <- this.inherit("scripts/scenarios/world/starting_scenario
 		bros[5].setStartValuesEx([
 			"miller_background"
 		]);
-		bros[5].getBackground().m.RawDescription = "寻找财富，%name% 在你新成立的佣兵团中找到了正确的位置。 不幸的是，他的背景是种地、碾磨、铺石头，尤其是他不擅长的那些。";
+		bros[5].getBackground().m.RawDescription = "%name%一心想发财，来你新组建的佣兵战团倒是来对了地方。可惜他以前干的都是种田、磨面、砌石头的活儿，还没一样拿手的。";
 		bros[5].improveMood(1.0, "期待成为一个富有的佣兵");
 		local items = bros[5].getItems();
 		items.unequip(items.getItemAtSlot(this.Const.ItemSlot.Mainhand));
@@ -89,12 +89,12 @@ this.militia_scenario <- this.inherit("scripts/scenarios/world/starting_scenario
 		bros[6].setStartValuesEx([
 			"fisherman_background"
 		]);
-		bros[6].getBackground().m.RawDescription = "%name% 说他来内陆之前是个水手，后来加入了民兵，现在加入了你的佣兵团。 他希望最终拥有一艘船，并把它的帆驶向公海。 你真的希望有一天他能做到吗。";
+		bros[6].getBackground().m.RawDescription = "%name%说他来到内陆前是个水手，后来加入民兵，如今又成了你手下的佣兵。他盼着有朝一日能有条自己的船，扬帆出海。你也真心希望他能如愿。";
 		bros[6].worsenMood(0.25, "最近觉得有点不舒服");
 		bros[7].setStartValuesEx([
 			"militia_background"
 		]);
-		bros[7].getBackground().m.RawDescription = "%name% 显然已经加入了许多民兵组织，所有的民兵组织最终都因为这样或那样的原因解散了。 在任何一个地方他都没有赚到钱，所以他希望通过做个全新的佣兵来改变这种状况。";
+		bros[7].getBackground().m.RawDescription = "%name%似乎参加过不少民兵队，最终都因这样那样的缘故解散了。在哪支队伍里他都没挣到过一个子儿。这回改行当佣兵，他盼着总算能开张了。";
 		bros[7].improveMood(3.0, "最近成了父亲");
 		bros[7].m.PerkPoints = 0;
 		bros[7].m.LevelUps = 0;
@@ -102,7 +102,7 @@ this.militia_scenario <- this.inherit("scripts/scenarios/world/starting_scenario
 		bros[8].setStartValuesEx([
 			"minstrel_background"
 		]);
-		bros[8].getBackground().m.RawDescription = "一个真正的小伙子，%name% 喜欢在酒吧里纵情款待女士，在教堂里追逐裙子。 你会感觉到他只是为了把他的“乐趣”传播到全世界。";
+		bros[8].getBackground().m.RawDescription = "%name%可真是个“正经”小伙子。他爱在酒馆里和姑娘们喝酒作乐，进了教堂还要拈花惹草。你觉得他跟着你，纯粹是想把这套“乐子”带到世界各地。";
 		local items = bros[8].getItems();
 		items.unequip(items.getItemAtSlot(this.Const.ItemSlot.Mainhand));
 		items.equip(this.new("scripts/items/weapons/lute"));
@@ -114,7 +114,7 @@ this.militia_scenario <- this.inherit("scripts/scenarios/world/starting_scenario
 		bros[10].setStartValuesEx([
 			"militia_background"
 		]);
-		bros[10].getBackground().m.RawDescription = "和你一样，%name% 厌倦了民兵被过度用于解决毫无准备的贵族的危机。 他可以说是加入向佣兵工作过渡的人中最认真的一个。";
+		bros[10].getBackground().m.RawDescription = "跟你一样，%name%也受够了那帮贵族。他们自己毫无准备，一出事就拿民兵去救急。说到改行当佣兵，数他最热心。";
 		bros[10].worsenMood(0.5, "不喜欢民兵中的一些人卷入了一场斗殴");
 		bros[10].m.PerkPoints = 0;
 		bros[10].m.LevelUps = 0;
@@ -124,7 +124,7 @@ this.militia_scenario <- this.inherit("scripts/scenarios/world/starting_scenario
 			"tailor_background",
 			"shepherd_background"
 		]);
-		bros[11].getBackground().m.RawDescription = "%name% 表面上是在逃避他的妻子。 你见过她一次就完全同意了他的逃跑计划，不仅仅是因为这样你就能在前线多留一个人。那丫头真是疯了。";
+		bros[11].getBackground().m.RawDescription = "%name%似乎是为了躲老婆才跑出来的。你见过她一回，举双手赞成他的出逃计划。倒也不光是因为这样前排就能多个人。那婆娘是真的疯。";
 		bros[11].improveMood(1.0, "设法摆脱了他的妻子");
 		this.World.Assets.m.BusinessReputation = -100;
 		this.World.Assets.getStash().add(this.new("scripts/items/supplies/ground_grains_item"));

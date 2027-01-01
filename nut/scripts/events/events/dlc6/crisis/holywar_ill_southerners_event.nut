@@ -7,13 +7,13 @@ this.holywar_ill_southerners_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 70.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_71.png[/img]{你遇到一个农庄，你本打算快速通过不料突然一扇门摆开了，一个男人从中倒出来，腿交叉过门厅，直到他平倒在前院。 拔出了剑，你检查了他。 翻过他显露出一张又绿又紫的脸，嘴上都是呕吐物与干掉的血，头发也不停的掉下来。 你离开他并进入农庄，在那里你找到了更多像他一样的人。 他们都南方人，染上了某种他们或许不了解的北方疾病。 通过他们装备的败坏程度，他们已经在这里待了有一段时间了。\n\n 其中一个南方人向你伸出他骨瘦如柴的手。%SPEECH_ON%求你了，将我们送往镀金者。 这个世界已经没有光了。%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_71.png[/img]{你路过一座农庄，正想直接过去，房门突然打开，一个男人跌跌撞撞地穿过门廊，直挺挺地摔在前院。你拔剑上前查看，把他翻过来，露出一张又绿又紫的脸，嘴上都是呕吐物与干掉的血，头发也不停地往下掉。 你离开他并进入农庄，在那里你找到了更多像他一样的人。 他们都是南方人，似乎染上了某种从未接触过的北方疾病。从装备脏乱的样子看，他们已经窝在这里相当长时间了。\n\n 其中一个南方人向你伸出他骨瘦如柴的手。%SPEECH_ON%求你了，送我们去见镀金者。 这个世界已经没有光了。%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "让我们尊严的结束他们",
+					Text = "让我们有尊严地了结他们",
 					function getResult( _event )
 					{
 						return "B";
@@ -70,7 +70,7 @@ this.holywar_ill_southerners_event <- this.inherit("scripts/events/event", {
 
 					if (bro.getEthnicity() == 1 && this.Math.rand(1, 100) <= 66)
 					{
-						bro.improveMood(1.0, "认可你决定结束镀金者同胞的痛苦");
+						bro.improveMood(1.0, "赞同你结束同为金镀者的教友所受的折磨");
 
 						if (bro.getMoodState() < this.Const.MoodState.Neutral)
 						{
@@ -100,7 +100,7 @@ this.holywar_ill_southerners_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_71.png[/img]{有些南方人的装备被脱下放在房间四周。 你让佣兵们拿了这些并把他们擦干净。 走到前门，你点着了一个火炬并告诉他们镀金者很快会以他的真身会见他们。 士兵们乞求怜悯，一堆扭曲的身影向你爬来，虚弱的哀嚎着他们心中的恐惧。 你关上了门并点燃了屋顶之后将火炬丢入了窗户。\n\n你指导过你的手下不要把这种决策个人化，但是怀疑有些 %companyname% 的人在这件事上不顾这些。}",
+			Text = "[img]gfx/ui/events/event_71.png[/img]{有些南方人的装备被脱下放在房间四周。 你让佣兵们拿了这些并把它们擦干净。 走到前门，你点着了一个火炬并告诉他们镀金者很快会以他的真身会见他们。 士兵们乞求怜悯，一堆扭曲的身影向你爬来，因虚弱和恐惧而呻吟。 你关上了门并点燃了屋顶之后将火炬丢入了窗户。\n\n你一向教导手下别把这类决定往心里去，可你怀疑%companyname%里还是有人不太赞同这回的决定。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -135,7 +135,7 @@ this.holywar_ill_southerners_event <- this.inherit("scripts/events/event", {
 
 					if (bro.getEthnicity() == 1 && this.Math.rand(1, 100) <= 66)
 					{
-						bro.worsenMood(1.0, "不喜欢你让镀金者的同胞慢慢死去");
+						bro.worsenMood(1.0, "不满你任由同为金镀者的教友痛苦地慢慢死去");
 
 						if (bro.getMoodState() < this.Const.MoodState.Neutral)
 						{

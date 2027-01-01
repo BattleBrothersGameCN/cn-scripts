@@ -4,7 +4,7 @@ this.deathblow_skill <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.ID = "actives.deathblow";
 		this.m.Name = "致命一击";
-		this.m.Description = "对已遭削弱的目标致命一击，将其终结。";
+		this.m.Description = "对已遭削弱的目标施以致命一击，了结它。";
 		this.m.KilledString = "捅死";
 		this.m.Icon = "skills/active_199.png";
 		this.m.IconDisabled = "skills/active_199_sw.png";

@@ -4,7 +4,7 @@ this.deserters_scenario <- this.inherit("scripts/scenarios/world/starting_scenar
 	{
 		this.m.ID = "scenario.deserters";
 		this.m.Name = "逃兵";
-		this.m.Description = "[p=c][img]gfx/ui/events/event_88.png[/img][/p][p]你被坐在高塔上的贵族们的一时冲动从一场血战拖到另一场血战已经太久了。 昨晚，你和另外三个人一起从营地逃走了。 你仍然穿得像士兵，但你是逃兵，如果你在这里呆得太久，套索将是你的归宿。\n\n[color=#bcad8c]逃兵：[/color] 从三个逃兵和体面的盔甲开始，但资金更少和一个贵族家族想追捕你。\n[color=#bcad8c]先跑：[/color] 在第一轮战斗中，你们的人总是第一个行动的。[/p]";
+		this.m.Description = "[p=c][img]gfx/ui/events/event_88.png[/img][/p][p]高塔上的领主们一时兴起，你就得打完一场血战又去打下一场。这样的日子你早就受够了。昨晚，你和另外三人一起逃出了军营。你们还穿着军装，却已经成了逃兵。再在这儿逗留，就等着上绞架吧。\n\n[color=#bcad8c]逃兵：[/color] 开局有三名逃兵，盔甲不错，资金却不多，还有一个贵族家族在追捕你。\n[color=#bcad8c]先跑：[/color] 每场战斗的第一回合，你的队员总能率先行动。[/p]";
 		this.m.Difficulty = 2;
 		this.m.Order = 50;
 	}
@@ -20,7 +20,7 @@ this.deserters_scenario <- this.inherit("scripts/scenarios/world/starting_scenar
 			"deserter_background"
 		]);
 		_bro.worsenMood(1.0, "从一场血战拖到下一场");
-		_bro.improveMood(1.5, "被军队遗弃");
+		_bro.improveMood(1.5, "从军中逃了出来");
 		_bro.m.HireTime = this.Time.getVirtualTimeF();
 		_bro.m.Talents = [];
 		_bro.m.Attributes = [];
@@ -143,7 +143,7 @@ this.deserters_scenario <- this.inherit("scripts/scenarios/world/starting_scenar
 		this.World.Assets.updateLook(12);
 		this.World.getCamera().setPos(this.World.State.m.Player.getPos());
 		local f = randomVillage.getFactionOfType(this.Const.FactionType.NobleHouse);
-		f.addPlayerRelation(-100.0, "你和你的人都被遗弃了");
+		f.addPlayerRelation(-100.0, "你和手下一起当了逃兵");
 		local names = [];
 
 		for( local i = 0; i < 3; i = ++i )
@@ -171,7 +171,7 @@ this.deserters_scenario <- this.inherit("scripts/scenarios/world/starting_scenar
 		}
 
 		local bros = roster.getAll();
-		bros[0].getBackground().m.RawDescription = "{在被征召入伍之前，%name% 是一个失败的、不识字的面包师。 他糟糕的工作和经常在甜点上犯的错误使他很容易被拉进军队。 这个逃兵一向讨厌这种生活，所以很快就加入了你的事业和战团。}";
+		bros[0].getBackground().m.RawDescription = "{应征入伍前，%name%是个不识字的蹩脚面包师。他手艺太差，做甜点又总出岔子，征兵时自然没人舍不得他。他一向厌恶军旅生涯，一当上逃兵就赶忙投奔了你，加入了战团。}";
 		bros[0].getBackground().buildDescription(true);
 		local talents = bros[0].getTalents();
 		talents[this.Const.Attributes.MeleeSkill] = 2;
@@ -185,7 +185,7 @@ this.deserters_scenario <- this.inherit("scripts/scenarios/world/starting_scenar
 		local items = bros[0].getItems();
 		items.unequip(items.getItemAtSlot(this.Const.ItemSlot.Ammo));
 		items.equip(this.new("scripts/items/weapons/hatchet"));
-		bros[1].getBackground().m.RawDescription = "{从任何角度看，%name% 都是一个优秀的战士，但他只是讨厌在军队里当兵的薪水太低。 他对佣兵生命的追求是有道理的。 虽然他很轻浮，但你相信他短暂的忠诚感会被源源不断的好硬币所缓冲。}";
+		bros[1].getBackground().m.RawDescription = "{论本事，谁都得承认%name%是个好战士。他只是嫌军饷太低，想改行当佣兵也在情理之中。这人虽说心思多变，可你相信，只要好价钱给得长久，他的忠心也就能长久。}";
 		bros[1].getBackground().buildDescription(true);
 		local talents = bros[1].getTalents();
 		talents[this.Const.Attributes.MeleeSkill] = 2;
@@ -199,7 +199,7 @@ this.deserters_scenario <- this.inherit("scripts/scenarios/world/starting_scenar
 		items = bros[1].getItems();
 		items.unequip(items.getItemAtSlot(this.Const.ItemSlot.Ammo));
 		items.equip(this.new("scripts/items/weapons/shortsword"));
-		bros[2].getBackground().m.RawDescription = "{%name% 就像很多逃兵一样。 你可以在他身上看到斗士的精神，但他的内心却在萎缩。 这并没有使他成为一个懦夫，就像许多人认为的逃兵那样，而只是一个可能需要改变的人。 希望佣兵工作的硬币能提供它。}";
+		bros[2].getBackground().m.RawDescription = "{%name%和许多逃兵一样，身上还看得出战士的气概，心里的战意却快耗尽了。许多人觉得逃兵都是懦夫，可他只是需要换个活法。希望当佣兵挣来的钱能让他如愿。}";
 		bros[2].getBackground().buildDescription(true);
 		local talents = bros[2].getTalents();
 		talents[this.Const.Attributes.RangedSkill] = 2;

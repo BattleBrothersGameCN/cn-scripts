@@ -5,7 +5,7 @@ this.research_notes_beasts_item <- this.inherit("scripts/items/item", {
 		this.item.create();
 		this.m.ID = "misc.research_notes_beasts";
 		this.m.Name = "怪兽解剖指南";
-		this.m.Description = "一篇关于世界上所存在的各种怪兽的论文。书中关于那些最有趣——而且确实存在的生物的段落附近所有的空白都被笔记和注释填满了。";
+		this.m.Description = "一部论述世间各种怪兽的专著。写到那些最有意思、又确实存在的生物时，页边密密麻麻地写满了暗语笔记。";
 		this.m.Icon = "misc/inventory_anatomists_book_03.png";
 		this.m.SlotType = this.Const.ItemSlot.None;
 		this.m.ItemType = this.Const.Items.ItemType.Misc | this.Const.Items.ItemType.Quest;

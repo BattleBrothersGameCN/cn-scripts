@@ -10,7 +10,7 @@ this.undead_zombie_in_granary_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 50.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_79.png[/img]你偶然碰到一个正大声呼救的人，歇斯底里叫着，似乎完全不在意会引起全副武装的佣兵的注意，明明佣兵不效忠于任何贵族家族或者他们制定的法律。%SPEECH_ON%拜托！帮助我！有一个…一具尸体！在谷仓里！%SPEECH_OFF%他抬起拇指朝身后一个巨大的木质建筑指了指。 建筑的前门好像回应似的刚刚好嘎吱响了起了。 那个人吓坏了。%SPEECH_ON%就是那个东西！那个怪物！ 拜托了，请去杀掉他！ 我们不能失去里面的所有食物！%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_79.png[/img]你偶然碰到一个正大声呼救的人，歇斯底里叫着，似乎完全不在意会引起全副武装的佣兵的注意，明明佣兵不效忠于任何贵族家族或者他们制定的法律。%SPEECH_ON%拜托！帮助我！有一个…一具尸体！在谷仓里！%SPEECH_OFF%他抬起拇指朝身后一个巨大的木质建筑指了指。 仿佛在回应他的话，谷仓前门恰在这时嘎吱作响。 那个人吓坏了。%SPEECH_ON%就是那个东西！那个怪物！ 拜托了，请去杀掉他！ 我们不能失去里面的所有食物！%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -61,7 +61,7 @@ this.undead_zombie_in_granary_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_30.png[/img]你抓住那个人的肩膀，盯着他说到。%SPEECH_ON%我们准备烧掉这个谷仓。 你听到了吗，里面到底有什么食物？ 我接下来要说的，听好了。 那里面的食物已经异变，不能再食用了。 没有什么需要挽救的。%SPEECH_OFF%那个农民好像受凉了般哆嗦着让开路。 他双手捂着脸，难以接受地看着你的两个佣兵拿着火把上前把谷仓点燃。\n\n那扇门一时停了下来，接着又开始发着咯吱声音打开，几乎要把铰链损坏了。 随着烟从底部冒出来，有什么人开始尖叫起来。%SPEECH_ON%开玩笑！开玩笑！ 拜托，让我出去！啊，啊啊！%SPEECH_OFF%%dude% 冲过去并砸开了那扇门。 一个小男孩跑出来，火炬一样燃着上半身，四肢扭动着带出弓型的火焰。 他一倒在地上，佣兵们就尝试扑灭他身上的火焰。 当火焰扑灭时，只留下了无声燃烧着的余烬。 那个农民看起来一定是吓坏了。%SPEECH_ON%我…不知道，我原以为那是…那东西一直在发出低嗥。%SPEECH_OFF%你对此摇摇头，告诉队伍迅速回去继续赶路。",
+			Text = "[img]gfx/ui/events/event_30.png[/img]你抓住那个人的肩膀，盯着他说道。%SPEECH_ON%我们准备烧掉这个谷仓。 里面的食物……你在听吗？ 我接下来要说的，听好了。 那里面的食物已经染上疫病，不能再食用了。 没有什么需要挽救的。%SPEECH_OFF%那个农民好像受凉了般哆嗦着让开路。 他双手捂着脸，难以接受地看着你的两个佣兵拿着火把上前把谷仓点燃。\n\n门上动静停了片刻，随即又剧烈地晃起来，差点震断铰链。 随着烟从底部冒出来，有什么人开始尖叫起来。%SPEECH_ON%开玩笑！开玩笑！ 拜托，让我出去！啊，啊啊！%SPEECH_OFF%%dude% 冲过去并砸开了那扇门。 一个小男孩跑出来，全身烧得如同一支火把，四肢挥舞，划出道道火弧。 他一倒在地上，佣兵们就尝试扑灭他身上的火焰。 当火焰扑灭时，只留下了无声燃烧着的余烬。 那个农民看起来一定是吓坏了。%SPEECH_ON%我…不知道，我原以为那是…那东西一直在发出低嗥。%SPEECH_OFF%你对此摇摇头，告诉队伍迅速回去继续赶路。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -83,7 +83,7 @@ this.undead_zombie_in_granary_event <- this.inherit("scripts/events/event", {
 				{
 					if (bro.getBackground().isOffendedByViolence() && this.Math.rand(1, 100) <= 50)
 					{
-						bro.worsenMood(0.5, "你让一个男孩被意外的烧死了");
+						bro.worsenMood(0.5, "你不慎让一个男孩葬身火海");
 
 						if (bro.getMoodState() < this.Const.MoodState.Neutral)
 						{
@@ -100,7 +100,7 @@ this.undead_zombie_in_granary_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_30.png[/img]毫无疑问那些食物如今已经在恶疾中损坏了，整座建筑可能都被人类无法估量的邪恶所感染。 你慢慢地向那个男人解释你将烧掉他的谷仓。 他没反对，只飞快点头。%SPEECH_ON%我知道了，我想，我只是不想亲自动手，或许是一直指望着有什么人不是来告诉我我应该做什么，而是说些我希望听到的话吧。%SPEECH_OFF%几个佣兵把火把放在谷仓角落，没过多长时间，火焰就蔓延到墙和屋顶上。 一分钟后整个建筑就已经在燃烧之中。 但前门毁坏后，一个僵尸拖着腿越过了沟口，他的整个身体都在火焰和烟雾里扭曲着。 骨头几乎都被烧黑了，皮肤粘稠的一块块从它的骨架上滴下来。%dude% 轻巧的把他的头砍了下来。 那个农民目睹着他剩下的谷仓倒塌，脸颊上的泪水在火光中明灭闪耀。%SPEECH_ON%好吧，我想就这样了。谢谢你，佣兵。%SPEECH_OFF%他给你一笔不多的克朗，你很乐意为你的“服务”而接受。",
+			Text = "[img]gfx/ui/events/event_30.png[/img]毫无疑问那些食物如今已经在恶疾中损坏了，整座建筑可能都被常人难以想象的邪祟所侵染。 你慢慢地向那个男人解释你将烧掉他的谷仓。 他没反对，只飞快点头。%SPEECH_ON%我知道了，我想，我只是不想亲自动手，或许我一直盼着有人能说点我爱听的话，而不是告诉我必须做的事。%SPEECH_OFF%几个佣兵把火把放在谷仓角落，没过多长时间，火焰就蔓延到墙和屋顶上。 一分钟后整个建筑就已经在燃烧之中。 前门一塌，一具僵尸就拖着腿从缺口走出来，周身缭绕着烈焰和浓烟。 骨头几乎都被烧黑了，皮肤粘稠的一块块从它的骨架上滴下来。%dude% 手起刀落，把它的头砍了下来。 那个农民目睹着他剩下的谷仓倒塌，脸颊上的泪水在火光中明灭闪耀。%SPEECH_ON%好吧，我想就这样了。谢谢你，佣兵。%SPEECH_OFF%他给你一笔不多的克朗，你很乐意为你的“服务”而接受。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -130,7 +130,7 @@ this.undead_zombie_in_granary_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_79.png[/img]你决定就像是在战场上遭遇那样解决这个僵尸的问题。%dude% 踢开前门，刺中了看到的第一个东西。 那个亡灵尸体摇摇晃晃，冲击的势头让它的躯体朝着利刃弯曲着。 接着你看到：血沿着刃身慢慢滴落。 雇佣兵退后一步，亮光照出的尸体并不是亡灵，而是一个普通的男孩。 嘴里满是血，睁大了眼睛，双手对着伤口颤抖。%SPEECH_ON%我…我只是在这玩…%SPEECH_OFF%那名佣兵十分难过的抽出了武器。 小男孩倒下了。你转向农民。 他举起双手。%SPEECH_ON%我…我不知道！ 他弄出了响声！ 他一直，我听到了，在低嗥！ 一直在低嗥！我不知…%SPEECH_OFF%那人跪了下来。 你看向已经没救的小男孩，随着一道绯红的线从他的伤口中飞射而出他的皮肤变得更加苍白了。 你摇摇头，告诉你的人，在事情变得更糟之前，赶快回到路上去。",
+			Text = "[img]gfx/ui/events/event_79.png[/img]你决定就像是在战场上遭遇那样解决这个僵尸的问题。%dude% 踢开前门，刺中了看到的第一个东西。 那个亡灵尸体摇摇晃晃，冲击的势头让它的躯体朝着利刃弯曲着。 接着你看到：血沿着刃身慢慢滴落。 雇佣兵退后一步，亮光照出的尸体并不是亡灵，而是一个普通的男孩。 嘴里满是血，睁大了眼睛，双手对着伤口颤抖。%SPEECH_ON%我…我只是在这玩…%SPEECH_OFF%那名佣兵手臂猛地一收，拔出武器。 小男孩倒下了。你转向农民。 他举起双手。%SPEECH_ON%我…我不知道！ 他弄出了响声！ 他一直，我听到了，在低嗥！ 一直在低嗥！我不知…%SPEECH_OFF%那人跪了下来。 你看向已经没救的小男孩，一股股鲜血从伤口喷出，他的脸色越来越苍白。 你摇摇头，告诉你的人，在事情变得更糟之前，赶快回到路上去。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -162,7 +162,7 @@ this.undead_zombie_in_granary_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_79.png[/img]你派 %dude% 去谷仓里解决这个问题。 他拍拍肩膀放松了一下。%SPEECH_ON%一个僵尸正在前来。%SPEECH_OFF%这个佣兵踢开门冲了进去。 当他和邪恶和黑暗斗争时，响起了武器的声音，同时雇佣兵武器上的金属闪过了一道光。 一会儿，他出来了，擦着额头上的汗水说到。%SPEECH_ON%解决了。有些食物溅了血，但是吃没问题。%SPEECH_OFF%你转向农民伸出手。 他不情愿的递给了你一小包克朗。%SPEECH_ON%谢谢你…雇佣兵。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_79.png[/img]你派 %dude% 去谷仓里解决这个问题。 他拍拍肩膀放松了一下。%SPEECH_ON%马上就让那僵尸再死一回。%SPEECH_OFF%这个佣兵踢开门冲了进去。 当他在黑暗中与邪祟搏斗时，响起了武器的声音，同时雇佣兵武器上的金属闪过了一道光。 一会儿，他出来了，擦着额头上的汗水说道。%SPEECH_ON%解决了。有些食物溅了血，避开那些地方吃就行。%SPEECH_OFF%你转向农民伸出手。 他不情愿地递给了你一小包克朗。%SPEECH_ON%谢谢你…雇佣兵。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],

@@ -17,7 +17,7 @@ this.staggered_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色受到了相当沉重的打击，东倒西歪行动迟缓。剩余[color=" + this.Const.UI.Color.NegativeValue + "]" + this.m.TurnsLeft + "[/color] 回合。";
+		return "该角色遭到重击，脚步踉跄，行动迟缓。效果还将持续 [color=" + this.Const.UI.Color.NegativeValue + "]" + this.m.TurnsLeft + "[/color] 回合。";
 	}
 
 	function getTooltip()

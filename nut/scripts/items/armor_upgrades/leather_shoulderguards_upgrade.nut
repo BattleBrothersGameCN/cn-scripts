@@ -5,7 +5,7 @@ this.leather_shoulderguards_upgrade <- this.inherit("scripts/items/armor_upgrade
 		this.armor_upgrade.create();
 		this.m.ID = "armor_upgrade.leather_shoulderguards";
 		this.m.Name = "皮革护肩";
-		this.m.Description = "一对镶钉皮护肩能让轻甲在内的盔甲更容易从形变中恢复。";
+		this.m.Description = "镶钉皮护肩能让盔甲更耐用，哪怕是轻甲也能受益。";
 		this.m.ArmorDescription = "这件盔甲加装了一件镶钉皮护肩，防护性能略有提高。";
 		this.m.Icon = "armor_upgrades/upgrade_08.png";
 		this.m.IconLarge = this.m.Icon;

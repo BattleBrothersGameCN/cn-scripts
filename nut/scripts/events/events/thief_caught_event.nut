@@ -46,7 +46,7 @@ this.thief_caught_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_33.png[/img]在夜幕的掩护下，一些小偷设法偷走了你的一些补给。 他也许会在下次扎营的时候把它们还给你…",
+			Text = "[img]gfx/ui/events/event_33.png[/img]有个贼趁夜偷走了你们的一些补给。等到了下一个定居点，他没准还会把这些东西卖回给你…",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -118,13 +118,13 @@ this.thief_caught_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_33.png[/img]%randombrother% 用一根木棍给了这个贼一顿名副其实的痛打。 棍子不怀好意地重重落下，你可以听到武器猛击的声音穿过了他那几乎中空的骨架。 他瘫倒，又转身用尽全力尝试脱逃，但是佣兵执着于完成惩罚。 当一切都被完成之后，你把那个挨了打的人留在了那里，他的整个身体都蜷缩在土里。",
+			Text = "[img]gfx/ui/events/event_33.png[/img]%randombrother% 用一根短棍给了这个贼一顿名副其实的痛打。 棍子狠狠落下，击打声在他那副几乎空荡荡的骨架里回响。 他瘫倒，又转身用尽全力尝试脱逃，但是佣兵执着于完成惩罚。 打完后，你们把他留在了原地。他低声呜咽，瘦弱的手指紧紧抓着泥土。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "让这成为一次给你的教训！",
+					Text = "给我记住这次教训！",
 					function getResult( _event )
 					{
 						return 0;
@@ -177,7 +177,7 @@ this.thief_caught_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_33.png[/img] 你告诉你的手下回去继续行军。 小偷擦了擦他的嘴然后站了起来，摇晃着，用他那瘦弱的腿走了几步跟上了你。 他问他可不可以加入战团。 他会把他的生命献给你，如果他必须的话，这样他就什么都不用偷了。",
+			Text = "[img]gfx/ui/events/event_33.png[/img] 你告诉你的手下回去继续行军。 小偷擦了擦他的嘴然后站了起来，摇晃着，用他那瘦弱的腿走了几步跟上了你。 他问他可不可以加入战团。 只要不用再靠偷窃过活，他什么都愿意干，必要时连命都可以给你。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -214,7 +214,7 @@ this.thief_caught_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "F",
-			Text = "[img]gfx/ui/events/event_33.png[/img]当小偷恐惧地后退的同时，你拔出了剑。 刃和脊上反射着他那整张乞求着怜悯的脸。 你举起了武器。 那人尖叫着说他愿意为你工作，他愿意免费工作，任何事都行，只要能留他一命。 你犹豫着，你的剑还在空中挥舞。",
+			Text = "[img]gfx/ui/events/event_33.png[/img]当小偷恐惧地后退的同时，你拔出了剑。 他苦苦求饶，脸庞的倒影沿着剑槽和剑刃起伏扭曲。 你举起了武器。 那人尖叫着说他愿意为你工作，他愿意免费工作，任何事都行，只要能留他一命。 你犹豫着，手里的剑还停在半空。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -243,7 +243,7 @@ this.thief_caught_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "G",
-			Text = "[img]gfx/ui/events/event_33.png[/img]%SPEECH_ON%对于偷窃的惩罚就是死刑。%SPEECH_OFF%你重重地将剑挥下，用迅捷的刺入他胸口的一击结束了他剩余的话语。 他身体僵直，无言地用他那瘦弱的手捂住正在杀死他的那个伤口，然后倒下，没过一会就死了。 你把武器从他的身体里拔了出来，然后在你的肘关节上擦了擦。 死人的头转向一边，血在他的身下汇成了一滩。",
+			Text = "[img]gfx/ui/events/event_33.png[/img]%SPEECH_ON%对于偷窃的惩罚就是死刑。%SPEECH_OFF%你一剑刺下，直入小偷胸膛，把他最后的话堵了回去。他浑身僵直，发不出声来，只听得一双枯瘦的手抓挠着那把正要他命的剑。他仰面倒下，转眼就断了气。你拔出剑来，用臂弯将剑身擦净。 死人的头转向一边，血在他的身下汇成了一滩。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -271,7 +271,7 @@ this.thief_caught_event <- this.inherit("scripts/events/event", {
 							continue;
 						}
 
-						bro.worsenMood(1.0, "感觉像是被你杀死的小偷");
+						bro.worsenMood(1.0, "同情被你杀死的那个小偷");
 
 						if (bro.getMoodState() < this.Const.MoodState.Neutral)
 						{
@@ -288,7 +288,7 @@ this.thief_caught_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "H",
-			Text = "[img]gfx/ui/events/event_05.png[/img]你放下了你的武器，那人爬向了你保住了你的双腿。 他亲吻着你的脚直到你走开。\n\n为了确保一切顺利，你给了他一张长长的关于命令和如何在战团里工作的清单。 你也给了他一份合同，他用一个歪歪扭扭的“x”来签。 有几个兄弟花了这天接下来的时间来教他如何打结，并把他介绍给战团里的其他人。 到了晚上时，他看起来已经开始适应了。 第二天早上，你醒来却看见一大堆补给不见了，新来的那个也看不见了。 看来，虽然你饶恕了那个小偷，他也依然偷了你的东西然后逃跑了。 让这成为给你的一个教训。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]你放下了你的武器，那人爬过来抱住你的双腿。 他亲吻着你的脚直到你走开。\n\n为了把规矩说清楚，你一连下了好些命令，交代他该怎么在战团里做事。 你也给了他一份合同，他用一个歪歪扭扭的“x”来签。 几个兄弟用当天剩下的时间教他入门，并把他介绍给战团里的其他人。 到了晚上时，他看起来已经开始适应了。 第二天早上，你醒来却看见一大堆补给不见了，新来的那个也看不见了。 看来，虽然你饶恕了那个小偷，他也依然偷了你的东西然后逃跑了。 这下你该长记性了。",
 			Image = "",
 			List = [],
 			Characters = [],

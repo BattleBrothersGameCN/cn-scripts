@@ -5,7 +5,7 @@ this.thick_dark_tunic <- this.inherit("scripts/items/armor/armor", {
 		this.armor.create();
 		this.m.ID = "armor.body.thick_dark_tunic";
 		this.m.Name = "黑厚束腰外衣";
-		this.m.Description = "一件多层黑色厚布束腰外衣，能抵御天气和擦伤。";
+		this.m.Description = "一件多层黑色厚布束腰外衣，能遮风挡雨，防止擦伤。";
 		this.m.IsDroppedAsLoot = true;
 		this.m.ShowOnCharacter = true;
 		this.m.Variant = 60;

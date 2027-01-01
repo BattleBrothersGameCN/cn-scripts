@@ -9,13 +9,13 @@ this.desert_heat_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 30.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_161.png[/img]{%heatbro% 倒向沙地上，一只腿发软，刚挺直另一只腿就发软了。 你回头看他时正好看到他翻白眼瘫倒下去。 战团赶来帮他，给他水和遮蔽。 他又抡手又扭腰的恢复过来，但是炎热已经造成了伤害。}",
+			Text = "[img]gfx/ui/events/event_161.png[/img]{%heatbro% 倒向沙地上，一只腿发软，刚挺直另一只腿就发软了。 你回头看他时正好看到他翻白眼瘫倒下去。 战团赶来帮他，给他喂水、遮阳。他一阵呛咳挣扎，总算缓过劲来，但是炎热已经造成了伤害。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "保持水分！",
+					Text = "记得多喝水！",
 					function getResult( _event )
 					{
 						return 0;
@@ -27,7 +27,7 @@ this.desert_heat_event <- this.inherit("scripts/events/event", {
 			{
 				local effect = this.new("scripts/skills/effects_world/exhausted_effect");
 				_event.m.SomeGuy.getSkills().add(effect);
-				_event.m.SomeGuy.worsenMood(1.0, "体验中暑");
+				_event.m.SomeGuy.worsenMood(1.0, "中了暑");
 				this.List.push({
 					id = 10,
 					icon = effect.getIcon(),

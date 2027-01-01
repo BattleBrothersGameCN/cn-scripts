@@ -5,7 +5,7 @@ this.staff_sling <- this.inherit("scripts/items/weapons/weapon", {
 		this.weapon.create();
 		this.m.ID = "weapon.staff_sling";
 		this.m.Name = "投石杖";
-		this.m.Description = "一条系在长棍上的皮制投石索。鉴于石头遍地都是，永远都不会缺弹药。";
+		this.m.Description = "一条系在长棍上的皮制投石索，用来向敌人抛射石块。鉴于石头遍地都是，永远都不会缺弹药。";
 		this.m.Categories = "投掷武器，双手持";
 		this.m.IconLarge = "weapons/ranged/sling_01.png";
 		this.m.Icon = "weapons/ranged/sling_01_70x70.png";

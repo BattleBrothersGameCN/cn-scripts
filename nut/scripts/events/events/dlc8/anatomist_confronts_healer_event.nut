@@ -11,7 +11,7 @@ this.anatomist_confronts_healer_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 9999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_20.png[/img]{你进入%townname%，看到一个白胡子慷慨激昂地帮助一家人治疗他们的生病孩子。对你而言，这情景并不稀奇。但对解剖师%anatomist%而言，这里出现了一些极大的冒犯。他迅速走到路对面的老人身边，你跳到他面前拦住他，感觉他的行为可能会给整个%companyname%带来负面影响。%anatomist%站直了身子。%SPEECH_ON%打扰一下，这个人正在提供错误的医疗建议，我需要纠正他。%SPEECH_OFF%你提醒他要注意本地的风俗习惯，插手这些事情可能会有不智之处，而老人几乎肯定是乡里人的代表。他可能也非常重要，比如监督当地的民兵组织。但解剖师对这个任务非常努力，他想要武装自己的知识并使用它，即使这会撕裂当地的政治局势。}",
+			Text = "[img]gfx/ui/events/event_20.png[/img]{你进入%townname%，看到一位口齿伶俐的白须长者正帮一户人家给生病的孩子看病。对你而言，这情景并不稀奇。但对解剖学家%anatomist%而言，眼前这事却让他大为光火。他迅速走到路对面的老人身边，你跳到他面前拦住他，感觉他的行为可能会给整个%companyname%带来负面影响。%anatomist%站直了身子。%SPEECH_ON%打扰一下，这个人正在提供错误的医疗建议，我需要纠正他。%SPEECH_OFF%你提醒他要注意本地的风俗习惯，插手这些事情可能会有不智之处，而老人几乎肯定是乡里人的代表。他可能也非常重要，比如监督当地的民兵组织。可解剖学家执意要插手。他一心要把自己的学识当武器使，哪怕搅得当地势力四分五裂也在所不惜。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -45,7 +45,7 @@ this.anatomist_confronts_healer_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Monk != null)
 				{
 					this.Options.push({
-						Text = "（队长）%monk%，你能劝劝他吗？",
+						Text = "%monk%，你能劝劝他吗？",
 						function getResult( _event )
 						{
 							return "E";
@@ -60,7 +60,7 @@ this.anatomist_confronts_healer_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_17.png[/img]{你沉思了一会儿，决定任由解剖学家为所欲为。离开一旁，你转身观察着周围的情况，希望这次事件不会比这个自以为是的杂碎已经做过的更丢%companyname%的脸。%anatomist%走到老人身边，他们对视了一会儿，这时几个农民也看了过来。解剖学家蹲了下来，问老人他的观点是否正确。\n\n出人意料的是，老人愿意接受他的建议，两人一起坐下聊了很长时间。镇民们并没有被外来者的意见所冒犯，相反，他们对这些知识充满了好奇。虽然有些琐碎的细节存在争议，但%anatomist%自己被这种接待所感动，他随手挥了挥手，甚至撒谎说这些问题仍然有待医学界的研究，来化解这些分歧。等当一切结束时，解剖学家将一些笔记交给老人，村民们也用食品和物品表示感谢。}",
+			Text = "[img]gfx/ui/events/event_17.png[/img]{你沉思了一会儿，决定任由解剖学家为所欲为。你让到一边，转身看事情如何发展，希望这事别再进一步败坏%companyname%的名声——尽管这庸医似乎早就铁了心要这么干了。%anatomist%走到老人身边，他们对视了一会儿，这时几个农民也看了过来。解剖学家蹲了下来，问老人知不知道自己给出的建议是错的。\n\n出人意料的是，老人愿意接受他的建议，两人一起坐下聊了很长时间。镇民们并没有被外来者的意见所冒犯，相反，他们对这些知识充满了好奇。虽然有些琐碎的细节存在争议，但%anatomist%被这番热情打动，随手挥挥手便敷衍过去，甚至撒谎说这些问题在医学界尚无定论。等一切结束时，解剖学家将一些笔记交给老人，村民们也送给他不少吃食和物件表示感谢。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -76,7 +76,7 @@ this.anatomist_confronts_healer_event <- this.inherit("scripts/events/event", {
 			],
 			function start( _event )
 			{
-				_event.m.Anatomist.improveMood(1.0, "向一个愿意接受的听众提供医疗建议。");
+				_event.m.Anatomist.improveMood(1.0, "向愿意听取意见的人们提供了医疗建议");
 
 				if (_event.m.Anatomist.getMoodState() >= this.Const.MoodState.Neutral)
 				{
@@ -122,7 +122,7 @@ this.anatomist_confronts_healer_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_141.png[/img]{你思考了一会儿，最终决定让解剖学家随心所欲。你侧步而退，转身观看着这场闹剧，希望这不会让%companyname%的名声变得更糟。%anatomist%走到老人身边，他们对视了一会儿，一些农民也盯着他们看。解剖学家蹲下来问老人是否意识到他是个江湖骗子。你捂着头。老人站起来，把解剖学家向后推了一下。%SPEECH_ON%你到底是哪里来的，又带着一箱子花言巧语，是吧？%SPEECH_OFF% 解剖学家举起手来，试图解释他来自一所受过良好教育的学校，突然之间一个农民走到他身旁，打了他一巴掌，把他打倒在泥里。%companyname%的成员冲上去保护解剖学家，在混战中又交换了几拳，但好在最终没有太大的事端。你让%anatomist%重新加入队伍，并下令大家平静下来，以免把%companyname%卖剑手的一面暴露在观众面前。老人点头表示他不希望把这些事情拿给警卫队看。看来大家勉强避过了更加惨烈的斗争。%anatomist%只是看着鼻子里的血，思考是否有人在计算凝固所需的时间。}",
+			Text = "[img]gfx/ui/events/event_141.png[/img]{你思考了一会儿，最终决定让解剖学家随心所欲。你侧步而退，转身观看着这场闹剧，希望这事别再进一步败坏%companyname%的名声——尽管这些庸医似乎早就铁了心要这么干了。%anatomist%走到老人身边，他们对视了一会儿，一些农民也盯着他们看。解剖学家蹲下来问老人是否意识到他是个江湖骗子。你捂着头。老人站起来，把解剖学家向后推了一下。%SPEECH_ON%你他娘的是谁？满肚子花哨词儿的过路人，嗯？%SPEECH_OFF%解剖学家举起手来，直言自己才智过人，受过良好教育，来自——还没说完，一个农民就上前一拳把他打翻在泥里。%companyname%的成员冲上去保护解剖学家，在混战中又挨了几拳、还了几下，所幸也就到此为止。你让%anatomist%重新加入队伍，并下令大家平静下来，免得让乡亲们见识到%companyname%这帮佣兵动真格的样子。老人点头表示他也不想把民兵叫来掺和。看来大家勉强避过了更加惨烈的斗争。%anatomist%只是看着鼻子里的血，思考是否有人在计算凝固所需的时间。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -176,7 +176,7 @@ this.anatomist_confronts_healer_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_64.png[/img]{%anatomist%向你走来，想从你身边穿过去，但你伸手挡住了他。你解释说，纠正当地人的习俗和信仰是危险的，而你作为一个佣兵已经不受信任，被看成是不良分子。你最不需要的就是让村民的传统受到更多的冒犯。解剖学家抗议，但你并不动摇。如果他想要一直去纠正每一个人的一切，他可以回到他来的学校或大学。最终，%anatomist%默默离开。你回头看镇长时，恰好看到他咬下一只青蛙的头并把它的血倒入一个碗中进行未来的占卜。}",
+			Text = "[img]gfx/ui/events/event_64.png[/img]{%anatomist%向你走来，想从你身边穿过去，但你伸手挡住了他。你解释说，纠正当地人的习俗和信仰是危险的，而你作为一个佣兵已经不受信任，被看成是不良分子。乡亲们的传统就像一堆干柴，你可不想再往上吹几粒火星。解剖学家抗议，但你并不动摇。如果他想要一直去纠正每一个人的一切，他可以回到他来的学校或大学。最终，%anatomist%默默离开。你回头看镇上那位长者时，恰好看到他咬下一只青蛙的头并把它的血倒入一个碗中进行未来的占卜。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -192,7 +192,7 @@ this.anatomist_confronts_healer_event <- this.inherit("scripts/events/event", {
 			],
 			function start( _event )
 			{
-				_event.m.Anatomist.worsenMood(1.0, "被拒绝纠正不当的医疗行为的机会。");
+				_event.m.Anatomist.worsenMood(1.0, "没能获得纠正错误医治方法的机会");
 
 				if (_event.m.Anatomist.getMoodState() < this.Const.MoodState.Neutral)
 				{
@@ -209,7 +209,7 @@ this.anatomist_confronts_healer_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_40.png[/img]{当%anatomist%试图移动时，僧侣%monk%介入了。他站在解剖学家身边，平静地解释说，仅仅因为某人错了，并不意味着外国一方必须介入并纠正他们。在公众的眼中，失去面子不会因为被纠正的个人而结束，它只会把批判的光芒再次照回那个批评的人身上。%anatomist%思索了一段时间。%SPEECH_ON%你是在告诉我，这里的错误不在于提供的劣质建议，而在于整个社区被谎言所污染，事实的到来会不会煽动维护错误信仰的热情？%SPEECH_OFF%僧侣皱起嘴唇耸了耸肩。%SPEECH_ON%是的。%SPEECH_OFF%解剖学家没有进一步反驳，走开了，也许还在考虑某些科学要素。他走后，僧侣摇了摇头。%SPEECH_ON%我只是不希望他变成一个混蛋，让%companyname%陷入比必要更多的麻烦中。%SPEECH_OFF%你同意，感谢僧侣用更好的话来表达这个观点，而这比你说的话更恰当。}",
+			Text = "[img]gfx/ui/events/event_40.png[/img]{当%anatomist%试图绕过你时，僧侣%monk%介入了。他站在解剖学家身边，平静地解释说，就算有人做错了，也不一定非得由外人插手纠正。当众让人下不来台，结果可不只是那个人受到纠正，众人反倒会把挑剔的目光投向出言批评的人。%anatomist%思索了一段时间。%SPEECH_ON%你是在告诉我，这里的错误不在于提供的劣质建议，而在于全镇的人都被谬误蒙蔽得太深，真相一出，只会火上浇油，激起他们去维护自己信奉的谬论？%SPEECH_OFF%僧侣抿起嘴唇耸了耸肩。%SPEECH_ON%是的。%SPEECH_OFF%解剖学家没有进一步反驳，走开了，也许还在琢磨这事背后的某种科学道理。他走后，僧侣摇了摇头。%SPEECH_ON%我只是不想让他犯浑，给%companyname%平添麻烦。%SPEECH_OFF%你深表同意，感谢僧侣替你把话说得这么妥帖。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -225,7 +225,7 @@ this.anatomist_confronts_healer_event <- this.inherit("scripts/events/event", {
 			],
 			function start( _event )
 			{
-				_event.m.Anatomist.improveMood(0.5, "学会了如何处理农民。");
+				_event.m.Anatomist.improveMood(0.5, "学到了些与农民打交道的窍门");
 
 				if (_event.m.Anatomist.getMoodState() >= this.Const.MoodState.Neutral)
 				{
@@ -243,7 +243,7 @@ this.anatomist_confronts_healer_event <- this.inherit("scripts/events/event", {
 					icon = "ui/icons/xp_received.png",
 					text = _event.m.Anatomist.getName() + " 获得了 [color=" + this.Const.UI.Color.PositiveEventValue + "]+50[/color] 经验值"
 				});
-				_event.m.Monk.improveMood(1.0, "停止了。" + _event.m.Anatomist.getName() + "玷污战团声誉");
+				_event.m.Monk.improveMood(1.0, "阻止了" + _event.m.Anatomist.getName() + "玷污战团声誉");
 
 				if (_event.m.Monk.getMoodState() >= this.Const.MoodState.Neutral)
 				{

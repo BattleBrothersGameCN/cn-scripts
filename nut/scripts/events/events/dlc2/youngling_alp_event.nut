@@ -12,7 +12,7 @@ this.youngling_alp_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 99999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_33.png[/img]{%callbrother%跑进你的帐篷里，说有东西在监视营地。你走到外面看到远处有一个轮廓，躲在灌木和树枝后面。它发出嘶嘶声，你知道它在盯着什么，否则它不会发出这样的声音。它的手臂又长又细，末端是爪子。你拿了一把火把，向野兽扔去。火把着地，向外溅出一片橙色的光芒，野兽尖叫着逃离火花的云团。最后你看到的是那张满是尖牙的嘴渐渐消失在黑暗中。%SPEECH_ON%我想它是个梦魔，指挥官。据我们所知，就它一个。%SPEECH_OFF%你问佣兵是否有出现过幻觉。他耸耸肩。%SPEECH_ON%是的，有一些，但我也在喝酒，所以可能有误。%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_33.png[/img]{%callbrother%跑进你的帐篷里，说有东西在监视营地。你走到外面看到远处有一个轮廓，躲在灌木和树枝后面。它发出嘶嘶声，你知道它正盯着你们，不然还会有什么让它如此激动。它的手臂又长又细，末端是爪子。你拿了一把火把，向野兽扔去。火把落地滚过，那野兽光滑的皮肤映出一闪而过的鲜橙色。它尖叫着逃离飞溅的余烬和火星。最后你看到的是那张满是尖牙的嘴渐渐消失在黑暗中。%SPEECH_ON%我想它是个梦魇，指挥官。据我们所知，就它一个。%SPEECH_OFF%你问佣兵是否有出现过幻觉。他耸耸肩。%SPEECH_ON%是的，有一些，但我也在喝酒，所以可能有误。%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -66,7 +66,7 @@ this.youngling_alp_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_122.png[/img]{这位梦魔可能还很年轻并且孤身一人。即使是怪物，也需要通过努力工作来成为真正可怕的野兽，但这一只看起来还未如此。你派了一对雇佣兵去杀死这只野兽。他们在黑暗中逐渐逼近。你看到他们在埋伏中崛起，然后听到了一阵嘈杂的声音和尖叫，接着是一声更不像人声的尖叫。现在哭喊的是一个人。有人在说话，声音很轻。很长很长时间的安静。然后他们俩回来了。一个人捂着头好像被一阵剧痛折磨了一样，另一个人看着你点了点头。%SPEECH_ON%我们杀死了它，并且，嗯，我想我们需要躺下休息一下。%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_122.png[/img]{这只梦魇落了单，兴许还是个幼崽。哪怕是怪物也得下苦功夫磨炼，才能成为真正可怕的野兽。这只显然还差些火候。你派了一对雇佣兵去杀死这只野兽。他们在黑暗中逐渐逼近。你看到几道黑影暴起发难，随即听见一阵碰撞声和一声尖叫，又是一声尖叫，这回全然不像人声。接着是凄厉的嘶喊。这回是人在哭。有人说话。寂静。久久的寂静。然后他们俩回来了。一个人捂着头好像被一阵剧痛折磨了一样，另一个人看着你点了点头。%SPEECH_ON%我们杀死了它，并且，嗯，我想我们需要躺下休息一下。%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -124,13 +124,13 @@ this.youngling_alp_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_33.png[/img]{你告诉士兵们忽略那只梦魔。如果它真的对你们构成威胁，早就已经表现出来了。相反它让你知道它的存在，无论是出于无知还是傲慢，这都不会让你困扰。然而有几个人不同意这个决定，他们整夜都在观察那只野兽。}",
+			Text = "[img]gfx/ui/events/event_33.png[/img]{你告诉士兵们忽略那只梦魇。如果它真的对你们构成威胁，早就已经表现出来了。相反它让你知道它的存在，无论是出于无知还是傲慢，这都不会让你困扰。然而有几个人不同意这个决定，他们整夜都在提防那只野兽。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "长出了一对。",
+					Text = "拿出点胆量来！",
 					function getResult( _event )
 					{
 						return 0;
@@ -146,7 +146,7 @@ this.youngling_alp_event <- this.inherit("scripts/events/event", {
 				{
 					if (bro.getLevel() <= 3 || bro.getBackground().getID() == "background.beast_slayer" || bro.getBackground().getID() == "background.witchhunter" || bro.getSkills().hasSkill("trait.hate_beasts") || bro.getSkills().hasSkill("trait.fear_beasts") || bro.getSkills().hasSkill("trait.bloodthirsty") || bro.getSkills().hasSkill("trait.paranoid") || bro.getSkills().hasSkill("trait.superstitious"))
 					{
-						bro.worsenMood(0.75, "你让梦魇活下来，以后可能会闹鬼");
+						bro.worsenMood(0.75, "你放过了一只梦魇，它日后可能会来纠缠战团");
 
 						if (bro.getMoodState() < this.Const.MoodState.Neutral)
 						{
@@ -163,13 +163,13 @@ this.youngling_alp_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_122.png[/img]{野兽猎手%beastslayer% 走了过来。%SPEECH_ON%不危险，它只是有些困惑。我来处理它。%SPEECH_OFF%他嚼着干饼干，咕哝着把饼干放进口袋，独自一人走向黑暗。片刻后，梦魔的轮廓突然消失了。几分钟后，猎手回来了，把最后一口饼干塞进嘴里。你问为什么梦魔没怎么反抗。野兽猎手笑了。%SPEECH_ON%你说%callbrother%从你的帐篷里把你叫出来了，是吧？是啊。%callbrother%在哪儿？%SPEECH_OFF%兽人猎手指了指篝火。佣兵在那里，睡着了。沉睡着。%beastslayer%又拿了一块饼干。%SPEECH_ON%年轻的梦魔还在学习如何读取你的思想。它们尚不擅长这样，经常会被人发现。它们就像无法撬开锁的小偷，所以只能敲门。%SPEECH_OFF%有几个人听了这话，似乎被这些可怕生物的显而易见的缺陷激励了。}  ",
+			Text = "[img]gfx/ui/events/event_122.png[/img]{野兽杀手%beastslayer% 走了过来。%SPEECH_ON%不危险，它只是有些困惑。我来处理它。%SPEECH_OFF%他嚼着干饼干，咕哝着把饼干放进口袋，独自一人走向黑暗。片刻后，梦魇的轮廓突然消失了。几分钟后，猎手回来了，把最后一口饼干塞进嘴里。你问为什么梦魇没怎么反抗。野兽杀手笑了。%SPEECH_ON%你说%callbrother%从你的帐篷里把你叫出来了，是吧？是啊。%callbrother%在哪儿？%SPEECH_OFF%野兽杀手指了指篝火。佣兵在那里，睡着了。沉睡着。%beastslayer%又拿了一块饼干。%SPEECH_ON%年轻的梦魇还在学习如何读取你的思想。它们尚不擅长这样，经常会被人发现。它们就像无法撬开锁的小偷，所以只能敲门。%SPEECH_OFF%有几个人听了这话，知道这些可怕的怪物也有这么明显的弱点，胆子便大了起来。}  ",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "做的好。",
+					Text = "做得好。",
 					function getResult( _event )
 					{
 						return 0;
@@ -180,7 +180,7 @@ this.youngling_alp_event <- this.inherit("scripts/events/event", {
 			function start( _event )
 			{
 				this.Characters.push(_event.m.Beastslayer.getImagePath());
-				_event.m.Beastslayer.improveMood(0.5, "杀死了梦魔崽子");
+				_event.m.Beastslayer.improveMood(0.5, "杀死了梦魇崽子");
 				local brothers = this.World.getPlayerRoster().getAll();
 
 				foreach( bro in brothers )
@@ -204,13 +204,13 @@ this.youngling_alp_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_33.png[/img]{%flagellant%鞭笞者正在营地边缘用鞭子抽打自己的身体。他的灵魂净化器装有破碎的玻璃和猫爪，用浸了尿的皮革紧密地捆绑着，并以扭曲的马毛为饰。他走出丛林，在每一步中都躲藏着。%SPEECH_ON%我并不怕你，影子中的生物。我并不害怕你，在我脑海中的影子。我害怕的是你不是所敬畏的古神！你只是一只昆虫！%SPEECH_OFF%鞭笞者停下了脚步，但他鞭打自己的狂热愈发增强，你可以看到月光下闪烁的血迹。%SPEECH_ON%我害怕的是你不是所敬畏的古神！你只是一只昆虫！%SPEECH_OFF% 魇魔的轮廓缩小，尖叫声，然后快速逃走。这个人回到了营地，倒在地上。一些人感到震惊，而另一些人则因他的勇气和正义而变得勇敢起来。}",
+			Text = "[img]gfx/ui/events/event_33.png[/img]{自笞者%flagellant%正在营地边缘把自己抽得皮开肉绽。他的灵魂净化器装有破碎的玻璃和猫爪，用浸了尿的皮革紧密地捆绑着，并以扭曲的马毛为饰。他向荒野走去，身影一步步隐入夜色。%SPEECH_ON%我并不怕你，影子中的生物。我并不怕你，我脑海中的阴影。我并不怕你，我体内的心智。%SPEECH_OFF%自笞者停下了脚步，但他鞭打自己的狂热愈发增强，你可以看到月光下闪烁的血迹。%SPEECH_ON%我敬畏的是旧神，你可不是旧神！在他们面前，你不过是只虫子！%SPEECH_OFF%梦魇的身影畏缩后退，尖叫一声，随即逃得无影无踪。这个人回到了营地，倒在地上。一些人感到震惊，而另一些人则因他的勇气和正义而变得勇敢起来。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "以古老神明的名义。",
+					Text = "旧神在上！",
 					function getResult( _event )
 					{
 						return 0;

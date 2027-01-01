@@ -4,7 +4,7 @@ this.named_metal_nose_horn_helmet <- this.inherit("scripts/items/helmets/named/n
 	{
 		this.named_helmet.create();
 		this.m.ID = "armor.head.named_metal_nose_horn_helmet";
-		this.m.Description = "这顶头盔一定是属于一个野蛮人的战士。 它的大小和设计对所有南方人来说都是陌生的。";
+		this.m.Description = "这顶头盔想必曾属于一位出众的野蛮人战士。南方人很少见到如此尺寸和样式的头盔。";
 		this.m.NameList = [
 			"闭面盔",
 			"尖刺盔",

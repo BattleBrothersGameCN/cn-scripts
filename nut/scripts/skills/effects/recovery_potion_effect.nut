@@ -17,7 +17,7 @@ this.recovery_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "我可以坚持一整晚！得益于一瓶被委婉称为\'回春药水\'的混合各种机能强化物质的药水，这个角色的心脏在狂飙，他的体力得到了强化且不会轻易疲惫。还有，这里咋这么热？";
+		return "我能撑上一整晚！这瓶混合了多种增强体能物质的药水，美其名曰“第二呼吸药剂”。喝下去以后，该角色心跳飞快，体力大增，不易疲倦。话说，这儿是不是有点热？";
 	}
 
 	function getTooltip()

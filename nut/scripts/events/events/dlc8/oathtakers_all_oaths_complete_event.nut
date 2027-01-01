@@ -7,12 +7,12 @@ this.oathtakers_all_oaths_complete_event <- this.inherit("scripts/events/event",
 		this.m.Cooldown = 999999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_180.png[/img]{年轻的安瑟姆（Young Anselm）最后的誓言已经完成了。誓言守护者（Oathtakers）真正地赢得了他们的名声！只有一个问题留待解决：现在该怎么办呢？你从来没有确定过第一位誓言守护者（First Oathtaker）守誓完成后会发生什么，现在当你完成了它们，你和战团的其他成员都意识到：要继续前行。现在回头去做什么呢？谁想回到旧日缺乏引导的生活中？虚弱、无目的地漂浮着生活？这显然不是年轻的安瑟姆想要通过走上终极道路来实现的愿景。你告诉士兵们，每个誓言都有它的含义，也许所有的誓言在一起形成了它们自己的意义。誓言守护者之路只有当誓言守护者希望它结束时才会结束。你看着这群人。%SPEECH_ON%如果你觉得自己不需要守誓，那就请离开吧。%SPEECH_OFF%沉思的目光在这群人中传递开来。最终，有人抬起头来。%SPEECH_ON%只有一种方法可以离开年轻的安瑟姆的引导，那就是加入他的行列！%SPEECH_OFF%这群人欢呼雀跃。为年轻的安瑟姆乾杯，为寻找他的下颌骨，为杀死所有守誓者（Oathbringers）乾杯！}",
+			Text = "[img]gfx/ui/events/event_180.png[/img]{小安瑟姆的最后一项誓言也已履行。执誓者们如今算是实至名归了！只剩下一个问题，接下来怎么办？你一直拿不准履行完初代执誓者的全部誓言之后会怎样。如今终于做到了，你和战团里的其他人却渐渐明白了，接下来就是继续前行。都到这一步了，何必回头？谁愿意再过从前那种无人指引的日子？死气沉沉，无精打采，漫无目的地随波逐流？小安瑟姆当初踏上最终之路，想要的绝不是这样。你告诉弟兄们，每一项誓言都有它的意义，也许所有誓言合在一起，又自有一番意义。执誓者的道路，只有在执誓者自己愿意时才会走到尽头。你望向众人。%SPEECH_ON%谁要是觉得自己已经不再需要誓言的指引，就请离开吧。%SPEECH_OFF%众人纷纷低下头，望着地面陷入沉思。终于，有人抬起头来。%SPEECH_ON%想要离开小安瑟姆的指引只有一个办法，那就是去和他团聚！%SPEECH_OFF%众人齐声欢呼。为了小安瑟姆，为了找回他的下颌骨，为了杀光所有渡誓者！}",
 			Image = "",
 			List = [],
 			Options = [
 				{
-					Text = "为了年轻的安瑟姆！",
+					Text = "为了小安瑟姆！",
 					function getResult( _event )
 					{
 						return 0;
@@ -26,7 +26,7 @@ this.oathtakers_all_oaths_complete_event <- this.inherit("scripts/events/event",
 
 				foreach( bro in brothers )
 				{
-					bro.improveMood(2.0, "完成了所有年轻安瑟姆的誓言。");
+					bro.improveMood(2.0, "履行了小安瑟姆的全部誓言");
 
 					if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 					{

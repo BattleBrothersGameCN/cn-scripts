@@ -16,7 +16,7 @@ this.orc_warlord_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "该角色的边缘系统被注入了额外的物质，使其能够进行持久而剧烈的无氧运动。他们的皮肤似乎比你记忆中的更绿一些，但你肯定那只是巧合。";
+		return "一种额外的物质改变了该角色的边缘系统，让他能更长时间地进行高强度无氧运动。他的皮肤似乎也比你印象中绿了些，不过你确信这只是巧合。";
 	}
 
 	function getTooltip()
@@ -36,7 +36,7 @@ this.orc_warlord_potion_effect <- this.inherit("scripts/skills/skill", {
 				id = 11,
 				type = "text",
 				icon = "ui/icons/fatigue.png",
-				text = "使用兽人武器不再产生疲劳值代价。"
+				text = "使用兽人武器时不再产生额外的疲劳值消耗"
 			},
 			{
 				id = 12,

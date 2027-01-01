@@ -7,7 +7,7 @@ this.treant_vs_giants_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 150.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_107.png[/img]{%randombrother%在森林地面上一个坑中扭曲着小腿，愤怒地诅咒着。%SPEECH_ON%我该死的，就好像我的狗不够吵闹一样！%SPEECH_OFF%你转过身去告诉他安静点，突然你看到一个不死族乱爬上了战团刚刚攀登的小山坡。而你们都奋力攀爬，这个巨人却向上跳跃和抓住倾斜的斜坡，在其身后留下小的山崩。你还没来得及大声喊出来，一颗巨大的树从仍未移动的树冠群中掉下来，把巨人绞断了。一颗口水球呼啸着穿过森林，打破着树枝和灌木，巨人砸到了森林地面上，即使在这个距离下，也能感觉到地面在颤抖。你看到更多的不死族巨人出现了，更多的树魔鬼（schrats）脱离了森林中的伪装，准备与他们战斗。这是一场树魔鬼对抗不死族的大乱斗！}",
+			Text = "[img]gfx/ui/events/event_107.png[/img]{%randombrother%一脚踩进林间的坑里，扭了小腿，愤怒地诅咒着。%SPEECH_ON%他娘的，嫌老子的脚还不够疼是吧！%SPEECH_OFF%你转过身去告诉他安静点，突然你看到一头巨魔正沿着战团刚刚爬过的林坡往上蹿。你们费尽力气才爬上来的陡坡，它几下就蹿了上来，身后土石纷纷滑落。你还没来得及大声喊出来，一棵巨树突然从静立的树群中探身横扫，正中巨魔的脖子。一团口水呼啸着穿过森林，砸断了树枝和灌木，巨魔仰面砸在林地上，即使在这个距离下，也能感觉到地面在颤抖。你看到更多的巨魔赶来，更多的树人卸下伪装，从林中现身迎战。这下树人和巨魔可要放开手脚，打他个树皮横飞了！}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -57,7 +57,7 @@ this.treant_vs_giants_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_107.png[/img]{你抽出了剑，但%randombrother%却把他的手搭在你的肩膀上。%SPEECH_ON%真的需要这样，队长吗？%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_107.png[/img]{你抽出了剑，但%randombrother%却把他的手搭在你的肩膀上。%SPEECH_ON%队长，您真打算动手？%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -81,7 +81,7 @@ this.treant_vs_giants_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "再想一想，不对。",
+					Text = "再想想，还是算了。",
 					function getResult( _event )
 					{
 						return 0;

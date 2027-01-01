@@ -5,7 +5,7 @@ this.hyena_fur_upgrade <- this.inherit("scripts/items/armor_upgrades/armor_upgra
 		this.armor_upgrade.create();
 		this.m.ID = "armor_upgrade.hyena_fur";
 		this.m.Name = "鬣狗毛皮斗篷";
-		this.m.Description = "由凶恶鬣狗经过鞣制的毛皮缝合而成，常被野兽猎手作为战利品戴在脖子上。穿上这样一件兽皮能让穿戴者充满干劲。";
+		this.m.Description = "将凶猛鬣狗的毛皮鞣制后缝成斗篷，常被野兽猎手作为战利品戴在脖子上。穿上这样一件兽皮能让穿戴者充满干劲。";
 		this.m.ArmorDescription = "一件鬣狗毛皮斗篷附在盔甲上，让穿戴者充满干劲。";
 		this.m.Icon = "armor_upgrades/upgrade_26.png";
 		this.m.IconLarge = this.m.Icon;

@@ -4,7 +4,7 @@ this.named_bronze_armor <- this.inherit("scripts/items/armor/named/named_armor",
 	{
 		this.named_armor.create();
 		this.m.ID = "armor.body.named_bronze_armor";
-		this.m.Description = "这件盔甲以野蛮人的精制标准，用奇异的合金锻打而成。一件稀有的杰作。";
+		this.m.Description = "这件盔甲由一种奇异的合金打造，以野蛮人的标准来看，做工称得上精良。真是件难得一见的杰作。";
 		this.m.NameList = [
 			"哑光甲",
 			"合金板甲",

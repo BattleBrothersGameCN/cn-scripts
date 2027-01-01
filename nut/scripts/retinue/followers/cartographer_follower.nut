@@ -5,7 +5,7 @@ this.cartographer_follower <- this.inherit("scripts/retinue/follower", {
 		this.follower.create();
 		this.m.ID = "follower.cartographer";
 		this.m.Name = "制图师";
-		this.m.Description = "制图师是个有知识的文化人，但他也明白，与一群装备精良的佣兵一起旅行才是安全探索前人未曾涉足之地的最佳方式。";
+		this.m.Description = "这位制图师学识渊博，深知要想安全地周游世界、探索人迹罕至的地方，跟着一群装备精良的佣兵走是个再好不过的办法。";
 		this.m.Image = "ui/campfire/cartographer_01";
 		this.m.Cost = 2500;
 		this.m.Effects = [

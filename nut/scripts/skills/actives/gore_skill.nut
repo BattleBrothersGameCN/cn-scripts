@@ -245,7 +245,7 @@ this.gore_skill <- this.inherit("scripts/skills/skill", {
 
 		if (_tag.OldTile.IsVisibleForPlayer || myTile.IsVisibleForPlayer)
 		{
-			this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(_entity) + "刺破(gores)");
+			this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(_entity) + "用角顶了过去");
 		}
 
 		for( local i = 0; i != 6; i = ++i )

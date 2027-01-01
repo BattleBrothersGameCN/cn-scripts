@@ -69,7 +69,7 @@ this.crusader_background <- this.inherit("scripts/skills/backgrounds/character_b
 
 	function onBuildDescription()
 	{
-		return "%name%在亡灵天灾期间加入了你的团队。人们对他知之甚少，除了偶尔会在挥剑时发出哼声以外，他可以说是一言不发。他的字典里似乎只有一种检索：杀死邪恶造物。";
+		return "%name%在亡灵天灾期间加入了你的战团。人们对他知之甚少，除了偶尔会在挥剑时发出哼声以外，他可以说是一言不发。他的语言似乎只有一种简单的表达方式：杀死邪恶造物。";
 	}
 
 	function onSetAppearance()

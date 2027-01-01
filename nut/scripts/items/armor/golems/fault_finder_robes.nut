@@ -5,7 +5,7 @@ this.fault_finder_robes <- this.inherit("scripts/items/armor/armor", {
 		this.armor.create();
 		this.m.ID = "armor.body.fault_finder_robes";
 		this.m.Name = "神秘长袍";
-		this.m.Description = "厚实、填充的袍子，弥漫着淡淡的、挥之不去的血腥与腐朽气息。";
+		this.m.Description = "带有厚实衬垫的长袍，散发着一股淡淡的血腥与腐臭味，久久不散。";
 		this.m.IsDroppedAsLoot = true;
 		this.m.ShowOnCharacter = true;
 		this.m.Variant = 115;

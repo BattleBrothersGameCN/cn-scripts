@@ -11,7 +11,7 @@ this.cow_tipping_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 99999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_72.png[/img]行军途中，你遇到一头孤独的奶牛站在田野里。 没啥大不了的：它就是一头牛。\n\n 但这时 %randombrother% 悄悄靠近你。 他说话时对扫把又咬又扭。%SPEECH_ON%你认为谁能做到？%SPEECH_OFF%你问做什么。他笑了。%SPEECH_ON%啊，抱歉。我不知道你没有听说。 我们要看看是否有人能把那头牛撞倒！ 比如说，假如我们只能撞它一次，你来选择我们中的某一个试试怎么样？%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_72.png[/img]行军途中，你遇到一头孤独的奶牛站在田野里。 没啥大不了的：它就是一头牛。\n\n 但这时 %randombrother% 悄悄靠近你。 他嘴里嚼着根草茎，边说边转着它。%SPEECH_ON%你认为谁能做到？%SPEECH_OFF%你问做什么。他笑了。%SPEECH_ON%啊，抱歉。我不知道你没有听说。 我们要看看是否有人能把那头牛撞倒！ 你看，既然我们只能把它撞倒一次，你来选择我们中的某一个试试怎么样？%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Options = [],
@@ -63,7 +63,7 @@ this.cow_tipping_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_72.png[/img]你告诉他们自己选一个人。 他们很快就选择了 %cowtipper% 这位在一番纠缠之后同意试一试的人。\n\n 佣兵小心地走过田野，尽量避开牛粪。 奶牛满不在乎地看着他。 它先哞哞叫一次，然后短暂地把注意力放回草地上。 队员们窃笑着，向前嘘着 %cowtipper%，做着鬼脸说“上啊！”或“你还在等什么？”最后，站在离奶牛几英尺远的地方，%cowtipper% 冲锋了。%SPEECH_ON%哇呀呀！%SPEECH_OFF%他一头冲向奶牛的肚子，简直就像跑进了一间房子：他的脚从身体下面滑出来，他在母牛的肚子下面打滑，摔了一跤，新鲜的牛粪给他上了一层油。 大家哄堂大笑。%SPEECH_ON%你不能给牛小费你个傻瓜！ 它们太重了！%SPEECH_OFF% %cowtipper% 毫无疑问成为这帮家伙的新笑料，不过他的“牺牲”还是值得的。",
+			Text = "[img]gfx/ui/events/event_72.png[/img]你告诉他们自己选一个人。 他们很快就选择了 %cowtipper% 这位在一番纠缠之后同意试一试的人。\n\n 佣兵小心地走过田野，尽量避开牛粪。 奶牛满不在乎地看着他。 它先哞哞叫一次，然后短暂地把注意力放回草地上。 队员们窃笑着，催 %cowtipper% 上前，用口型说“上啊！”或“你还在等什么？”最后，站在离奶牛几英尺远的地方，%cowtipper% 冲锋了。%SPEECH_ON%哇呀呀！%SPEECH_OFF%他一头撞上奶牛的侧腹，跟撞上一堵墙没什么两样。脚下一滑，借着新鲜牛粪的润滑，他一路滑到了牛肚子底下。 大家哄堂大笑。%SPEECH_ON%傻瓜，牛哪是你能推倒的！ 它们太重了！%SPEECH_OFF% %cowtipper% 这下肯定记恨上了这帮爱开玩笑的家伙，不过他的“牺牲”还是值得的。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -102,7 +102,7 @@ this.cow_tipping_event <- this.inherit("scripts/events/event", {
 
 					if (this.Math.rand(1, 100) <= 33)
 					{
-						bro.improveMood(0.5, "被招待于" + _event.m.Other.getName() + "\'尝试推倒一头奶牛");
+						bro.improveMood(0.5, "被" + _event.m.Other.getName() + "试图推倒一头奶牛的举动逗乐了");
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{
@@ -119,13 +119,13 @@ this.cow_tipping_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_72.png[/img]你告诉他们自己选一个人。 他们很快选择了 %cowtipper%。 佣兵小心地走过田野，尽量避开牛粪。 奶牛自己则若无其事地看了看四周，然后哞了一声，然后又把注意力转移到草上。 队员们窃笑着，向前嘘着 %cowtipper%，做着鬼脸说“上啊！”和“快点！”。 最后，站在离牛几英尺的地方，%cowtipper% 向前冲去。%SPEECH_ON%哇呀呀！%SPEECH_OFF%他的尖叫吓到了牛。 牛沉下肩蹄子刨地，用沉重的后蹄追逐着 %cowtipper%。 他拼命地挪动着双脚，在草地上转来转去。 队员们笑了一会儿，然后意识到问题很严重。 当牛哞哞叫着跑开时，佣兵获救了。虽然伤得很重，他还是幸免于这场牛蹄边缘的杀戮。",
+			Text = "[img]gfx/ui/events/event_72.png[/img]你告诉他们自己选一个人。 他们很快选择了 %cowtipper%。 佣兵小心地走过田野，尽量避开牛粪。 奶牛自己则若无其事地看了看四周，然后哞了一声，然后又把注意力转移到草上。 队员们窃笑着，催 %cowtipper% 上前，用口型说“上啊！”和“快点！”。 最后，站在离牛几英尺的地方，%cowtipper% 向前冲去。%SPEECH_ON%哇呀呀！%SPEECH_OFF%他的尖叫吓到了牛。 奶牛前身一低，后蹄一蹬，正擦中 %cowtipper%。他猛地原地打了个转，一头栽进草丛。 队员们笑了一会儿，然后意识到问题很严重。 当牛哞哞叫着跑开时，佣兵获救了。虽然伤得很重，好歹没成了牛蹄下的冤魂。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "很有趣。",
+					Text = "没得玩了。",
 					function getResult( _event )
 					{
 						return 0;
@@ -157,7 +157,7 @@ this.cow_tipping_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Strong",
-			Text = "[img]gfx/ui/events/event_72.png[/img]你认为强壮而魁梧的 %strong% 会给奶牛很好的上一课。. 你笨拙的措辞引得队员们哈哈大笑，但是 %strong% 却毕恭毕敬地鞠了一躬。%SPEECH_ON%我很荣幸，先生。%SPEECH_OFF%他卷起袖子，在田野里踱来踱去，跨过牛粪，就像一个商人跨过无家可归的人。 奶牛看了看，好奇地扬了扬眉毛。%strong% 点头。%SPEECH_ON%就是这样，我来了。%SPEECH_OFF%更多的措辞问题比比皆是。 不理会嘲笑他的队员们，%strong% 冲向了奶牛。 起初，他只是简单地按压它的侧面，青筋暴起，呼吸急促。 队员们嘲笑他的努力是徒劳的，但是当奶牛徐徐穿过泥地和草地时，他们很快就安静下来了。 伴随着一声巨大的轰鸣，%strong% 向前猛冲，而那头牛则一头栽到一边，发出一阵疑惑的哞哞声。\n\n %otherbrother% 站在那里，目瞪口呆。%SPEECH_ON%这是个笑话… 我认为这在现实中是不可能的…%SPEECH_OFF%队伍里爆发出一阵欢呼声，为这个强壮男子的惊人壮举而喝彩！",
+			Text = "[img]gfx/ui/events/event_72.png[/img]你认为强壮而魁梧的 %strong% 应该能好好把那头奶牛放倒。 你笨拙的措辞引得队员们哈哈大笑，但是 %strong% 却毕恭毕敬地鞠了一躬。%SPEECH_ON%我很荣幸，先生。%SPEECH_OFF%他卷起袖子，在田野里踱来踱去，跨过牛粪，就像一个商人跨过无家可归的人。 奶牛看了看，好奇地扬了扬眉毛。%strong% 点头。%SPEECH_ON%就是这样，我来了。%SPEECH_OFF%这话听着又有些不对劲。 不理会嘲笑他的队员们，%strong% 冲向了奶牛。 起初，他只是简单地按压它的侧面，青筋暴起，呼吸急促。 队员们嘲笑他的努力是徒劳的，但是当奶牛被推得在泥地和草上滑动时，他们很快就安静下来了。 伴随着一声震天的怒吼，%strong% 向前猛冲，而那头牛则一头栽到一边，发出一阵疑惑的哞哞声。\n\n %otherbrother% 站在那里，目瞪口呆。%SPEECH_ON%这只是个玩笑…我没想到真能办到…%SPEECH_OFF%队伍里爆发出一阵欢呼声，为这个强壮男子的惊人壮举而喝彩！",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -181,7 +181,7 @@ this.cow_tipping_event <- this.inherit("scripts/events/event", {
 					icon = "ui/icons/fatigue.png",
 					text = _event.m.Strong.getName() + " 获得了 [color=" + this.Const.UI.Color.PositiveEventValue + "]+1[/color] 点疲劳值上限"
 				});
-				_event.m.Strong.improveMood(0.5, "展示显示了他的体力");
+				_event.m.Strong.improveMood(0.5, "展示了过人的体力");
 
 				if (_event.m.Other.getMoodState() >= this.Const.MoodState.Neutral)
 				{
@@ -220,13 +220,13 @@ this.cow_tipping_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Cocky",
-			Text = "[img]gfx/ui/events/event_72.png[/img]还没等你说完，%cocky% 就拍着胸脯向前走了一步。%SPEECH_ON%我要打倒那头小母牛！%SPEECH_OFF%你提醒他战团和奶牛没有任何关系，这只是为了好玩和游戏。 他站在那里，双臂隆起肌肉双拳击打屁股。%SPEECH_ON%无稽之谈。队友们嘲笑我认为这是不可能的，但是我在这里要让他们知道他们是多么的错误！%SPEECH_OFF%那个自信满满的佣兵一脚跨进地里，立刻就踩到了一块牛粪饼。 他侧着身子向前走，为了保持平衡而挥舞着双臂，但当他重重地摔在地上时，这一切都化为乌有。 伙计们开始大笑起来。 这头奶牛只是瞥了一眼就走开了。%cocky% 把自己弄干净后站起来。%SPEECH_ON%一个小小的失误。但是，看吧！ 这个懦弱的畜生根本不敢与我一战！%SPEECH_OFF%%otherbrother% 大笑并指着他的脏衣服。%SPEECH_ON%也许吧，你对它还有那么点胜算。%SPEECH_OFF%这个嚣张的佣兵马上擦去衣服上的牛屎。 尽管失败了，但他没有被吓倒，队员们几乎要晕过去了，因为他们笑的太多了。",
+			Text = "[img]gfx/ui/events/event_72.png[/img]还没等你说完，%cocky% 就拍着胸脯向前走了一步。%SPEECH_ON%我要打倒那头小母牛！%SPEECH_OFF%你提醒他战团跟这头牛无冤无仇，这只是为了好玩和游戏。 他站在那里，双拳叉腰，手肘向两边撑开。%SPEECH_ON%无稽之谈。队友们嘲笑我认为这是不可能的，但是我在这里要让他们知道他们是多么的错误！%SPEECH_OFF%那个自信满满的佣兵一脚跨进地里，立刻就踩到了一块牛粪饼。 他侧着身子向前走，为了保持平衡而挥舞着双臂，但当他重重地摔在地上时，这一切都化为乌有。 伙计们开始大笑起来。 这头奶牛只是瞥了一眼就走开了。%cocky% 把自己弄干净后站起来。%SPEECH_ON%一个小小的失误。但是，看吧！ 这个懦弱的畜生根本不敢与我一战！%SPEECH_OFF%%otherbrother% 大笑并指着他的脏衣服。%SPEECH_ON%也许吧，你身上倒是沾了点它的东西。%SPEECH_OFF%这个嚣张的佣兵马上擦去衣服上的牛屎。 尽管失败了，但他没有被吓倒，队员们笑得几乎要晕过去了。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "你做的足够好了。",
+					Text = "你做得够好了。",
 					function getResult( _event )
 					{
 						return 0;
@@ -255,7 +255,7 @@ this.cow_tipping_event <- this.inherit("scripts/events/event", {
 
 					if (this.Math.rand(1, 100) <= 50)
 					{
-						bro.improveMood(0.5, "目睹了" + _event.m.Cocky.getName() + "的失败乐趣");
+						bro.improveMood(0.5, "目睹了" + _event.m.Cocky.getName() + "滑稽的失败");
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{

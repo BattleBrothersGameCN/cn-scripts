@@ -5,7 +5,7 @@ this.goblin_shaman_potion_item <- this.inherit("scripts/items/misc/anatomist/ana
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.goblin_shaman_potion";
 		this.m.Name = "十指抹油药剂";
-		this.m.Description = "虽然“像地精一样滑溜”这句话在民间俗语中还不太流行，但任何与那帮可恶的小绿人战斗过的人都知道这句话是多么有含金量。然而，有了这种神奇的药剂后，任何人都可以表现出这种令人恶心的一面了！";
+		this.m.Description = "虽然“像地精一样滑溜”这句话在民间俗语中还不太流行，但任何与那帮可恶的小绿人战斗过的人都知道这话一点不假。然而，有了这种神奇的药剂后，任何人都可以表现出这种令人恶心的一面了！";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_12.png";
 		this.m.Value = 0;

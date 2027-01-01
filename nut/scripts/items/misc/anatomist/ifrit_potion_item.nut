@@ -5,7 +5,7 @@ this.ifrit_potion_item <- this.inherit("scripts/items/misc/anatomist/anatomist_p
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.ifrit_potion";
 		this.m.Name = "石肤药剂";
-		this.m.Description = "有了这种药剂，一个平平无奇普通人也可以变成南方沙漠的伊芙利特那般可怕的敌手！长出诡异的石头皮肤，笑看你敌人的武器在你身上磕出豁口的模样吧！副作用可能包括全身瘙痒。";
+		this.m.Description = "有了这种药剂，一个平平无奇的普通人也可以变成南方沙漠的伊夫利特那般可怕的敌手！长出诡异的石头皮肤，笑看你敌人的武器在你身上磕出豁口的模样吧！副作用可能包括全身瘙痒。";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_28.png";
 		this.m.Value = 0;

@@ -4,7 +4,7 @@ this.censer_castigate_skill <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.ID = "actives.censer_castigate";
 		this.m.Name = "惩戒";
-		this.m.Description = "这是一记横扫，以逆时针方向划过一段距离，击中三个相邻的格子，并在其路径上留下有害的瘴气。除非你想削减自己的兵力开支，否则在你自己的士兵周围要格外小心！";
+		this.m.Description = "大幅挥动武器，隔空横扫，按逆时针顺序击中三个相邻的地格，沿途留下有害的瘴气。附近有自己人时可得小心，除非你想省下几份军饷！";
 		this.m.Icon = "skills/active_231.png";
 		this.m.IconDisabled = "skills/active_231_sw.png";
 		this.m.Overlay = "active_231";

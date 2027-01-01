@@ -5,7 +5,7 @@ this.golem_grapple_skill <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.golem_grapple";
-		this.m.Name = "抓钩";
+		this.m.Name = "擒拿";
 		this.m.Description = "";
 		this.m.Icon = "skills/active_232.png";
 		this.m.IconDisabled = "skills/active_232.png";

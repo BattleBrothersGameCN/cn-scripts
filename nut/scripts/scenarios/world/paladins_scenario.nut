@@ -4,7 +4,7 @@ this.paladins_scenario <- this.inherit("scripts/scenarios/world/starting_scenari
 	{
 		this.m.ID = "scenario.paladins";
 		this.m.Name = "执誓者";
-		this.m.Description = "[p=c][img]gfx/ui/events/event_180.png[/img][/p][p]执誓者奉行骑士精神，是高尚无私的战士，他们不效忠于君主，而是忠于其创始人“小安瑟姆”的理想和教诲。这支骑士团如今深陷困境，他们向你求助，希望你能扭转他们的命运。你能够引导这些狂热者成为优秀的佣兵吗？\n\n[color=#bcad8c]圣武士：[/color] 以两位久经沙场且装备精良的战士开始游戏。\n[color=#bcad8c]宣誓者：[/color] 你必须遵从初创者安塞姆的教诲，每隔十天宣下一则誓言，并为此同时承受奖励与惩罚，直至誓言完成为止。[/p]";
+		this.m.Description = "[p=c][img]gfx/ui/events/event_180.png[/img][/p][p]执誓者是恪守骑士之道的战士。他们不向领主效忠，只奉行创始人小安瑟姆的理想与教诲。这支骑士团如今深陷困境，他们向你求助，希望你能扭转他们的命运。你能够引导这些狂热者成为优秀的佣兵吗？\n\n[color=#bcad8c]圣武士：[/color] 以两位久经沙场且装备精良的战士开始游戏。\n[color=#bcad8c]执誓者：[/color] 你已宣誓遵从小安瑟姆的教诲，必须立下誓言。每项誓言都会带来不同的利弊，直至履行完毕。[/p]";
 		this.m.Difficulty = 2;
 		this.m.Order = 40;
 		this.m.IsFixedLook = true;
@@ -31,7 +31,7 @@ this.paladins_scenario <- this.inherit("scripts/scenarios/world/starting_scenari
 		bros[0].setStartValuesEx([
 			"old_paladin_background"
 		]);
-		bros[0].getBackground().m.RawDescription = "{或许比作誓约仪式更适合担任照顾者的是一个很老、几乎已到颓废的仪式守护者%name%。虽然年龄夺去了他的更多本能天赋，但至少赐予了他没有体能能与之媲美的学习和经验。他是一个拥有众多经历的人，曾作过士兵、农民、佣兵等。现在他是一个仪式守护者，并在很多技能和特性的积淀下，使他成为了一位相当强大的仪式守护者。 | 当第一位仪式守护者安瑟姆第一次遇见%name%时，据说这位首席骑士透露了没有其他人可能知道的细节，从而证明了他的信念背后的神奇力量。%name%是一名坚定的誓言信徒，并致力于实现年轻的安瑟姆的愿景。}";
+		bros[0].getBackground().m.RawDescription = "{%name%这把年纪，怕是更宜颐养天年了。这位执誓者年事已高，身子骨眼看就要撑不住了。岁月夺走了他与生俱来的许多本领，却也给了他再强健的体魄都换不来的学识和阅历。他闯荡四方，当过兵，种过地，做过佣兵，还干过许多别的行当。如今他成了执誓者，凭着这些年练就的一身本事和磨出来的性子，着实不容小觑。 | 据说首位执誓者安瑟姆初见%name%时，这位圣武士之首就道出了许多旁人绝无可能知晓的隐情，足证其信仰背后确有超凡的力量。%name%笃信誓言，一心要实现小安瑟姆的愿景。}";
 		bros[0].setPlaceInFormation(4);
 		bros[0].m.PerkPoints = 2;
 		bros[0].m.LevelUps = 2;
@@ -57,7 +57,7 @@ this.paladins_scenario <- this.inherit("scripts/scenarios/world/starting_scenari
 		bros[1].setStartValuesEx([
 			"paladin_background"
 		]);
-		bros[1].getBackground().m.RawDescription = "{%name%，和许多其他矫健的执誓者一样，渴望能成为小安瑟姆那样的人。他是个年轻能干的小伙子，尚未被世间的恐怖和艰苦磨平棱角。说实话，他让你想起了从前的自己。沉静反思时，你意识到他有朝一日很可能变得与你如今无异。但在此之前，敬这世间的少年吧 —— 因为誓约绝不会在他们身上白白浪费！ | 当小安瑟姆踏上征程时，%name%正是他的第一位追随者。尽管小安瑟姆英年早逝，%name%仍执着于实现那位年轻人的愿景。他是誓言的坚定信徒，常常能看到他崇拜并缅怀小安瑟姆的头骨。}";
+		bros[1].getBackground().m.RawDescription = "{%name%和许多朝气蓬勃的执誓者一样，立志成为小安瑟姆那样的人。他年轻能干，世间的恐怖与艰辛还没磨平他的棱角。说实话，他让你想起了从前的自己。可仔细一想，你又觉得他早晚会变成你如今这副模样。在那之前，敬这世间的年轻人吧！誓言交到他们手上，绝不会白费！ | 安瑟姆踏上征途时，%name%是第一个追随他的人。尽管小安瑟姆英年早逝，%name%仍一心要实现这位年轻人的愿景。他笃信誓言，常有人看见他对着小安瑟姆的头骨虔诚礼拜，追思故人。}";
 		bros[1].setPlaceInFormation(5);
 		bros[1].m.PerkPoints = 0;
 		bros[1].m.LevelUps = 0;

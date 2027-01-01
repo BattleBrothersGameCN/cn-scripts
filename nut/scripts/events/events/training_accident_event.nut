@@ -33,7 +33,7 @@ this.training_accident_event <- this.inherit("scripts/events/event", {
 
 				if (r == 1)
 				{
-					this.Text = "[img]gfx/ui/events/event_19.png[/img]进行训练时，%clumsyguy%，没能成为一个灵巧的人，他用自己的武器伤了自己。";
+					this.Text = "[img]gfx/ui/events/event_19.png[/img] 训练时，一向不怎么灵巧的 %clumsyguy% 竟用自己的武器伤了自己。";
 					injury = _event.m.ClumsyGuy.addInjury(this.Const.Injury.Accident1);
 					this.List = [
 						{
@@ -45,7 +45,7 @@ this.training_accident_event <- this.inherit("scripts/events/event", {
 				}
 				else if (r == 2)
 				{
-					this.Text = "[img]gfx/ui/events/event_34.png[/img]在旅行时，你喜欢让你的人通过一些不时的训练来保持战斗力。 不幸的是，在训练还击时，%clumsyguy%，插到了自己的脚。 他看起来因尴尬受到的伤更甚。";
+					this.Text = "[img]gfx/ui/events/event_34.png[/img]赶路时，你喜欢偶尔操练一下队员，让他们保持身手。不幸的是，练习还击时，%clumsyguy% 一下刺中了自己的脚。看他的样子，最疼的恐怕还是脸面。";
 					_event.m.ClumsyGuy.addLightInjury();
 					this.List.push({
 						id = 10,
@@ -67,7 +67,7 @@ this.training_accident_event <- this.inherit("scripts/events/event", {
 				}
 				else if (r == 4)
 				{
-					this.Text = "[img]gfx/ui/events/event_34.png[/img]你发现 %clumsyguy% 醉着处理他脸一边的伤口。%otherguy1% 解释说这个呆子尝试在一堆尖石上跳舞，只是跌倒了然后脸狠狠撞在了地上。真好。";
+					this.Text = "[img]gfx/ui/events/event_34.png[/img]你发现 %clumsyguy% 醉得厉害，正捂着半边脸。%otherguy1% 说这呆子想在几块石头上跳支舞，结果摔了一跤，脸狠狠磕了一下。真好。";
 					injury = _event.m.ClumsyGuy.addInjury(this.Const.Injury.Accident3);
 					this.List = [
 						{
@@ -79,7 +79,7 @@ this.training_accident_event <- this.inherit("scripts/events/event", {
 				}
 				else if (r == 5)
 				{
-					this.Text = "[img]gfx/ui/events/event_34.png[/img]当 %otherguy1% 和 %otherguy2% 训练时，%clumsyguy% 站到了他俩之间，讲着如何才能正确地训练，同时没看着他在往哪里走。 一把失控的木剑横贯在他的脸上，没过一会那个傻子就失去意识了。";
+					this.Text = "[img]gfx/ui/events/event_34.png[/img]当 %otherguy1% 和 %otherguy2% 训练时，%clumsyguy% 站到了他俩之间，讲着如何才能正确地训练，却压根儿没看脚下的路。一把挥偏的木剑正好打在他脸上，没过一会那个傻子就失去意识了。";
 					injury = _event.m.ClumsyGuy.addInjury(this.Const.Injury.Accident3);
 					this.List = [
 						{
@@ -91,7 +91,7 @@ this.training_accident_event <- this.inherit("scripts/events/event", {
 				}
 				else
 				{
-					this.Text = "[img]gfx/ui/events/event_34.png[/img]看来 %clumsyguy% 在参加训练前喝得有点太多了。 告诉给你的事情经过是这样的，那个醉汉错把一棵树当成了敌人。 之后事情是这样进行的，他，向那棵树发起了冲锋，在过程中撞到了自己。";
+					this.Text = "[img]gfx/ui/events/event_34.png[/img]看来 %clumsyguy% 在参加训练前喝得有点太多了。 据说这醉鬼把一棵树当成了敌人。还是据说，他朝那棵树发起了冲锋，一头把自己撞晕了。";
 					_event.m.ClumsyGuy.addLightInjury();
 					this.List.push({
 						id = 10,

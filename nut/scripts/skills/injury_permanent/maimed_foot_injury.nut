@@ -5,7 +5,7 @@ this.maimed_foot_injury <- this.inherit("scripts/skills/injury_permanent/permane
 		this.permanent_injury.create();
 		this.m.ID = "injury.maimed_foot";
 		this.m.Name = "足部伤残";
-		this.m.Description = "脚上从未痊愈的伤口，使得诸如舞蹈比赛之类的快速移动难以完成。";
+		this.m.Description = "脚伤一直没好利索。想赢下舞蹈比赛可就难了，平时要走快点也不容易。";
 		this.m.Icon = "ui/injury/injury_permanent_icon_06.png";
 	}
 

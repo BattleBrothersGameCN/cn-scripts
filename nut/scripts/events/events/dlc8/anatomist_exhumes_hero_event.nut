@@ -11,7 +11,7 @@ this.anatomist_exhumes_hero_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 9999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_20.png[/img]{你在%townname%听到一个当地的英雄最近去世了的消息。对你来说，这只是一条无聊的消息。如果你把他与级别高于捕鼠人的人物比较，那这个人或许甚至不是一个英雄，所以你并没有在意。当然，解剖学家们是另一种类型的人，他们像苍蝇闻到尸体味一样迅速，开始计划去掘开这位英雄的尸体，看看是什么让这位“英雄元素”不同于普通人。%anatomist%解释道。%SPEECH_ON% 英雄的尸体不仅仅是另一个尸体。它浸染着某种完全不同的东西，一种独特的动力让它与我们其他人不同。%SPEECH_OFF% 你见识过很多事情，所以你向解剖学家保证这具尸体看起来与其他任何尸体都差不多。但他们非常热衷于窥探一眼，即使这会冒犯民众。}",
+			Text = "[img]gfx/ui/events/event_20.png[/img]{你在%townname%听到一个当地的英雄最近下葬了的消息。对你来说，这只是一条无聊的消息。如果你把他与级别高于捕鼠人的人物比较，那这个人或许甚至不是一个英雄，所以你并没有在意。当然，解剖学家们是另一种类型的人，他们像苍蝇扑向尸体的屁股一样对这消息趋之若鹜。他们提议让战团挖出英雄的尸体，从形体构造上看看，究竟是什么“英雄特质”让他异于常人。%anatomist%解释道。%SPEECH_ON%英雄的尸体可不是寻常尸体。它浸染着某种完全不同的东西，一种独特的动力让它与我们其他人不同。%SPEECH_OFF% 你见识过很多事情，所以你向解剖学家保证这具尸体看起来与其他任何尸体都差不多。但他们非常热衷于窥探一眼，即使这会冒犯民众。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -53,7 +53,7 @@ this.anatomist_exhumes_hero_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_46.png[/img]{在经过多次请求后，解剖学家们打败了你的防线并说服你前去从坟墓中取回当地英雄的尸体，据说他已经冷逝并且被塑造成英勇的样子。你们像一群不怀好意的孩子一样在墓地内逛荡，很快就会有许多潜行和偷偷摸摸的事情发生。英雄的墓碑很容易就被发现了，因为上面装饰着花朵和其他美好的东西。\n\n%anatomist%将鲜花踢开，推开一个孩子的玩具，将它扔到墓地对面。他快速地将铲子钉在地上，开始挖掘。没有多长时间，这块土壤就被搅动了。一些物品散落在坟墓里，而在它们的旁边就是尸体本身：一位普普通通的男子，面色苍白。它被拽了起来，像一块胶合板一样被解剖学家们翻来覆去地抛出，当它掉在草地上时，他们像小鬼一样追赶着它，带着令人不安的热情剖开它。当他们完成时，他们将尸体滚回墓里，它的形状比之前更加破烂不堪。他们抱怨你也许是正确的，一个英雄的尸体没有任何不寻常的地方。但他们不想同意像一个没受过教育的佣兵那样的人，相反，他们认为也许他根本不是一位英雄，他们需要继续寻找。你只是庆幸自己没有被抓住。}",
+			Text = "[img]gfx/ui/events/event_46.png[/img]{经不住解剖学家们软磨硬泡，你同意从坟里挖出当地英雄那具冰冷的、据说连体形都透着英雄气概的尸体。你们在墓地里蹑手蹑脚，活像一群没干好事的孩子。说起来，你们也的确没干好事。英雄的墓碑很容易就被发现了，因为上面装饰着花朵和其他美好的东西。\n\n%anatomist%将鲜花踢开，推开一个孩子的玩具，将它扔到墓地对面。他快速地将铲子钉在地上，开始挖掘。土刚翻过不久，没费多少工夫就挖到了底。一些物品散落在坟墓里，而在它们的旁边就是尸体本身：一位普普通通的男子，面色苍白。它被拽了起来，像一块胶合板一样被解剖学家们翻来覆去地抛出，当它掉在草地上时，他们像小鬼一样追赶着它，带着令人不安的热情剖开它。当他们完成时，他们将尸体滚回墓里，它的形状比之前更加破烂不堪。他们抱怨你也许是正确的，一个英雄的尸体没有任何不寻常的地方。但他们不愿赞同你这个没读过书的佣兵，便转而断定也许他根本不是一位英雄，他们需要继续寻找。你只是庆幸自己没有被抓住。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -75,8 +75,8 @@ this.anatomist_exhumes_hero_event <- this.inherit("scripts/events/event", {
 				{
 					if (bro.getBackground().getID() == "background.anatomist")
 					{
-						bro.improveMood(1.0, "需要检查一位英雄的尸体。");
-						bro.worsenMood(0.5, "被误导了关于该具尸体的特殊之处");
+						bro.improveMood(1.0, "得以检查一位英雄的尸体");
+						bro.worsenMood(0.5, "受了误导，误以为那具尸体有特别之处");
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{
@@ -103,13 +103,13 @@ this.anatomist_exhumes_hero_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_141.png[/img]{经过一番讨价还价，解剖学家击破你微薄的防线，你同意前去墓地取回当地英雄的尸体。在你向墓地踱步的过程中，他们像一群毫无意义的孩子一样进行了大量的潜行和偷偷摸摸。你到达墓地，询问他们是否知道英雄的名字。%anatomist%说他认为是个讽刺的名字，名叫莫蒂默。\n\n你发现了这样一个名字的坟墓，开始挖掘，但当你到达底部时，你只发现一只死猫，蜷缩在那里，灰色的、腐朽的，身上的虫子比毛发还多。解剖学家们把它举了起来，然后有人从树林中尖叫了起来。你转身看到那里有一个哭泣的小男孩，他指着坟墓。在你抓住他之前，他扭头跑开，高喊着你们的冒险行为是错误的。作为回应，一群人的低语声传来，他们的话在狂热中被淹没了，但你还是能听出%companyname%的名字和一群草叉中混杂着的喧闹声。你转身告诉解剖学家停止挖掘，只见他们已经半路逃离墓地，拼命地逃命。你恶语相向，加入了他们的不名誉的撤退，一起离开了镇子。}",
+			Text = "[img]gfx/ui/events/event_141.png[/img]{经不住解剖学家们软磨硬泡，你同意前去墓地取回当地英雄的尸体。你们在墓地里蹑手蹑脚，活像一群没干好事的孩子。说起来，你们也的确没干好事。你到达墓地，询问他们是否知道英雄的名字。%anatomist%说，说来也讽刺，他觉得那英雄好像叫莫蒂默。\n\n你发现了这样一个名字的坟墓，开始挖掘，但当你到达底部时，你只发现一只死猫，蜷缩在那里，灰色的、腐朽的，身上的虫子比毛发还多。解剖学家们把它举了起来，然后有人从树林中尖叫了起来。你转身看到那里有一个哭泣的小男孩，他指着坟墓。在你抓住他之前，他扭头跑开，一边跑一边绘声绘色地嚷嚷着你们干的荒唐事。作为回应，一群人的低语声传来，他们的话在狂热中被淹没了，但你还是能听出%companyname%的名字和一大堆草叉相互碰撞的响声。你转身告诉解剖学家停止挖掘，只见他们正玩命地往外跑，都快跑出墓地了。你骂了一声，跟着他们狼狈撤退，干脆离开了镇子。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "他们把我引入了一些麻烦之中……",
+					Text = "瞧他们给我惹的这堆破事……",
 					function getResult( _event )
 					{
 						return 0;
@@ -120,11 +120,11 @@ this.anatomist_exhumes_hero_event <- this.inherit("scripts/events/event", {
 			function start( _event )
 			{
 				local f = _event.m.Town.getFactionOfType(this.Const.FactionType.Settlement);
-				f.addPlayerRelation(this.Const.World.Assets.RelationMinorOffense, "你的战团因盗墓被捕。");
+				f.addPlayerRelation(this.Const.World.Assets.RelationMinorOffense, "你的战团盗墓时被人撞见了");
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/special.png",
-					text = "你与" + f.getName() + "受到了影响。"
+					text = "你与" + f.getName() + "的关系恶化了。"
 				});
 				local brothers = this.World.getPlayerRoster().getAll();
 
@@ -151,7 +151,7 @@ this.anatomist_exhumes_hero_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_46.png[/img]{%graver% 突然来到你身边，墓地守护者把一个肮脏的拇指压在他的胸口上。%SPEECH_ON%想挖掘尸体吗？我是你的人。%SPEECH_OFF%有了他的专业知识，你决定跟随解剖学家可怕的计划。你找到了墓地，并开始寻找英雄的坟墓。整个地方都是穷人区，但你最终找到了一个带有鲜花和装饰的标记，而这些人劣等地践踏和踢飞了这些鲜花。很快就开始了地基的工作，有了 %graver% 的帮助，尸体被挖掘出来，速度惊人。解剖学家们开始对这具尸体进行工作，在尸体上弯腰低头，私语细语，他们卷曲、披着斗篷的姿态像秃鹫一样。%graver% 在这个坟墓中四处搜索，并在一个角落里找到了一件武器。考虑到所有的事情，这是一个不错的发现，几乎让所有的事情都值得。当你转身看着解剖学家把尸体踢回坟墓里时，英雄的脸死死的盯着这个扰乱土地的地方，眼睛睁开了。每个人都得到了自己需要的东西，你很快离开这个地方，以免当地人出现并把你追杀到底。}",
+			Text = "[img]gfx/ui/events/event_46.png[/img]{%graver% 突然来到你身边，这位墓地常客用脏兮兮的拇指指着自己的胸口。%SPEECH_ON%想挖掘尸体吗？我是你的人。%SPEECH_OFF%有了他的专业知识，你决定跟随解剖学家可怕的计划。你找到了墓地，并开始寻找英雄的坟墓。这里尽是穷人的坟墓，但你最终找到了一个带有鲜花和装饰的标记，而队员们毫不客气地踩烂踢开了这些鲜花。众人很快就动土开挖，有了 %graver% 的帮助，尸体被挖掘出来，速度惊人。解剖学家们开始对这具尸体进行工作，在尸体上弯腰低头，私语细语，他们卷曲、披着斗篷的姿态像秃鹫一样。%graver% 在这个坟墓中四处搜索，并在一个角落里找到了一件武器。考虑到所有的事情，这是一个不错的发现，几乎让所有的事情都值得。你转身看见解剖学家们把尸体踢回坟里。变了形的四肢僵硬地甩向四面八方，英雄最后脸朝下停住，双眼圆睁，盯着翻开的泥土，里面的虫子正探出头来试探空气。每个人都得到了自己需要的东西，你很快离开这个地方，以免当地人出现并把你们一个不剩地全都吊死。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -173,7 +173,7 @@ this.anatomist_exhumes_hero_event <- this.inherit("scripts/events/event", {
 				{
 					if (bro.getBackground().getID() == "background.anatomist")
 					{
-						bro.improveMood(1.0, "得检查一位英雄不寻常的尸体。");
+						bro.improveMood(1.0, "得以检查一位英雄非同寻常的尸体");
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{

@@ -6,7 +6,7 @@ this.trader_intro_event <- this.inherit("scripts/events/event", {
 		this.m.IsSpecial = true;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_95.png[/img]尸体堆上的苍蝇嗡嗡作响 %ch1% 站在尸体堆上就像他建造了这个死亡图腾并使得他们显现一样。他转向你。%SPEECH_ON%是绿皮干的。 没有人类能把一个人的头像这样劈成两半，并且任何有点理智的人都不会像这样子把尸体堆起来。 并且在箭头上还发现了地精毒药。%SPEECH_OFF% %ch2% 点了点头。%SPEECH_ON%昨天我们还发现了一队商队的人被强盗吊死在了路边树上，现在又是这些兽人。 现在这些道路对于载着财宝的载重货车来说过于危险了。 现在我不是在说这堆盐不值得我这双握剑的手而是整个商队就我们两个护卫，就像是在和命运玩骰子游戏一样。 先生，我认为你应该雇佣更多的人手。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_95.png[/img]尸堆上苍蝇嗡嗡作响。%ch1% 站在蝇群中，仿佛正是他堆起这座死亡图腾，把它们招来似的。他转向你。%SPEECH_ON%是绿皮干的。 没有人类能把一个人的头像这样劈成两半，并且任何有点理智的人都不会像这样子把尸体堆起来。 并且在箭头上还发现了地精毒药。%SPEECH_OFF% %ch2% 点了点头。%SPEECH_ON%昨天我们才见到那个被强盗吊死的商人，今天又撞上这事。拉着一车值钱货上路太危险了。倒不是说我的剑术对不起这份薪饷，可就咱俩当值，简直每时每刻都在赌命。 先生，我认为你应该雇佣更多的人手。%SPEECH_OFF%",
 			Image = "",
 			Banner = "",
 			List = [],
@@ -21,7 +21,7 @@ this.trader_intro_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "我们会雇佣更多守卫，更多守卫！",
+					Text = "我们要多雇些护卫，更多守卫！",
 					function getResult( _event )
 					{
 						return "B";
@@ -40,7 +40,7 @@ this.trader_intro_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_95.png[/img]你摇了摇头。%SPEECH_ON%不。我们现在要做的是反击。 我决定要雇佣一些佣兵去组建一个战团，如果你们两人想要拥有一个稳定工资的工作的话，你们两位可以当我的第一批佣兵。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_95.png[/img]你摇了摇头。%SPEECH_ON%不。我们要还手，还要加倍奉还。我打算招些佣兵组建战团。要是你们俩想靠这身剑术挣份稳定的薪饷，就来当头两个吧。%SPEECH_OFF%",
 			Image = "",
 			Banner = "",
 			List = [],
@@ -66,7 +66,7 @@ this.trader_intro_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_95.png[/img]你摇了摇头。%SPEECH_ON%我们现在几乎没有盈利。 我再也不能用更多的硬币雇守卫了。 除非我们找到一条新的有利可图的贸易路线，对就这么干。我们现在就去寻找吧！%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_95.png[/img]你摇了摇头。%SPEECH_ON%我们现在几乎没有盈利。 我可挤不出钱再雇护卫了。除非我们能找到一条赚钱的新商路。我正有此意！%SPEECH_OFF%",
 			Image = "",
 			Banner = "",
 			List = [],

@@ -13,7 +13,7 @@ this.strange_scribe_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 9999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_31.png[/img]{当你在%townname%的时候，你被一个你在当地贵族周围看到的人拦住了。他穿着一件黑色的斗篷，深深地把脸藏在兜帽里。他很可疑。自然，%anatomist%解剖学家把他视为科学观察对象之一。那人鞠躬致意。%SPEECH_ON%我对你的工作非常敬重，%anatomist%。我们读了很多你的论文。%SPEECH_OFF%你把手放在剑上，等着看看会发生什么。那人继续说道。%SPEECH_ON%我们想邀请你一起用餐，深入地讨论身体的重要性问题……%SPEECH_OFF%你走到那人与你之间，问这个“我们”是谁。那人说他是一群研究人体问题的文书和学者中的一员，他们还研究了那些很适应他们野蛮任务性质的生物——即研究世界的怪物。%SPEECH_ON%当然，我们对那些失去自身的人类的野兽也有特别的兴趣……%SPEECH_OFF%由于有这么多的阴谋诡计在蔓延，你并不惊讶解剖学家想跟着这个奇怪的文书去了。}",
+			Text = "[img]gfx/ui/events/event_31.png[/img]{当你在%townname%的时候，你被一个你在当地贵族周围看到的人拦住了。他穿着一件黑色的斗篷，深深地把脸藏在兜帽里。他很可疑。自然，%anatomist%解剖学家把他视为科学观察对象之一。那人鞠躬致意。%SPEECH_ON%我对你的工作非常敬重，%anatomist%。我们读了很多你的论文。%SPEECH_OFF%你把手放在剑上，等着看看会发生什么。那人继续说道。%SPEECH_ON%我们想邀请你一起用餐，把有关身体的要事讨论得再……深入些。%SPEECH_OFF%你走到那人与解剖学家之间，问这个“我们”是谁。那人说他是一群研究人体问题的抄写员和学者中的一员。他们还研究那些生来适于行禽兽之事的躯体，也就是世上的怪物。%SPEECH_ON%当然，我们对人这种野兽尤其感兴趣……尤其是人丧失人性之后。%SPEECH_OFF%由于有这么多的阴谋诡计在蔓延，你并不惊讶解剖学家想跟着这个奇怪的抄写员去了。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -40,7 +40,7 @@ this.strange_scribe_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Minstrel != null)
 				{
 					this.Options.push({
-						Text = "民谣歌手：%minstrel%知道什么吗？",
+						Text = "吟游诗人%minstrel%是不是知道些什么？",
 						function getResult( _event )
 						{
 							return "D";
@@ -52,7 +52,7 @@ this.strange_scribe_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Killer != null)
 				{
 					this.Options.push({
-						Text = "等等，我们的专门杀人犯%killer%去哪了？",
+						Text = "等等，咱们团里的杀人犯%killer%去哪儿了？",
 						function getResult( _event )
 						{
 							return "F";
@@ -67,7 +67,7 @@ this.strange_scribe_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_31.png[/img]{如果%anatomist%要去镇上任何地方，那么肯定不会孤身一人。你跟着他，手一直握着剑柄。这个陌生人邀请你来到一个美丽的石头房子，从每个窗户里都可以看到烛光。在里面，你很快就被引到了应该是用餐的桌子旁边，但却发现一个皮肤纸一般薄的苍白男子横在桌子上。这个陌生的抄写员像一个烹饪了自己最好的菜肴的厨师一样鞠躬致意。%SPEECH_ON%我们相信这是复生者，一个已经死去但又复活的人。%SPEECH_OFF%这个奇怪的抄写员卷起袖子，把手臂放到了垂死的尸体上面。它的下颌突然向左右移动，嘴巴大张，白色的双眼翻动。%anatomist%只是往后靠着，表示这很“有趣”。两个人开始交谈，而你紧张不安地摸着剑柄，以防这个“复生者”试图逃跑。当两人结束时，%anatomist%和这位抄写员取出羽毛笔，在彼此的卷轴上签字，同时祝贺对方的成果。\n\n整个事件让你感到非常不安，你注意到僵尸身上的汗珠，但是还没来得及说什么，你就被赶出了屋子。无论他们讨论了什么，解剖学家都变得充满了活力。他小心翼翼地说道%SPEECH_ON%当然，这个生物是假的，我当然注意到了。然而，这让我对当地人的创作深度有了更多的了解。从这样的创造力中，可以获得一些东西，因为人的想象从崇高和真实中悄然创造，并根据自己的直觉推断出尚无科学描述的东西。即使在当地的迷雾和迷信中，我也能取得很大的进步。%SPEECH_OFF%好吧，你提到你知道这是假的，因为那个被认为死了的怪物在出汗。解剖学家点了点头，说你可能没有诊断考察的眼力，但你对街头智慧的掌握很足够。你只是点了点头，希望他的话是善意的。}",
+			Text = "[img]gfx/ui/events/event_31.png[/img]{如果%anatomist%要去镇上任何地方，那么肯定不会孤身一人。你跟着他，手一直握着剑柄。这个陌生人邀请你来到一个美丽的石头房子，从每个窗户里都可以看到烛光。在里面，你很快就被引到了应该是用餐的桌子旁边，但却发现一个皮肉几乎要脱落的苍白男子横在桌子上。这个陌生的抄写员像一个烹饪了自己最好的菜肴的厨师一样鞠躬致意。%SPEECH_ON%我们相信这是僵尸，一个已经死去但又复活的人。%SPEECH_OFF%这个奇怪的抄写员卷起袖子，把手臂悬在腐朽的尸体上方。它的下颌突然向左右移动，嘴巴大张，白色的双眼翻动。%anatomist%只是往后靠着，表示这很“有趣”。两个人开始交谈，而你紧张不安地摸着剑柄，以防这个“僵尸”试图逃跑。当两人结束时，%anatomist%和这位抄写员取出羽毛笔，在彼此的厚书上签字，同时祝贺对方的成果。\n\n整个事件让你感到非常不安，你注意到僵尸额头上似乎有一滴汗，但是还没来得及说什么，你就被赶出了屋子。无论他们讨论了什么，解剖学家都变得充满了活力。他小心翼翼地说道。%SPEECH_ON%当然，这个生物是假的，我当然注意到了。然而，这让我对当地人的创作深度有了更多的了解。从这样的创造力中，可以获得一些东西，因为人的想象从崇高和真实中悄然创造，并根据自己的直觉推断出尚无科学描述的东西。即使在当地迷信和把戏的重重迷雾中，我也能取得很大的进步。%SPEECH_OFF%好吧，你提到你知道这是假的，因为那个据说死了的蠢货在出汗。解剖学家点了点头，说你可能没有诊断考察的眼力，但凭你的市井智慧也足以明察秋毫。你只是点了点头，希望他的话是善意的。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -83,7 +83,7 @@ this.strange_scribe_event <- this.inherit("scripts/events/event", {
 			],
 			function start( _event )
 			{
-				_event.m.Anatomist.improveMood(0.75, "学会了如何更好地应对平信徒。");
+				_event.m.Anatomist.improveMood(0.75, "学会了如何更好地和外行人打交道");
 
 				if (_event.m.Anatomist.getMoodState() > this.Const.MoodState.Neutral)
 				{
@@ -108,7 +108,7 @@ this.strange_scribe_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_97.png[/img]{你同意让解剖学家走，但你要一起前往。这引起了那个奇怪的抄写员的注意。他似乎不太愿意再继续，失去了最初邀请时的兴致。当你转过一个拐角时，他发出了一声尖锐的鸟叫，几个人走出来，你拔出剑，把%anatomist%推了回去。其中一个人试图袭击你，虽然你最近不太适合战斗，但你用一个快速的挡开把他击退了，并使他放弃了进一步袭击。抄写员和他的手下急忙离开，说你不值得。%anatomist%看起来很失望。%SPEECH_ON%啊，我懂了。这是个骗局，一个既富有创造性又犯罪的尝试。%SPEECH_OFF%环顾四周，你意识到你的钱袋不见了。你看到一个孩子刚好捡到它，然后抛向空中由另一个孩子接住，他们躲在一些水槽上。%anatomist%站在你身边，仰头看着，着迷于这些小淘气所做的工程努力。%SPEECH_ON%看来，一个罪犯失败后，另一个人可能会取而代之。这就是通过摧毁犯罪分子来保持治安的途径。有趣。%SPEECH_OFF%解剖学家突然意识到他的钱包也轻了一点，发现他的钱包也被偷了。你向他身后看去，又看到另一个孩子像老鼠偷奶酪一样跑开了。另一个孩子跑过来，当他没有东西可以偷的时候，试图扒窃你。生气的男孩双手空空地喊道。%SPEECH_ON%找份工作吧！%SPEECH_OFF%叹了口气，你说是时候回到战团了。}",
+			Text = "[img]gfx/ui/events/event_97.png[/img]{你同意让解剖学家走，但你要一起前往。这引起了那个奇怪的抄写员的注意。他似乎不太愿意再继续，失去了最初邀请时的兴致。当你转过一个拐角时，他发出了一声尖锐的鸟叫，几个人走出来，你拔出剑，把%anatomist%推了回去。其中一个人试图袭击你，虽然你最近不太适合战斗，但你迅速格挡，把他击退了，并使他放弃了进一步袭击。抄写员和他的手下急忙离开，说你不值得。%anatomist%看起来很失望。%SPEECH_ON%啊，我懂了。这是个骗局，一个既富有创造性又犯罪的尝试。%SPEECH_OFF%环顾四周，你意识到你的钱袋不见了。你扭头正好看到一个孩子拿着钱袋往空中一抛，另一个攀在檐沟上的孩子一把接住。%anatomist%站在你身边，仰头看着，为这些小混蛋的精巧布局着迷。%SPEECH_ON%看来，一个罪犯失败后，另一个人可能会取而代之。这样轮番消耗下去，罪犯们总能得手。有趣。%SPEECH_OFF%解剖学家突然意识到腰间也轻了些，发现他的钱包也被偷了。你向他身后看去，又看到另一个孩子像老鼠偷奶酪一样跑开了。另一个孩子跑过来，当他没有东西可以偷的时候，试图扒窃你。生气的男孩双手空空地喊道。%SPEECH_ON%找份工作吧！%SPEECH_OFF%叹了口气，你说是时候回到战团了。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -136,7 +136,7 @@ this.strange_scribe_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_51.png[/img]{你同意让%anatomist%和那个奇怪的抄写员交谈，但是在你走下街道之前，%minstrel%这个民谣歌手走上前来，面带微笑指着他。%SPEECH_ON%%fakescribe%！你这些天在忙什么呢？这是你新的骗局吗？%SPEECH_OFF%奇怪的抄写员清了清嗓子，他伸出双手，又清了清嗓子，似乎准备深入地谈论某个主题，但随后叹了口气，户外甩开他的斗篷。一个年轻而不怎么学术的小伙子显露出来。他摇了摇头。%SPEECH_ON%在大城市里生活很艰难，%minstrel%。你过得怎么样？%SPEECH_OFF%两人聊了一会儿，你和%anatomist%困惑地望着他们。最终，两个民谣歌手转向你，%minstrel%带路。%SPEECH_ON%队长，这是%fakescribe%。他在%townname%处境艰难。他和我很像，是一个废柴的战士，但也是一个有活力、有勇气的人，一个只需一点时间就能找到真正内在实力的人，尤其是在有女人的情况下。你怎么说，让他来%companyname%？%SPEECH_OFF%%fakescribe%摇了摇头。%SPEECH_ON%呃，啊，在他们那里，我一直没有找到它。%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_51.png[/img]{你同意让%anatomist%和那个奇怪的抄写员交谈，但是在你走下街道之前，吟游诗人%minstrel%走上前来，面带微笑指着他。%SPEECH_ON%%fakescribe%！你这些天在忙什么呢？这是你新的骗局吗？%SPEECH_OFF%奇怪的抄写员清了清嗓子，他伸出双手，又清了清嗓子，似乎准备深入地谈论某个主题，但随后叹了口气，向后甩开斗篷。一个年轻而不怎么学术的小伙子显露出来。他摇了摇头。%SPEECH_ON%在大城市里生活很艰难，%minstrel%。你过得怎么样？%SPEECH_OFF%两人聊了一会儿，你和%anatomist%困惑地望着他们。最终，两个吟游诗人转向你，%minstrel%先开了口。%SPEECH_ON%队长，这是%fakescribe%。他在%townname%处境艰难。他和我很像，是一个废柴的战士，但也是一个有活力、有勇气的人，一个只需一点时间就能找到真正内在实力的人，尤其是在有女人的情况下。你怎么说，让他来%companyname%？%SPEECH_OFF%%fakescribe%摇了摇头。%SPEECH_ON%咳，呃，在女人面前，我可从来没能，嗯，找着那股劲儿。%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -175,7 +175,7 @@ this.strange_scribe_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_51.png[/img]{你免除了徵用乐师的费用。%anatomist% 解剖学家似乎有些沮丧，表示他渴望得到罕见的知识，但整个世界似乎只提供了骗局和虚假。微笑着，你告诉他要想这是街头知识了。他也微笑着回道。%SPEECH_ON%是啊，也许我应该多获取一些这样的…街头智慧。%SPEECH_OFF%不是，是街头知识。 “街头智慧”听起来很荒谬。}",
+			Text = "[img]gfx/ui/events/event_51.png[/img]{你没花一分钱招募费就收下了这位吟游诗人。%anatomist% 解剖学家似乎有些沮丧，表示他渴望得到罕见的知识，但整个世界似乎只提供了骗局和虚假。微笑着，你告诉他就当是学了点街头知识。他也微笑着回道。%SPEECH_ON%是啊，也许我应该多获取一些这样的……街头智慧。%SPEECH_OFF%不是，是街头知识。 “街头智慧”听起来很荒谬。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -202,13 +202,13 @@ this.strange_scribe_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "F",
-			Text = "[img]gfx/ui/events/event_12.png[/img]{你同意让这位解剖学家和奇怪的文书员继续他们的对话，并自己跟上。他带你来到一条相当可疑的小巷的开头。他脸上露出狂野的笑容，慢慢地从袖子里拔出匕首，突然一把刀插穿了他的脸，一丝钢光在他的嘴里闪烁。他呜咽着，另一把刀快速地砍断了他的喉咙。 %killer%，据说是在逃的凶手，从小巷里走出来。%SPEECH_ON%队长，还有，呃，解剖学家？殡仪师？这个人是个杀人犯。而且还侵犯了我的……嗯……事务。%SPEECH_OFF%他把尸体扔在地上，开始脱开披风，揭露这个所谓的文书员实际上装备精良。凶手砍下了其中一只耳朵，然后点头示意。%SPEECH_ON%嘿，看来我们得到了一些免费的装备，不是吗？但我们最好把尸体藏起来。这个人给人一种很了不起的形象，有人可能会对他的缺席产生怀疑。%SPEECH_OFF%无论什么情况，你都不知道该相信什么或谁，但一个流血不止的尸体总是不太好看。当然，在愉快地剥下它的装备之后，你把尸体藏了起来。%anatomist%似乎对%killer%感到不安。他提到在逃的凶手的语调似乎是立刻产生的推测，或者按俗语说的“演戏”。既然事情已经发生了，你只是让他帮忙把装备搬回库存中。}",
+			Text = "[img]gfx/ui/events/event_12.png[/img]{你同意让这位解剖学家和奇怪的抄写员继续他们的对话，并自己跟上。他带你来到一条相当可疑的小巷的开头。他脸上露出狂野的笑容，慢慢地从袖子里拔出匕首，突然一把刀插穿了他的脸，一丝钢光在他的嘴里闪烁。他呜咽着，另一把刀快速地砍断了他的喉咙。 %killer%，据说是在逃的凶手，从小巷里走出来。%SPEECH_ON%队长，还有，呃，解剖学家？殡仪师？这个人是个杀人犯。而且还插手了我的……呃……买卖。%SPEECH_OFF%他把尸体扔在地上，开始脱开披风，揭露这个所谓的抄写员实际上装备精良。凶手砍下了一只耳朵揣进口袋，然后点头示意。%SPEECH_ON%嘿，看来我们得到了一些免费的装备，不是吗？但我们最好把尸体藏起来。这个人给人一种很了不起的形象，有人可能会对他的缺席产生怀疑。%SPEECH_OFF%无论什么情况，你都不知道该相信什么或谁，但一具尸体把血流得你满靴子都是总是不太好看。当然，在愉快地剥下它的装备之后，你把尸体藏了起来。%anatomist%似乎对%killer%感到不安。他提到听那在逃凶手的口气，像是在即兴杜撰，用外行的话说就是在“演戏”。既然事情已经发生了，你只是让他帮忙把装备搬回库存中。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "所说即所见。",
+					Text = "就当是他说的那么回事吧。",
 					function getResult( _event )
 					{
 						return 0;
@@ -278,13 +278,13 @@ this.strange_scribe_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "G",
-			Text = "[img]gfx/ui/events/event_31.png[/img]{你说这种情况太过可疑，不值得冒险。%anatomist%说对外行人来说，所有知识都是可疑的。你告诉他，这个“外行人”已经足够聪明地嗅到了麻烦的味道，就是这样。解刨师很不高兴，但你宁愿他感到激动，也不愿意他死去。}",
+			Text = "[img]gfx/ui/events/event_31.png[/img]{你说这种情况太过可疑，不值得冒险。%anatomist%说对外行人来说，所有知识都是可疑的。你告诉他，这个“外行人”已经足够聪明地嗅到了麻烦的味道，就是这样。解剖学家很不高兴，但你宁愿他生闷气，也不愿意他死去。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "聪明点，谦虚点。",
+					Text = "长点心吧，自作聪明的家伙。",
 					function getResult( _event )
 					{
 						return 0;

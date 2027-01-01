@@ -5,7 +5,7 @@ this.flail <- this.inherit("scripts/items/weapons/weapon", {
 		this.weapon.create();
 		this.m.ID = "weapon.flail";
 		this.m.Name = "链枷";
-		this.m.Description = "一个分体锤头不直接连接，而是通过锁链固定在了手柄上。其攻击叫人拿捏不准，倒是适合绕过盾牌打击敌人。";
+		this.m.Description = "分离的锤头靠一条锁链连在握柄上。招数难以捉摸，倒是很适合越过或绕开盾牌打击敌人。";
 		this.m.Categories = "链枷, 单手持";
 		this.m.IconLarge = "weapons/melee/flail_01.png";
 		this.m.Icon = "weapons/melee/flail_01_70x70.png";

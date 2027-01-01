@@ -5,7 +5,7 @@ this.orc_metal_club <- this.inherit("scripts/items/weapons/weapon", {
 		this.weapon.create();
 		this.m.ID = "weapon.orc_metal_club";
 		this.m.Name = "重棒";
-		this.m.Description = "一把嵌有金属板的大木棒。并非为人手所作。";
+		this.m.Description = "一把嵌有金属板的大木棒。这不是给人类使的。";
 		this.m.Categories = "骨朵, 单手持";
 		this.m.IconLarge = "weapons/melee/orc_club_02_140x70.png";
 		this.m.Icon = "weapons/melee/orc_club_02_70x70.png";

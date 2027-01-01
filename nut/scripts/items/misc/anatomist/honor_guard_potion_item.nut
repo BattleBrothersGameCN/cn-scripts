@@ -5,7 +5,7 @@ this.honor_guard_potion_item <- this.inherit("scripts/items/misc/anatomist/anato
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.honor_guard_potion";
 		this.m.Name = "血肉化骨药剂";
-		this.m.Description = "远古亡灵因其不可动摇的目标和坚不可摧的意志而受到应有的恐惧，但任何有经验的战士都知道骷髅还有第三种可怕的地方，那就是长矛和利箭对这些怪物几乎毫无作用。有了这种混合物，就算是活人也可以获得这样的防护力！";
+		this.m.Description = "亡灵目标坚定，意志不屈，难怪令人畏惧，但任何有经验的战士都知道骷髅还有第三种可怕的地方，那就是这些怪物格外能抵挡长矛和利箭。有了这种混合物，就算是活人也可以获得这样的防护力！";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_19.png";
 		this.m.Value = 0;
@@ -53,7 +53,7 @@ this.honor_guard_potion_item <- this.inherit("scripts/items/misc/anatomist/anato
 			id = 11,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "承受[color=" + this.Const.UI.Color.PositiveValue + "]25%[/color]到[color=" + this.Const.UI.Color.PositiveValue + "]50%[/color] 的穿刺伤害减免。"
+			text = "对弓箭、长矛等穿刺攻击获得[color=" + this.Const.UI.Color.PositiveValue + "]25%[/color]到[color=" + this.Const.UI.Color.PositiveValue + "]50%[/color] 的穿刺伤害减免。"
 		});
 		result.push({
 			id = 65,

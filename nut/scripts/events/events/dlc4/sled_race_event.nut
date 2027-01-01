@@ -11,13 +11,13 @@ this.sled_race_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 90.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_143.png[/img]{当凌冽的寒风夹裹着雪花拍打在你脸上时，似乎有人在山上向你招手示意，这简直难以置信。 但就在那，手里拿着雪橇留着胡子的家伙。 他大声问你是否对比赛感兴趣。%SPEECH_ON%谁先到那个鸡头型断崖的石头那谁就赢！%SPEECH_OFF%你问玩这危险游戏干嘛。 他像说错话的狗一样看着你，随后你问他赌什么。他笑着说。%SPEECH_ON%不赌什么！只是为了好玩！%SPEECH_OFF%足够好了。也许 %companyname% 想试试？}",
+			Text = "[img]gfx/ui/events/event_143.png[/img]{当凛冽的寒风夹裹着雪花拍打在你脸上时，似乎有人在山上向你招手示意，这简直难以置信。 可那儿还真站着个大胡子，手里拖着两架雪橇。 他大声问你是否对比赛感兴趣。%SPEECH_ON%谁先从那两块长得像鸡巴的石头中间穿过去，谁就赢！%SPEECH_OFF%你问有什么彩头。他看你的模样就像条听不懂外语的狗，你只好再问，赌什么。他笑着说。%SPEECH_ON%不赌什么！只是为了好玩！%SPEECH_OFF%也行。也许%companyname%里有人想试试？}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "有人站出来了！",
+					Text = "来个人站出来比一场！",
 					function getResult( _event )
 					{
 						return this.Math.rand(1, 100) <= 50 ? "B" : "C";
@@ -64,7 +64,7 @@ this.sled_race_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_143.png[/img]{%sledder% 从山地人那拿过雪橇。%SPEECH_ON%我会在适当的时候把你打败。%SPEECH_OFF%当他固定好雪橇时，大家都纷纷挑了挑眉毛。 他把雪橇前头翘起来身子向着坡道倾斜。%SPEECH_ON%准备好了。%SPEECH_OFF%山地人发出信号，两人立即开始了比赛。你不确定你的人是否做了手脚，但是山地人突然偏离了赛道人仰马翻地摔了出去，雪沾了一身。与此同时 %sledder% 轻松取得了胜利。你的人欢呼着胜利并把他高举过头顶。 但如果你的人真作弊了，那在山地人的脸上是看不出来的，他只是很高兴他参加了比赛。}",
+			Text = "[img]gfx/ui/events/event_143.png[/img]{%sledder% 从山地人那拿过雪橇。%SPEECH_ON%我准比你先滑到那两根石头鸡巴那儿。%SPEECH_OFF%当他固定好雪橇时，大家都纷纷挑了挑眉毛。 他双脚抵住雪橇前端，让它朝山坡边缘倾斜。%SPEECH_ON%准备好了。%SPEECH_OFF%山地人发出信号，两人霎时顺着雪坡疾驰而下。你不确定你的人是否做了手脚，但是山地人突然一歪，翻了雪橇，胡须和四肢乱舞，一路滚过浮雪。与此同时 %sledder% 轻松取得了胜利。队员们高声欢呼，把他扛在肩上抬回山去。 但如果你的人真作弊了，那在山地人的脸上是看不出来的，他只是很高兴他参加了比赛。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -111,7 +111,7 @@ this.sled_race_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_143.png[/img]{%sledder% 从山地人那拿过雪橇。%SPEECH_ON%我会在适当的时候把你打败。%SPEECH_OFF%当他固定好雪橇时，大家都纷纷挑了挑眉毛。 他把雪橇前头翘起来身子向着坡道倾斜。%SPEECH_ON%准备好了。%SPEECH_OFF%山地人发出信号，两人立即开始了比赛。 快到鸡尾型断崖末端的时候比赛仍十分胶着，眼看 %sledder% 就要获胜的时候，因滑行角度失误直接撞上了那石头。 雪橇撞成了碎片，这家伙从石头上飞了过去，幸好落在了松软的雪堆里。 你的人大笑着跑过去帮他重新站起来。 他喘着粗气可能什么地方摔断了身上咔嗒作响，但他还活着。 山地人欢呼雀跃。%SPEECH_ON%你差点就干翻我了，但你的目标应该是停在鸡尾型断崖的石头那，而不是干上去。%SPEECH_OFF%这让你的人哭笑不得。}",
+			Text = "[img]gfx/ui/events/event_143.png[/img]{%sledder% 从山地人那拿过雪橇。%SPEECH_ON%我准比你先滑到那两根石头鸡巴那儿。%SPEECH_OFF%当他固定好雪橇时，大家都纷纷挑了挑眉毛。 他双脚抵住雪橇前端，让它朝山坡边缘倾斜。%SPEECH_ON%准备好了。%SPEECH_OFF%山地人发出信号，两人霎时顺着雪坡疾驰而下。 两人身后扬起两道鸡尾般的雪雾，眼看 %sledder% 就要获胜的时候，因滑行角度失误直接撞上了其中一根石头鸡巴。 雪橇撞成了碎片，这家伙从石头上飞了过去，幸好落在了松软的雪堆里。 你的人大笑着跑过去帮他重新站起来。 他身上蹭破了几块皮，还有什么地方咔嗒作响，不过死不了。 山地人欢呼雀跃。%SPEECH_ON%你差点就干翻我了，可你该从两根鸡巴中间穿过去，不是骑上去！%SPEECH_OFF%队员们笑得跪倒在地，眼泪都流出来了。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -162,7 +162,7 @@ this.sled_race_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_08.png[/img]{%fat% 这是战团手里最胖的人，他决定试试。 你觉得不错－考虑到他的体重他可能会直接冲到终点。 山地人欣然接受比赛，制定好规则后比赛正式开始。 两人轻松地在雪地穿梭，正如你想的一样，胖子在溅起的雪花中咆哮，就像闪电穿云一样壮观。 他速度惊人。 胖子乘风破浪越战越勇，但没法刹车减速了。 他从悬崖上疾驰而过，人就这么没了。 山地人跑过来做个鬼脸。%SPEECH_ON%他还活着！身体可能缺了点什么，但还活着！%SPEECH_OFF%虽然你非常担心，但当你回头的时候，你发现你的人要么笑趴在地要么哭笑不得。}",
+			Text = "[img]gfx/ui/events/event_08.png[/img]{战团里最胖的%fat%决定试试。 你觉得不错－考虑到他的体重他可能会直接冲到终点。 山地人欣然接受比赛，制定好规则后比赛正式开始。 两人轻松地在雪地穿梭，正如你想的一样，胖子在溅起的雪花中咆哮，就像闪电穿云一样壮观。 可他丝毫没有减速的迹象。胖子径直从那两根石头鸡巴中间冲过，赢了比赛，却抓不住缰绳，也停不下来。他冲下陡崖，转眼就不见了。山地人脸一抽，跑向崖边。%SPEECH_ON%他还活着！摔伤了点儿，但还活着！%SPEECH_OFF%虽然你非常担心，但当你回头的时候，你发现队员们全都笑得喘不过气来，要么弯着腰，要么跪倒在地。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -213,13 +213,13 @@ this.sled_race_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_143.png[/img]{%shortsighted% 愿意跟山地人比比。 考虑到他是个近视眼，你不太愿意让他参加，但他在这事儿上表现的挺积极的。 当他坐在雪橇上开始绑绳子，不断向山下瞥的时候，你不由得担心起来他能不能分清楚石头和雪堆的区别。%SPEECH_ON%准备！%SPEECH_OFF%山地人定完规则比赛就开始了。 近视眼几乎一开始就偏离了赛道。 他的头一下子就撞上了一块石头，但谢天谢地，他还没起速。 雪橇就像砸在墙上的西红柿一样摔碎了，近视眼就像馅饼一样撞在石头上。 你跑过去帮他站起来，但你突然觉得你的脚下好像踩着什么很硬的玩意。 一个宝箱！你叫你的人来照顾他然后你拼命的开始挖。}",
+			Text = "[img]gfx/ui/events/event_143.png[/img]{%shortsighted% 愿意跟山地人比比。 考虑到他是个近视眼，你不太愿意让他参加，但他在这事儿上表现得挺积极的。 他蹲上雪橇，抓起缰绳。你注意到他已经眯着眼往山下看，那模样怕是连山坡和红谷仓都分不清。%SPEECH_ON%准备！%SPEECH_OFF%山地人定完规则比赛就开始了。 近视眼几乎一开始就偏离了赛道。 他的头一下子就撞上了一块石头，但谢天谢地，他还没起速。 雪橇就像砸在颈手枷上的西红柿一样摔碎了，近视眼就像馅饼一样撞在石头上。 你跑过去帮他站起来，但脚底却踩到个金属物件。 一个宝箱！你叫你的人来照顾他然后自己则尽量把宝贝挖出来。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "老天开眼了。",
+					Text = "倒是瞎子给明眼人带了路。",
 					function getResult( _event )
 					{
 						return 0;

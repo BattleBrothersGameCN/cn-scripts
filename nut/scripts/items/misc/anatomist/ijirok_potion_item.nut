@@ -5,7 +5,7 @@ this.ijirok_potion_item <- this.inherit("scripts/items/misc/anatomist/anatomist_
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.ijirok_potion";
 		this.m.Name = "疯嚣之神灵药";
-		this.m.Description = "这瓶灵药上的标签十分难以辨认，一些异域语言的文字和意义不明的鬼画符草草写在上边。下方则用整洁的小字写着：“副作用：很多”。好可怕呀！";
+		this.m.Description = "这瓶灵药上的标签十分难以辨认，一些异域语言的文字和意义不明的鬼画符草草写在上边。下方则用整洁的小字写着：“副作用：很多”。真刺激！";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_37.png";
 		this.m.Value = 0;
@@ -53,7 +53,7 @@ this.ijirok_potion_item <- this.inherit("scripts/items/misc/anatomist/anatomist_
 			id = 11,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "[color=" + this.Const.UI.Color.PositiveValue + "有 ]50%[/color] 几率抵抗任何不良状态，例如茫然或昏迷"
+			text = "[color=" + this.Const.UI.Color.PositiveValue + "]50%[/color] 的几率抵抗任意状态效果，例如茫然或昏迷"
 		});
 		result.push({
 			id = 65,

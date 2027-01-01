@@ -5,7 +5,7 @@ this.greater_flesh_golem_potion_item <- this.inherit("scripts/items/misc/anatomi
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.greater_flesh_golem_potion";
 		this.m.Name = "卓越药剂";
-		this.m.Description = "这种血清提取自所谓“更伟大”的血肉魔像的骨髓之中，只要有了它，再虚弱的人也能重返体能巅峰。看啊，大先知的扭曲愿景，已经突破了束缚，成为了现实！";
+		this.m.Description = "这种血清提取自所谓的“大型血肉魔像”的骨髓之中，只要有了它，再虚弱的人也能拥有巅峰体魄。看啊，大先知的扭曲愿景，已经突破了束缚，成为了现实！";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_43.png";
 		this.m.Value = 0;
