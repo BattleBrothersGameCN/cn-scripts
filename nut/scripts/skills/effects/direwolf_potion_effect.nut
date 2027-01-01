@@ -38,7 +38,7 @@ this.direwolf_potion_effect <- this.inherit("scripts/skills/skill", {
 				id = 11,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = "攻击未命中时会退还 [color=" + this.Const.UI.Color.PositiveValue + "]50%[/color] 疲劳值"
+				text = "攻击未命中时会返还本次攻击所消耗的 [color=" + this.Const.UI.Color.PositiveValue + "]50%[/color] 疲劳值"
 			},
 			{
 				id = 12,

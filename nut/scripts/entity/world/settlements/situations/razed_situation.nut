@@ -17,12 +17,12 @@ this.razed_situation <- this.inherit("scripts/entity/world/settlements/situation
 
 	function getAddedString( _s )
 	{
-		return _s + "现在有" + this.m.Name;
+		return _s + "现在被" + this.m.Name;
 	}
 
 	function getRemovedString( _s )
 	{
-		return _s + "不再有" + this.m.Name;
+		return _s + "不再被" + this.m.Name;
 	}
 
 	function onAdded( _settlement )

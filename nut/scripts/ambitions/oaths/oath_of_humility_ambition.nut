@@ -11,7 +11,7 @@ this.oath_of_humility_ambition <- this.inherit("scripts/ambitions/oaths/oath_amb
 		this.m.SuccessButtonText = "{为了小安瑟姆！ | 执誓者万岁！ | 给渡誓者以死亡！}";
 		this.m.OathName = "谦逊誓言";
 		this.m.OathBoonText = "你的所有战团成员获得[color=" + this.Const.UI.Color.PositiveValue + "]+10%[/color] 经验值。";
-		this.m.OathBurdenText = "完成合同获取的赏金减少[color=" + this.Const.UI.Color.NegativeValue + "]25%[/color] 。";
+		this.m.OathBurdenText = "完成合同获取的赏金减少[color=" + this.Const.UI.Color.NegativeValue + "]25%[/color]。";
 	}
 
 	function getRenownOnSuccess()

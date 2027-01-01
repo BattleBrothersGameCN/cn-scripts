@@ -101,7 +101,7 @@ this.alp_captured_in_hole_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Beastslayer != null)
 				{
 					this.Options.push({
-						Text = "%beastslayer%，你是这方面的专家。 你怎么看？",
+						Text = "%beastslayer%，你是这方面的专家。你怎么看？",
 						function getResult( _event )
 						{
 							return "F";
@@ -120,7 +120,7 @@ this.alp_captured_in_hole_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "让我们回到路上.",
+					Text = "让我们回到路上。",
 					function getResult( _event )
 					{
 						return 0;
@@ -162,7 +162,7 @@ this.alp_captured_in_hole_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "让我们回到路上.",
+					Text = "让我们回到路上。",
 					function getResult( _event )
 					{
 						return 0;

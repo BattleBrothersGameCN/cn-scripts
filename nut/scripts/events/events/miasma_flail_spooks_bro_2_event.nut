@@ -9,7 +9,7 @@ this.miasma_flail_spooks_bro_2_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 9999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "%terrainImage%{你看到%hauntedbrother%正紧紧盯着大先知的链枷。玻璃球里充满了雾气，那名佣兵用他的舌头舔舐着上面凝结的水珠。手扶住剑柄，你问他想干什么，他顿时愣住，眼睛瞪得大大的，像个意识到自己出工晚了惊醒的人一样，猛地向后退去。%SPEECH_ON%啊噢！我操？怎么……我不是在睡觉么，当时……操！%SPEECH_OFF%你记得有人说过，只要没人看着，那武器就会低声说着什么，时不时就会勾住谁的耳朵……}",
+			Text = "%terrainImage%{你看到%hauntedbrother%正紧紧盯着大先知的链枷。玻璃球里充满了雾气，那名佣兵用他的舌头舔舐着上面凝结的水珠。手扶住剑柄，你问他想干什么，他顿时愣住，眼睛瞪得大大的，像个猛然惊醒、发觉自己出工迟了的人一样，猛地向后退去。%SPEECH_ON%啊噢！我操？怎么……我不是在睡觉么，当时……操！%SPEECH_OFF%你记得有人说过，只要没人看着，那武器就会低声说着什么，时不时就会勾住谁的耳朵……}",
 			Image = "",
 			List = [],
 			Characters = [],

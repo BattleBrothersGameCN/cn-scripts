@@ -39,7 +39,7 @@ this.artifact_reliquary_enter_event <- this.inherit("scripts/events/event", {
 			{
 				if (this.World.Statistics.getFlags().get("ReliquaryFightDefeated"))
 				{
-					this.Text = "[img]gfx/ui/events/event_182.png[/img]{你又踏进了那片碗状的土地上，血肉魔像早已在悬崖边缘上就位。大先知手持怪杖站在正中，狞笑着说。%SPEECH_ON%欢迎回来。好好品尝我的母爱吧。%SPEECH_OFF%}";
+					this.Text = "[img]gfx/ui/events/event_182.png[/img]{你又踏进了那片碗形凹地，血肉魔像早已在悬崖边缘上就位。大先知手持怪杖站在正中，狞笑着说。%SPEECH_ON%欢迎回来。好好品尝我的母爱吧。%SPEECH_OFF%}";
 					this.Options = [
 						{
 							Text = "这狗娘养的……",
@@ -95,7 +95,7 @@ this.artifact_reliquary_enter_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Victory",
-			Text = "[img]gfx/ui/events/event_182.png[/img]{大先知身负重伤，躺倒在自己造物的血污当中。他的头盔遮住了脖颈，但你只是蹲下，像是撬桶盖一样，轻易把剑插进头盔底下。他咳出一口血沫。%SPEECH_ON%你杀不死我的，你杀不死自然母亲。%SPEECH_OFF%你点头，把剑从他的下巴插入，直到听到剑尖撞到头盔顶的声音才停止。鲜血从护颈里流了出来。你起身说道，%SPEECH_ON%我就是自然母亲。%SPEECH_OFF%%randombrother%笑了。%SPEECH_ON%说得好，队长。但细想想好像又有点蠢 —%SPEECH_OFF%你打断了他，让你的手下好好搜刮一下这个地方，他也不例外。这么一座哥特庄园肯定会让你不虚此行。至于大先知那闪着绿光的法杖，一并收进库存。正当你打算离开的时候，一群“血肉魔像”逃出了这座哥特庄园，跑到了荒野之中。造物者虽然已死，但你或许还能遇到他的造物。}",
+			Text = "[img]gfx/ui/events/event_182.png[/img]{大先知身负重伤，躺倒在自己造物的血污当中。他的头盔遮住了脖颈，但你只是蹲下，像用匕首挑起水桶一样，轻易把剑插进头盔底下。他咳出一口血沫。%SPEECH_ON%你杀不死我的，你杀不死自然母亲。%SPEECH_OFF%你点头，把剑从他的下巴插入，直到听到剑尖撞到头盔顶的声音才停止。鲜血从护颈里流了出来。你起身说道，%SPEECH_ON%我就是自然母亲。%SPEECH_OFF%%randombrother%笑了。%SPEECH_ON%说得好，队长。但细想想好像又有点蠢 —%SPEECH_OFF%你打断了他，让你的手下好好搜刮一下这个地方，他也不例外。这么一座哥特庄园肯定会让你不虚此行。至于大先知那闪着绿光的法杖，一并收进库存。正当你打算离开的时候，有人来报，说一群“血肉魔像”逃出了这座哥特庄园，跑到了荒野之中。造物者虽然已死，但你或许还能遇到他的造物。}",
 			Image = "",
 			List = [],
 			Characters = [],

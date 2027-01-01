@@ -138,7 +138,7 @@ this.spartan_should_eat_more_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_05.png[/img] 你命令他吃饭，他照做了。 一开始，他似乎很不情愿，但咬了几口后，他就一头埋进碗里，狼吞虎咽地吃得满嘴肉汁，脸颊上还沾着玉米粒。 他高兴得几乎要发疯了。 你提醒他食物是多么好吃。 就你个人而言，你认为这肉煮得有点过头了。",
+			Text = "[img]gfx/ui/events/event_05.png[/img] 你命令他吃饭，他照做了。 一开始，他似乎很不情愿，但咬了几口后，他就一头埋进碗里，狼吞虎咽地吃得满嘴肉汁，脸颊上还沾着玉米粒。 他高兴得几乎要发疯了。 你让他想起了食物原来可以这么好吃。 就你个人而言，你认为这肉煮得有点过头了。",
 			Image = "",
 			List = [],
 			Characters = [],

@@ -11,7 +11,7 @@ this.melon_thief_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 999999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_43.png[/img]你看见了一群闹哄哄的村民从前方走来。 他们一群人抬着棵倒下的树木就像一群蚂蚁抬着和它们身形相差巨大的甲虫。 一个蒙着眼、戴着镣铐的男人跨坐在树干上。 当人群慢慢靠近，浓烈的酒味从那些村民身上传来，那感觉就和直面从不断翻滚的沼泽冲出来的臭气一般。\n\n %otherbro% 询问这乱哄哄的人群他们要去哪里。 一个蓄着胡须的汉子突然转向你们，脚跟和脚尖同时行动就像一个不协调的木偶。%SPEECH_ON%哦！我们要去给他浇沥青、粘羽毛，就是这个，这个，呃…%SPEECH_OFF%那闹哄哄的人群里面有人大喊着“偷水果的色鬼！”。 那大汉打了个响指。%SPEECH_ON%没错！这个偷瓜贼就要受到，呃……应有的惩罚了。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_43.png[/img]你看见了一群闹哄哄的村民从前方走来。 他们醉醺醺地抬着一棵砍倒的树，就像一群蚂蚁抬着和它们身形相差巨大的甲虫。 一个蒙着眼、戴着镣铐的男人跨坐在树干上。 当人群慢慢靠近，浓烈的酒味从那些村民身上传来，那感觉就和直面从不断翻滚的沼泽冲出来的臭气一般。\n\n %otherbro% 询问这乱哄哄的人群他们要去哪里。 一个蓄着胡须的汉子突然转向你们，脚跟和脚尖同时着地，猛地刹住脚步，就像一个不协调的木偶。%SPEECH_ON%哦！我们要去给他浇沥青、粘羽毛，就是这个，这个，呃…%SPEECH_OFF%那闹哄哄的人群里面有人大喊着“偷水果的色鬼！”。 那大汉打了个响指。%SPEECH_ON%没错！这个偷瓜贼就要受到，呃……应有的惩罚了。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Options = [
@@ -76,7 +76,7 @@ this.melon_thief_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_43.png[/img]你问那个被绑在树上的男人有什么想要说的，如果有的话。 他耸耸肩说。%SPEECH_ON%一个男人和一个瓜之间发生的事是他们的事情和别人无关。 没有伤害，没有违法。%SPEECH_OFF%那个汉子用棍子狠狠的抽打了那个人。%SPEECH_ON%别胡扯，直接告诉这个家伙，告诉他你干了什么！%SPEECH_OFF%瓜人叹了口气，点了点头。%SPEECH_ON%好吧，既然没得谈了，我又被架在这上头，连沥青味儿都闻着了，那我就实话实说好了。 我上了一个瓜并且真的很舒服。%SPEECH_OFF%人群中发出骂声和嘘声而你的士兵们却在彼此之间开怀大笑。",
+			Text = "[img]gfx/ui/events/event_43.png[/img]你问那个被绑在树上的男人有什么想要说的，如果有的话。 他耸耸肩说。%SPEECH_ON%一个男人和一个瓜之间发生的事是他们的事情，和别人无关。 没有伤害，没有违法。%SPEECH_OFF%那个汉子用棍子狠狠地抽打了那个人。%SPEECH_ON%别胡扯，直接告诉这个家伙，告诉他你干了什么！%SPEECH_OFF%瓜人叹了口气，点了点头。%SPEECH_ON%好吧，既然没得谈了，我又被架在这上头，连沥青味儿都闻着了，那我就实话实说好了。 我上了一个瓜并且真的很舒服。%SPEECH_OFF%人群中发出骂声和嘘声，而你的士兵们却在彼此之间开怀大笑。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -171,8 +171,8 @@ this.melon_thief_event <- this.inherit("scripts/events/event", {
 				_event.m.Dude.getSprite("head").setBrush("bust_head_03");
 				_event.m.Dude.getBackground().m.RawDescription = "%name%只不过是个普通的偷瓜贼 —— 别人问起来你总是这么说。";
 				_event.m.Dude.getBackground().buildDescription(true);
-				_event.m.Dude.improveMood(1.0, "用甜瓜满足他的需要");
-				_event.m.Dude.worsenMood(0.5, "差点被涂上沥青和羽毛");
+				_event.m.Dude.improveMood(1.0, "用瓜满足了自己的需要");
+				_event.m.Dude.worsenMood(0.5, "差点被浇上沥青、粘满羽毛");
 
 				if (_event.m.Dude.getItems().getItemAtSlot(this.Const.ItemSlot.Mainhand) != null)
 				{

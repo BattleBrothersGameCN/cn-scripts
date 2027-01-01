@@ -108,7 +108,7 @@ this.cat_on_tree_event <- this.inherit("scripts/events/event", {
 			function start( _event )
 			{
 				this.Characters.push(_event.m.Archer.getImagePath());
-				_event.m.Archer.worsenMood(1.0, "不小心射中了一只小女孩的宠物猫");
+				_event.m.Archer.worsenMood(1.0, "不小心射中了一个小女孩的宠物猫");
 
 				if (_event.m.Archer.getMoodState() < this.Const.MoodState.Neutral)
 				{

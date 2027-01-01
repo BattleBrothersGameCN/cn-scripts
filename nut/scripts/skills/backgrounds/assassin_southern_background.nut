@@ -8,7 +8,7 @@ this.assassin_southern_background <- this.inherit("scripts/skills/backgrounds/ch
 		this.m.Icon = "ui/backgrounds/background_53.png";
 		this.m.BackgroundDescription = "刺客必须腿脚利索，精于武器使用。";
 		this.m.GoodEnding = "刺客%name%带着一大箱子的黄金离开了%companyname%远走他乡。 你听说，他在南方诸王国以东的群山中建造了一座城堡。你不确定此事的真假，但近来丧命的维齐尔和领主都越来越多了。";
-		this.m.BadEnding = "你从%companyname%退休后不久，%name%就消失了。这名刺客也许不想被人找到，谁也不知道他身在何处。有时你会向旁人坦言，真希望自己当初没雇过他。说不定他一直跟踪着、伺机要杀的人就是你，这个恐怖的想法在你的脑海中挥之不去，你常常睡不合眼，寻找带着弯刃匕首的黑衣人。";
+		this.m.BadEnding = "你从%companyname%退休后不久，%name%就消失了。这名刺客也许不想被人找到，谁也不知道他身在何处。有时你会向旁人坦言，真希望自己当初没雇过他。说不定他一直跟踪着、伺机要杀的人就是你，这个恐怖的想法在你的脑海中挥之不去，许多个夜晚，你连睡觉都睁着一只眼，提防着带着弯刃匕首的黑衣人。";
 		this.m.HiringCost = 800;
 		this.m.DailyCost = 25;
 		this.m.Excluded = [

@@ -9,7 +9,7 @@ this.greenskins_situation <- this.inherit("scripts/entity/world/settlements/situ
 		this.m.Icon = "ui/settlement_status/settlement_effect_01.png";
 		this.m.Rumors = [
 			"我听说卑鄙的绿皮在 %settlement% 到处劫掠！是真的吗？我希望他们不要过来…",
-			"你看见夜空中的烟柱了吗？它们从 %settlement% 升起，绿皮在那里焚烧和掠夺乡村。",
+			"你看见傍晚天空中的烟柱了吗？它们从 %settlement% 升起，绿皮在那里焚烧和掠夺乡村。",
 			"来，瞧瞧我这只手还剩下什么！前阵子碰上绿皮，手指全没了，这只手也算废了。听说它们又回来了，咱们说话这会儿，它们就在%settlement%附近劫掠呢。"
 		];
 	}

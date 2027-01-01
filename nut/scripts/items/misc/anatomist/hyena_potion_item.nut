@@ -53,7 +53,7 @@ this.hyena_potion_item <- this.inherit("scripts/items/misc/anatomist/anatomist_p
 			id = 11,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "受到的流血伤害减少  [color=" + this.Const.UI.Color.NegativeValue + "]50%[/color]"
+			text = "受到的流血伤害减少 [color=" + this.Const.UI.Color.NegativeValue + "]50%[/color]"
 		});
 		result.push({
 			id = 65,

@@ -906,7 +906,7 @@ this.tactical_entity_manager <- {
 
 		if (!entity.isHiddenToPlayer())
 		{
-			this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(entity) + " 从死亡中复活");
+			this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(entity) + "从死亡中复活");
 		}
 
 		return entity;

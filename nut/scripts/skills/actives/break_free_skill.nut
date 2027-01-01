@@ -64,7 +64,7 @@ this.break_free_skill <- this.inherit("scripts/skills/skill", {
 				id = 4,
 				type = "text",
 				icon = "ui/icons/melee_skill.png",
-				text = "基于近战技能，成功率为 [color=" + this.Const.UI.Color.PositiveValue + "]" + this.getChance() + "%[/color] 。每次失败尝试都将提高后续成功率。"
+				text = "基于近战技能，成功率为 [color=" + this.Const.UI.Color.PositiveValue + "]" + this.getChance() + "%[/color]。每次失败尝试都将提高后续成功率。"
 			}
 		];
 	}

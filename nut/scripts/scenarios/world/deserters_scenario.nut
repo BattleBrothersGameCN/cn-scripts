@@ -19,7 +19,7 @@ this.deserters_scenario <- this.inherit("scripts/scenarios/world/starting_scenar
 		_bro.setStartValuesEx([
 			"deserter_background"
 		]);
-		_bro.worsenMood(1.0, "从一场血战拖到下一场");
+		_bro.worsenMood(1.0, "被拖着打完一场血战又打下一场");
 		_bro.improveMood(1.5, "从军中逃了出来");
 		_bro.m.HireTime = this.Time.getVirtualTimeF();
 		_bro.m.Talents = [];

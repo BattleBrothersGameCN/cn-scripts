@@ -87,7 +87,7 @@ this.civilwar_deserter_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "回你自己家去吧，士兵。",
+					Text = "回家找你的家人去吧，士兵。",
 					function getResult( _event )
 					{
 						this.World.getTemporaryRoster().clear();
@@ -106,7 +106,7 @@ this.civilwar_deserter_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_02.png[/img]{你命令去营救那个囚犯。 其中一个对方士兵立刻自信地拔出了剑，随后就因为这错误的自信被砍翻了。 另一个士兵，看起来头脑清醒，已经跑掉了。 毫无疑问，他会告诉 %noblehouse% 你们在这的所作所为。 获救的囚犯来见你，单膝跪地向你鞠躬。%SPEECH_ON%谢谢你，佣兵。从今天起，直到我咽下最后一口气，我都将为你而战。%SPEECH_OFF% | 在你看来，这两个行刑者不太可能放弃他们的贵族阵营而加入你。 但是，如果你放了那个囚犯，他很可能会站在你这边与你一同作战。 所以你下令营救他。 其中一个敌方士兵拔出他的剑，宣誓效忠 %noblehouse%。这是他这辈子做的最后一件事了。 另一个士兵逃走了。 也许你本可以招募他，但考虑到他的搭档被迅速杀害，他不太可能回来。 他很可能会把你在这里的行为告诉他的上级。\n\n 你去找被释放的囚犯。 他连忙鞠了一躬，提出要加入 %companyname%。 | 你命令士兵放了那个人。 一个人大笑起来，只是收紧套在他脖子上的绞索，然后开始吊起他。%randombrother% 跳到前面，将行刑者击倒在地。 他抄起石头猛砸那人的脸，另一名士兵趁机逃走了。 毫无疑问，那个逃兵会告诉他的指挥官你在这里做了什么。\n\n 获释后，被释放的囚犯亲自来向你鞠躬，表示将对你效忠来作为报答。}",
+			Text = "[img]gfx/ui/events/event_02.png[/img]{你命令去营救那个囚犯。 其中一个对方士兵立刻自信地拔出了剑，随后就因为这错误的自信被砍翻了。 另一个士兵，看起来头脑清醒，已经跑掉了。 毫无疑问，他会告诉 %noblehouse% 你们在这的所作所为。 获救的囚犯来见你，单膝跪地向你鞠躬。%SPEECH_ON%谢谢你，佣兵。从今天起，直到我咽下最后一口气，我都将为你而战。%SPEECH_OFF% | 在你看来，这两个行刑者不太可能放弃他们的贵族阵营而加入你。 但是，如果你放了那个囚犯，他很可能会站在你这边与你一同作战。 所以你下令营救他。 其中一个敌方士兵拔出他的剑，宣誓效忠 %noblehouse%。这是他这辈子做的最后一件事了。 另一个士兵逃走了。 也许你本可以招募他，但考虑到他的搭档被迅速杀害，他不太可能回来。 他很可能会把你在这里的行为告诉他的上级。\n\n 你去找被释放的囚犯。 他连忙鞠了一躬，提出要加入 %companyname%。 | 你命令士兵放了那个人。 一个人大笑起来，只是收紧套在他脖子上的绞索，然后开始吊起他。%randombrother% 跳到前面，将行刑者击倒在地。 他抄起石头猛砸那人的脸，另一名士兵趁机逃走了。 毫无疑问，他会告诉他的指挥官你在这里做了什么。\n\n 获释后，被释放的囚犯亲自来向你鞠躬，表示将对你效忠来作为报答。}",
 			Banner = "",
 			Characters = [],
 			List = [],
@@ -123,7 +123,7 @@ this.civilwar_deserter_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "回你自己家去吧，士兵。",
+					Text = "回家找你的家人去吧，士兵。",
 					function getResult( _event )
 					{
 						this.World.getTemporaryRoster().clear();

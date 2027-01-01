@@ -18,12 +18,12 @@ this.raided_situation <- this.inherit("scripts/entity/world/settlements/situatio
 
 	function getAddedString( _s )
 	{
-		return _s + "有" + this.m.Name;
+		return _s + "已经" + this.m.Name;
 	}
 
 	function getRemovedString( _s )
 	{
-		return _s + "不再有" + this.m.Name;
+		return _s + "不再" + this.m.Name;
 	}
 
 	function onAdded( _settlement )

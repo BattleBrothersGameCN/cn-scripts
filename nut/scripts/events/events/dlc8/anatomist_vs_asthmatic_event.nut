@@ -24,7 +24,7 @@ this.anatomist_vs_asthmatic_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "去做吧，必要时不考虑手段。",
+					Text = "去做吧，有必要的话，什么手段都可以用。",
 					function getResult( _event )
 					{
 						return "D";

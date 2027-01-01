@@ -2,7 +2,7 @@ this.abandoned_fortress_location <- this.inherit("scripts/entity/world/location"
 	m = {},
 	function getDescription()
 	{
-		return "旧要塞遗迹。 它看起来完全被遗弃了。";
+		return "旧要塞遗迹。它看起来完全被遗弃了。";
 	}
 
 	function create()

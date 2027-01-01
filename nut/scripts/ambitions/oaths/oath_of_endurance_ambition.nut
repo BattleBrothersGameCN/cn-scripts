@@ -11,7 +11,7 @@ this.oath_of_endurance_ambition <- this.inherit("scripts/ambitions/oaths/oath_am
 		this.m.SuccessButtonText = "{为了小安瑟姆！ | 执誓者万岁！ | 给渡誓者以死亡！}";
 		this.m.OathName = "坚韧誓言";
 		this.m.OathBoonText = "你的所有战团成员每回合额外恢复[color=" + this.Const.UI.Color.PositiveValue + "]+3[/color] 疲劳值。";
-		this.m.OathBurdenText = "你在每场战斗中最多出动 [color=" + this.Const.UI.Color.NegativeValue + "]10[/color] 人.";
+		this.m.OathBurdenText = "你在每场战斗中最多出动 [color=" + this.Const.UI.Color.NegativeValue + "]10[/color] 人。";
 	}
 
 	function getRenownOnSuccess()

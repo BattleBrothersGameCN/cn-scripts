@@ -43,7 +43,7 @@ this.greenskins_caravan_ambush_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_48.png[/img]{你不会为了战术上的优势而牺牲这些无辜的人！ 你命令士兵现在就进攻。 地精一听到声音就转过身来。 在远处，农民们看到前方的危险，纷纷撤离。 看来你已经救了他们，但现在你必须面对整个地精军团！}",
+			Text = "[img]gfx/ui/events/event_48.png[/img]{你不会为了战术上的优势而牺牲这些无辜的人！ 你命令士兵现在就进攻。 地精一听到声音就转过身来。 在远处，农民们看到前方的危险，纷纷撤离。 看来你已经救了他们，但现在你必须面对整群地精！}",
 			Banner = "",
 			Characters = [],
 			Options = [
@@ -164,19 +164,19 @@ this.greenskins_caravan_ambush_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/items/" + item.getIcon(),
-					text = "你获得了一个 " + item.getName()
+					text = "你获得了一个" + item.getName()
 				});
 			}
 
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_75.png[/img]{无论如何，这事情都与你无关。 你悄悄离开了现场，虽然有几个兄弟很不安，你让那些贫苦的农民遭受了如此可怕的命运，尤其是当整个王国都在试图在这些绿色野蛮人下生存的时候。}",
+			Text = "[img]gfx/ui/events/event_75.png[/img]{无论如何，这事情都与你无关。 你悄悄离开了现场，不过有几个兄弟对你让那些贫苦的农民遭受如此可怕的命运感到很不安，尤其是当整个王国都在试图从这些绿色野蛮人手中求生的时候。}",
 			Banner = "",
 			Characters = [],
 			Options = [
 				{
-					Text = "没事的。",
+					Text = "别往心里去了。",
 					function getResult( _event )
 					{
 						return 0;
@@ -192,7 +192,7 @@ this.greenskins_caravan_ambush_event <- this.inherit("scripts/events/event", {
 				{
 					if (this.Math.rand(1, 100) <= 25)
 					{
-						bro.worsenMood(1.0, "对你逃避战争让农民死去感到失望");
+						bro.worsenMood(1.0, "对你逃避战斗让农民死去感到失望");
 
 						if (bro.getMoodState() <= this.Const.MoodState.Neutral)
 						{

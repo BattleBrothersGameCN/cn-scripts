@@ -43,7 +43,7 @@ this.master_no_use_apprentice_event <- this.inherit("scripts/events/event", {
 				_event.m.Dude.setStartValuesEx([
 					"apprentice_background"
 				]);
-				_event.m.Dude.getBackground().m.RawDescription = "%name%师从一位剑术大师，是个不耐烦的学生，精神毅力不足以面对大师之路上的考验和磨练。但他付出的筋骨之劳远远足以补心志之苦。你和他的“雇佣关系”更像是你从那老人手上接过了他。";
+				_event.m.Dude.getBackground().m.RawDescription = "%name%师从一位剑术大师，是个不耐烦的学生，精神毅力不足以面对大师之路上的考验和磨练。但他付出的努力足以弥补意志上的不足，还有富余。你和他的“雇佣关系”更像是你从那老人手上接过了他。";
 				_event.m.Dude.getBackground().buildDescription(true);
 				this.Characters.push(_event.m.Dude.getImagePath());
 			}

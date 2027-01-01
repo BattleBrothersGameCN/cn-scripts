@@ -73,7 +73,7 @@ this.raiders_origin_redemption_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/relations.png",
-					text = "你与" + _event.m.NobleHouse.getName() + "改善"
+					text = "你与" + _event.m.NobleHouse.getName() + "的关系改善"
 				});
 			}
 

@@ -641,7 +641,7 @@ this.tavern_building <- this.inherit("scripts/entity/world/settlements/buildings
 			if ((b.getLastDrinkTime() == 0 || this.Time.getVirtualTimeF() - b.getLastDrinkTime() > this.World.getTime().SecondsPerDay) && this.Math.rand(1, 100) <= 35)
 			{
 				b.setLastDrinkTime(this.Time.getVirtualTimeF());
-				b.improveMood(this.Const.MoodChange.DrunkAtTavern, "在战团中喝醉了");
+				b.improveMood(this.Const.MoodChange.DrunkAtTavern, "与战团一起喝醉了");
 				result.Result.push({
 					Icon = this.Const.MoodStateIcon[b.getMoodState()],
 					Text = b.getName() + this.Const.MoodStateEvent[b.getMoodState()]

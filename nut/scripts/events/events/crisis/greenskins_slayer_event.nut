@@ -26,7 +26,7 @@ this.greenskins_slayer_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "不了，谢谢，我们没事。",
+					Text = "不了，谢谢，我们不需要。",
 					function getResult( _event )
 					{
 						this.World.getTemporaryRoster().clear();

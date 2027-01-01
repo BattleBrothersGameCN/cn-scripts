@@ -16,7 +16,7 @@ this.noble_more_pay_lowborn_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "我保证你的工资不低于他。",
+					Text = "我保证你的工资不低于他的。",
 					function getResult( _event )
 					{
 						return "B";
@@ -49,7 +49,7 @@ this.noble_more_pay_lowborn_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_64.png[/img]你不一定同意他的看法，但同时你也能看到拒绝这个请求可能会导致一些前所未见的问题。在花名册上划上几笔，你给 %noble% 分配了更高的工资，并告诉他下一个发薪日将会提高他的工资。 那个人终于将眼睛转向你并且向你深深的鞠了一躬。%SPEECH_ON%你做了一个正确的决定。%SPEECH_OFF%他转过身来保持着那副高傲的身姿大步走了出去。",
+			Text = "[img]gfx/ui/events/event_64.png[/img]你不一定同意他的看法，但同时你也能看到拒绝这个请求可能会导致一些前所未见的问题。在花名册上划上几笔，你给 %noble% 分配了更高的工资，并告诉他下次发薪时他的钱袋会更沉些。 那个人终于将眼睛转向你并且向你深深地鞠了一躬。%SPEECH_ON%你做了一个正确的决定。%SPEECH_OFF%他转过身来保持着那副高傲的身姿大步走了出去。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -88,7 +88,7 @@ this.noble_more_pay_lowborn_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_64.png[/img]你叫那个人看着你。 他慢慢与你对视。 在他的注视下，你解释了现在的情况。%SPEECH_ON%我按资历和实战经验发薪，而不是你在签署合同之前的身份。 我不在意你之前是个牧羊人还是其他什么的，只要你会挥剑战斗我就给你报酬，要是你剑使得比别人好，我敢保证，你绝对会比别人得到的更多！ 你还有什么不明白的地方？%SPEECH_OFF%%noble% 强压着怒火，脸颊不断抽动。 他咬着牙说。%SPEECH_ON%没有，先生。%SPEECH_OFF%你挥了挥手腕，示意让他离开。 他匆忙地离开了，他原本笔直的站姿瞬间就垮了下来。",
+			Text = "[img]gfx/ui/events/event_64.png[/img]你叫那个人看着你。 他慢慢与你对视。 在他的注视下，你解释了现在的情况。%SPEECH_ON%我按资历和实战经验发薪，而不是你在签署合同之前的身份。 我不在意你之前是个牧羊人还是其他什么的，只要你会挥剑战斗，我就给你报酬，要是你剑使得比别人好，我敢保证，你绝对会比别人挣得更多！ 你还有什么不明白的地方？%SPEECH_OFF%%noble% 强压着怒火，脸颊不断抽动。 他咬着牙说。%SPEECH_ON%没有，先生。%SPEECH_OFF%你挥了挥手腕，示意让他离开。 他匆忙地离开了，他原本笔直的站姿瞬间就垮了下来。",
 			Image = "",
 			List = [],
 			Characters = [],

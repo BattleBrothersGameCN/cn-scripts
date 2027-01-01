@@ -23,7 +23,7 @@ this.captured_oathbringer_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "折磨他。",
+					Text = "拷问他。",
 					function getResult( _event )
 					{
 						return this.Math.rand(1, 100) <= 80 ? "C" : "D";

@@ -36,7 +36,7 @@ this.hyena_potion_effect <- this.inherit("scripts/skills/skill", {
 				id = 11,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = "受到的流血伤害减少  [color=" + this.Const.UI.Color.NegativeValue + "]50%[/color]"
+				text = "受到的流血伤害减少 [color=" + this.Const.UI.Color.NegativeValue + "]50%[/color]"
 			},
 			{
 				id = 12,

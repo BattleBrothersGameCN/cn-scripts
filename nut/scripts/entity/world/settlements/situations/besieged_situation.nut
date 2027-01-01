@@ -8,8 +8,8 @@ this.besieged_situation <- this.inherit("scripts/entity/world/settlements/situat
 		this.m.Description = "这地方正在遭受敌军围攻，或是刚刚解围。城里损毁严重，补给紧缺，许多人丢了性命。";
 		this.m.Icon = "ui/settlement_status/settlement_effect_13.png";
 		this.m.Rumors = [
-			"岩石和火箭掠过天空，燃烧的热油飞溅，饿殍遍地－这就是围城。你可以去 %settlement% 看个仔细。",
-			"我年轻时曾在 %randomnoble%的军队服役。最惨的是我们参加过的一场围城战，一打就是几个月。很遗憾现在%settlement%又发生了这种事。",
+			"岩石和火箭掠过天空，燃烧的热油飞溅，饿殍遍地——这就是围城。你可以去 %settlement% 看个仔细。",
+			"我年轻时曾在%randomnoble%的军队服役。最惨的是我们参加过的一场围城战，一打就是几个月。很遗憾现在%settlement%又发生了这种事。",
 			"听说了吗？%settlement% 被包围了！可怜那儿的人要倒大霉了。"
 		];
 		this.m.IsStacking = false;

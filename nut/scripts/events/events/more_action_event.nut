@@ -41,7 +41,7 @@ this.more_action_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_64.png[/img]你点了点头。%SPEECH_ON%我了解了。你们两个是钟情于战斗的人。 你们甚至让我想起了我自己，不过凭你们这身手，真要拿咱们来比，我敢保证，显得更体面的只会是我。 你们都是好战士，但是打不打这几场仗，你们的报酬都一样，对吧？ 为什么这么担心战斗？ 它们总归会来的。我花钱雇你们，可不是要你们坐着，而是要你们随时准备站起来。%SPEECH_OFF%那两人互相交流了一下眼神然后耸耸肩点了点头。 他们一同起身。%SPEECH_ON%你是对的，先生。 到时候我们一定准备好挺身而出，为你战斗！%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_64.png[/img]你点了点头。%SPEECH_ON%我了解了。你们两个是钟情于战斗的人。 你们甚至让我想起了我自己，不过凭你们这身手，真要拿咱们来比，我敢保证，显得更体面的只会是我。 你们都是好战士，但是打不打这几场仗，你们的报酬都一样，对吧？ 何必担心没仗打？ 仗总归会有的。我花钱雇你们，可不是要你们坐着，而是要你们随时准备站起来。%SPEECH_OFF%那两人互相交流了一下眼神然后耸耸肩点了点头。 他们一同起身。%SPEECH_ON%你是对的，先生。 到时候我们一定准备好挺身而出，为你战斗！%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -105,7 +105,7 @@ this.more_action_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_64.png[/img]你站起来并且用手掌撑着桌子看着他们。%SPEECH_ON%你们想要战斗？%SPEECH_OFF%这两个男人交换了下眼神并且快速的对你点了点头。%SPEECH_ON%那就让你们打个痛快！佣兵们，别怕宝剑一直藏在鞘里。时机一到，我定会给你们找场好仗打！%SPEECH_OFF%他们站起身来，和你握手。 当他们离开帐篷的时候还不忘对你说谢谢。 他们一走你就在地图上面寻找最近的出气筒。",
+			Text = "[img]gfx/ui/events/event_64.png[/img]你站起来并且用指关节抵着桌面看着他们。%SPEECH_ON%你们想要战斗？%SPEECH_OFF%这两个男人交换了下眼神并且快速地对你点了点头。%SPEECH_ON%那就让你们打个痛快！佣兵们，别怕宝剑一直藏在鞘里。时机一到，我定会给你们找场好仗打！%SPEECH_OFF%他们站起身来，和你握手。 当他们离开帐篷的时候还不忘对你说谢谢。 他们一走你就在地图上面寻找最近的出气筒。",
 			Image = "",
 			List = [],
 			Characters = [],

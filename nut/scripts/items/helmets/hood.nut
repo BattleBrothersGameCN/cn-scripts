@@ -5,7 +5,7 @@ this.hood <- this.inherit("scripts/items/helmets/helmet", {
 		this.helmet.create();
 		this.m.ID = "armor.head.hood";
 		this.m.Name = "兜帽";
-		this.m.Description = "一顶朴素兜帽，能抵御天气和擦伤。";
+		this.m.Description = "一顶朴素兜帽，能遮风挡雨，防止擦伤。";
 		this.m.ShowOnCharacter = true;
 		this.m.IsDroppedAsLoot = true;
 		this.m.HideHair = true;

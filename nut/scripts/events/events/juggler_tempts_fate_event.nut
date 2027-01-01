@@ -41,7 +41,7 @@ this.juggler_tempts_fate_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Fail1",
-			Text = "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% 把刀扔过营地。 锋刃在阳光下翻了个面，你看到一道光线闪过杂耍者的眼睛。 他眨眼睛的时间有点长，小刀都扎进他的肩膀了。 他又眨了一下眼睛，这下疼痛真的发作了。 不一会儿，%juggler% 被痛得倒在地上，痛苦地捂着伤口嚎叫。 几人上前帮助，其他人则在旁边大笑。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]%nonjuggler% 把刀扔过营地。 锋刃在阳光下翻了个面，你看到一道光线闪过杂耍者的眼睛。 他一眨眼，小刀就扎进了他的肩膀。 他又眨了一下眼睛，这下疼痛真的发作了。 不一会儿，%juggler% 痛得倒在地上，捂着伤口嚎叫。 几人上前帮助，其他人则在旁边大笑。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -87,7 +87,7 @@ this.juggler_tempts_fate_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Fail2",
-			Text = "[img]gfx/ui/events/event_05.png[/img]%juggler% 要的斧头被拿起来朝他扔去。 它以一种尴尬的角度旋转着，就好像那个故意扔它的人让它以一种不确定的方式摇摆着。 没预料到这个，这个杂耍者调整了一下身位，试图抓住那把乱了套的斧头柄，但是那把武器撞到了一把匕首上，划拉过他的肩膀。 他一下子就倒在了地上，刀子像阵雨似地落在他周围。 当一些人照料他的伤口时，另一些人却忍不住为他的痛苦而高兴。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]%juggler% 要的斧头被拿起来朝他扔去。 它以一种尴尬的角度旋转着，就好像扔斧头的人故意让它摇摆不定似的。 没预料到这个，这个杂耍者调整了一下身位，试图抓住那把乱了套的斧头柄，但是那把武器撞到了一把匕首上，划拉过他的肩膀。 他一下子就倒在了地上，刀子像阵雨似地落在他周围。 当一些人照料他的伤口时，另一些人却忍不住为他的痛苦而高兴。",
 			Image = "",
 			List = [],
 			Characters = [],

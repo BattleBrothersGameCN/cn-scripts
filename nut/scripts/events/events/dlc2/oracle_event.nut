@@ -72,7 +72,7 @@ this.oracle_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "让我们回到路上.",
+					Text = "让我们回到路上。",
 					function getResult( _event )
 					{
 						return 0;
@@ -101,7 +101,7 @@ this.oracle_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "让我们回到路上.",
+					Text = "让我们回到路上。",
 					function getResult( _event )
 					{
 						return 0;

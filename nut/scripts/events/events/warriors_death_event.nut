@@ -164,7 +164,7 @@ this.warriors_death_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "好…愿他们安息",
+					Text = "好…愿他们安息。",
 					function getResult( _event )
 					{
 						return 0;

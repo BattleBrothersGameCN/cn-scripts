@@ -154,7 +154,7 @@ this.bastard_assassin_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_33.png[/img]在你决定任何事之前，你问刺客收了多少钱来杀死这个私生子。 他左右摇晃着脑袋来计算数字。%SPEECH_ON%好吧，是…然后，扣除旅行时间，装备成本，找到那该死的家伙的时间，以及侦察你的营地，确定你是否愿意接受对话的时间…五千克朗。 如果你打算出同样的价钱，那要再多一点。 再多给一千克朗吧，这样你的帐单上就有六千克朗了。 你还想这么“谈”下去吗，嗯？%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_33.png[/img]在你决定任何事之前，你问刺客收了多少钱来杀死这个私生子。 他左右摇晃着脑袋来计算数字。%SPEECH_ON%好吧，是…然后，扣除旅行时间，装备成本，找到那该死的家伙的时间，以及侦察你的营地，确定你是否愿意接受对话的时间…五千克朗。 如果你打算出同样的价钱，那要再多一点。 再多给一千克朗吧，这样你的账单上就有六千克朗了。 你还想这么“谈”下去吗，嗯？%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -279,7 +279,7 @@ this.bastard_assassin_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Decline2",
-			Text = "[img]gfx/ui/events/event_33.png[/img]你把手放在剑柄上，拒绝了刺客的请求。他鼓起了掌。%SPEECH_ON%好吧，佣兵。也好。你用不着装腔作势。%SPEECH_OFF%他向你拿剑的手点了点头。%SPEECH_ON%如果我真想让那个私生子死，你认为我还会站在这里么？ 我是来谈的，我们谈过了。 我不干杀人的勾当了，看来连装得面不改色的本事也丢了。你看穿了我在虚张声势，那就到此为止吧。晚安，雇佣兵。%SPEECH_OFF%在你说出话之前，刺客就从帐篷里钻了出来。 你冲过去看他去了哪里，但你发现的只是黑夜。%bastard% 这个私生子看到你四处张望，还问你在干什么。 你微笑着告诉他休息一下，因为这对他来说绝对是值得的。 满脸疑惑，他耸耸肩。%SPEECH_ON%好的，呃，我想是的。多谢，队长。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_33.png[/img]你把手放在剑柄上，拒绝了刺客的请求。他鼓起了掌。%SPEECH_ON%好吧，佣兵。也好。你用不着装腔作势。%SPEECH_OFF%他向你拿剑的手点了点头。%SPEECH_ON%如果我真想让那个私生子死，你认为我还会站在这里么？ 我是来谈的，我们谈过了。 我不干杀人的勾当了，看来连装得面不改色的本事也丢了。你看穿了我在虚张声势，那就到此为止吧。晚安，雇佣兵。%SPEECH_OFF%在你说出话之前，刺客就从帐篷里钻了出去。 你冲过去看他去了哪里，但你发现的只是黑夜。%bastard% 这个私生子看到你四处张望，还问你在干什么。 你微笑着告诉他休息一下，因为这确实是他应得的。 满脸疑惑，他耸耸肩。%SPEECH_ON%好的，呃，我想是的。多谢，队长。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],

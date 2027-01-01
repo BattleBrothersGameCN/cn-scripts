@@ -9,7 +9,7 @@ this.historian_mysterious_text_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 99999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_57.png[/img]你遇见了一个被遗弃的小教堂。 蜘蛛们在它的裂缝处结网，鸟儿们在它的角落里筑巢。 里面的座位要么翻倒在地，要么已经被劈开做了柴火。 旧神肯定已经放弃了这个地方。\n\n %historian% 这个历史学家手里拿着几件看上去像沾满泥巴的木头的东西来到了你的身边。%SPEECH_ON%你能看看这个吗？古老的手稿！%SPEECH_OFF%他吹开卷轴上已经变黑的泥土和灰尘。%SPEECH_ON%你见过这么令人惊叹的东西吗？ 虽然我还不知道里面写了什么，但是这是一个非常有趣的发现！%SPEECH_OFF%好吧，随便了。",
+			Text = "[img]gfx/ui/events/event_57.png[/img]你遇见了一个被遗弃的小教堂。 蜘蛛们在它的裂缝处结网，鸟儿们在它的角落里筑巢。 里面的座位要么翻倒在地，要么已经被劈开做了柴火。 旧神肯定已经放弃了这个地方。\n\n %historian% 这个历史学家手里拿着几件看上去像沾满泥巴的木头的东西来到了你的身边。%SPEECH_ON%你能看看这个吗？古老的手稿！%SPEECH_OFF%他吹开卷轴上发黑的尘土和灰烬。%SPEECH_ON%你见过这么令人惊叹的东西吗？ 虽然我还不知道里面写了什么，但是这是一个非常有趣的发现！%SPEECH_OFF%好吧，随便了。",
 			Image = "",
 			Characters = [],
 			List = [],
@@ -44,7 +44,7 @@ this.historian_mysterious_text_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "去推广吧。",
+					Text = "发给弟兄们吧。",
 					function getResult( _event )
 					{
 						return 0;
@@ -72,7 +72,7 @@ this.historian_mysterious_text_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_15.png[/img]在你坐在这个被遗弃的神殿外的帐篷里的时候，历史学家 %historian% 不情愿地走进了你的帐篷。 在他的手里拿着几天之前他在小教堂里发现的那些卷轴。%SPEECH_ON%先生，呃，这些卷轴…它们很有趣。%SPEECH_OFF%你无聊地问了问它究竟有多“有趣”。他解释道。%SPEECH_ON%呃，它们是用一种非常古老的语言写的。 我对它不是很擅长，但是我能清楚地读懂这部分和那部分。%SPEECH_OFF%你问他接下来想干什么。%SPEECH_ON%我想念一念这些卷轴，但在开始前我需要壮壮胆。你能赏光见证这次诵读吗？ 我的老教授们在做任何大事之前都会这么做。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_15.png[/img]在你坐在这个被遗弃的神殿外的帐篷里的时候，历史学家 %historian% 不情愿地走进了你的帐篷。 他手里拿着几天之前他在小教堂里发现的那些卷轴。%SPEECH_ON%先生，呃，这些卷轴…它们很有趣。%SPEECH_OFF%你无聊地问了问它究竟有多“有趣”。他解释道。%SPEECH_ON%呃，它们是用一种非常古老的语言写的。 我不太精通这种语言，不过零星几处还是能读懂的。%SPEECH_OFF%你问他接下来想干什么。%SPEECH_ON%我想念一念这些卷轴，但在开始前我需要壮壮胆。你能赏光见证这次诵读吗？ 我的老教授们在做任何大事之前都会这么做。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -109,7 +109,7 @@ this.historian_mysterious_text_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_12.png[/img]%historian% 拿起了卷轴。 他舔了舔他的嘴唇，清了清他的喉咙，然后大声地朗读起来。 从他嘴里传出的词语你无法轻易的辨认。 它们听起来是如此的懒散，使得他就像一个刚刚从沉睡中被吵醒的人一样，而且还带来了那些栖息在梦境里的怪物。\n\n 他停了下来然后向上看去。%SPEECH_ON%就是这样。你感觉到什么了吗？%SPEECH_OFF%你挑了挑眉毛。感觉到什么？为什么要－\n\n 疯狂。你看见一团回旋的黑暗，外面缠绕着活生生的阴影。那些仍渴望以死求得终结的幽魂发出尖啸。其间又有怪物盘旋，龇牙咧嘴，吠叫不休，如同野兽般的傀儡师。它们的巨口直通深渊，森白的牙齿是这片天地间唯一的光。它们的笑容恰如畸形的弯月，竟要来吞噬群星。%SPEECH_ON%无知的凡人，汝可认为达库尔未曾听见？%SPEECH_OFF%你突然被 %historian%的尖叫惊醒。 他说各种怪物都出动了。你一刻也不敢耽搁，赶在已知和未知的地狱一齐降临前去警告弟兄们。",
+			Text = "[img]gfx/ui/events/event_12.png[/img]%historian% 拿起了卷轴。 他舔了舔他的嘴唇，清了清他的喉咙，然后大声地朗读起来。 从他嘴里传出的词语你无法轻易地辨认。 它们听起来是如此的懒散，使得他就像一个刚刚从沉睡中被吵醒的人一样，而且还带来了那些栖息在梦境里的怪物。\n\n 他停了下来然后向上看去。%SPEECH_ON%就是这样。你感觉到什么了吗？%SPEECH_OFF%你挑了挑眉毛。感觉到什么？为什么要－\n\n 疯狂。你看见一团回旋的黑暗，外面缠绕着活生生的阴影。那些仍渴望以死求得终结的幽魂发出尖啸。其间又有怪物盘旋，龇牙咧嘴，吠叫不休，如同野兽般的傀儡师。它们的巨口直通深渊，森白的牙齿是这片天地间唯一的光。它们的笑容恰如畸形的弯月，竟要来吞噬群星。%SPEECH_ON%无知的凡人，汝可认为达库尔未曾听见？%SPEECH_OFF%你突然被 %historian%的尖叫惊醒。 他说各种怪物都出动了。你一刻也不敢耽搁，赶在已知和未知的地狱一齐降临前去警告弟兄们。",
 			Image = "",
 			List = [],
 			Characters = [],

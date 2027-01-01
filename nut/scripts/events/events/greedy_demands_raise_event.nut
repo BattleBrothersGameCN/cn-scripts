@@ -39,7 +39,7 @@ this.greedy_demands_raise_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_64.png[/img]{你同意了 %bro%的条件。 他无疑十分高兴，这一天平淡的过去了。 | %bro%的要求并不高，于是你也就同意每天多给他几枚克朗。 他和你握了手。 握得很有力，分寸恰到好处。 | %bro% 紧张的等待你的回答。 你叫他放松，因为你已经同意了他的要求。 他发出一声舒缓的叹息。%SPEECH_ON%谢谢你，先生。我还以为我得用，呃。%SPEECH_OFF%你挑挑眉毛。%SPEECH_ON%这不是在威胁我吧。%SPEECH_OFF%他尴尬地笑笑，摇头。%SPEECH_ON%不，当然不是了！%SPEECH_OFF% | 你告诉 %bro% 工资要涨，只要他为你做一件事：跳一支舞。%SPEECH_ON%一支胜利的舞？%SPEECH_OFF%你耸耸肩。%SPEECH_ON%跳什么舞都行。%SPEECH_OFF%他举起双手，甩了几下。 你笑了出来。%SPEECH_ON%杀多少人也抵不上刚才那玩意儿啊。%SPEECH_OFF%他笑笑。%SPEECH_ON%谢谢你，先生。%SPEECH_OFF% | 你同意给 %bro% 涨工资了。%SPEECH_ON%这是我的荣幸。%SPEECH_OFF%那人挑了挑眉。%SPEECH_ON%别管那些礼节了。 我就是来杀人的，咱们别绕弯子了。%SPEECH_OFF%你点头。}",
+			Text = "[img]gfx/ui/events/event_64.png[/img]{你同意了 %bro%的条件。 他无疑十分高兴，这一天平淡地过去了。 | %bro%的要求并不高，于是你也就同意每天多给他几枚克朗。 他和你握了手。 握得很有力，分寸恰到好处。 | %bro% 紧张地等待你的回答。 你叫他放松，因为你已经同意了他的要求。 他发出一声舒缓的叹息。%SPEECH_ON%谢谢你，先生。我还以为我得……呃，我也说不准。%SPEECH_OFF%你挑挑眉毛。%SPEECH_ON%这不是在威胁我吧。%SPEECH_OFF%他尴尬地笑笑，摇头。%SPEECH_ON%不，当然不是了！%SPEECH_OFF% | 你告诉 %bro% 工资要涨，只要他为你做一件事：跳一支舞。%SPEECH_ON%一支胜利的舞？%SPEECH_OFF%你耸耸肩。%SPEECH_ON%跳什么舞都行。%SPEECH_OFF%他举起双手，甩了几下。 你笑了出来。%SPEECH_ON%杀多少人也抵不上刚才那玩意儿啊。%SPEECH_OFF%他笑笑。%SPEECH_ON%谢谢你，先生。%SPEECH_OFF% | 你同意给 %bro% 涨工资了。%SPEECH_ON%这是我的荣幸。%SPEECH_OFF%那人挑了挑眉。%SPEECH_ON%别管那些礼节了。 我就是来杀人的，咱们别绕弯子了。%SPEECH_OFF%你点头。}",
 			Image = "",
 			List = [],
 			Characters = [],

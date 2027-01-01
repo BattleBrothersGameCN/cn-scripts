@@ -66,7 +66,7 @@ this.kings_guard_1_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "%terrainImage%{你拍了拍他的头，但告诉他一切都结束了。他点头。%SPEECH_ON%这话。留给。你自己。佣兵。%SPEECH_OFF%他又笑了，这一回像是终于解脱了。笑容凝住了。真的冻住了。他身子前倾，双眼圆睁，一眨也不眨，就这样死了。 你让士兵们回到道路上，或者说这片雪原上勉强算得上路的地方。}",
+			Text = "%terrainImage%{你拍了拍他的头，但告诉他一切都结束了。他点头。%SPEECH_ON%这话。留给。你自己。佣兵。%SPEECH_OFF%他又笑了，这一回像是终于解脱了。笑容凝住了。真的冻住了。他身子前倾，双眼圆睁，一眨也不眨，就这样死了。你让队员们回到道路上，或者说这片雪原上勉强算得上路的地方。}",
 			Image = "",
 			List = [],
 			Characters = [],

@@ -6,7 +6,7 @@ this.trader_intro_event <- this.inherit("scripts/events/event", {
 		this.m.IsSpecial = true;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_95.png[/img]尸堆上苍蝇嗡嗡作响。%ch1% 站在蝇群中，仿佛正是他堆起这座死亡图腾，把它们招来似的。他转向你。%SPEECH_ON%是绿皮干的。 没有人类能把一个人的头像这样劈成两半，并且任何有点理智的人都不会像这样子把尸体堆起来。 并且在箭头上还发现了地精毒药。%SPEECH_OFF% %ch2% 点了点头。%SPEECH_ON%昨天我们才见到那个被强盗吊死的商人，今天又撞上这事。拉着一车值钱货上路太危险了。倒不是说我的剑术对不起这份薪饷，可就咱俩当值，简直每时每刻都在赌命。 先生，我认为你应该雇佣更多的人手。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_95.png[/img]尸堆上苍蝇嗡嗡作响。%ch1% 站在蝇群中，仿佛正是他堆起这座死亡图腾，把它们招来似的。他转向你。%SPEECH_ON%是绿皮干的。 没有人类能像这样把人头劈成两半，并且任何有点理智的人都不会像这样子把尸体堆起来。 并且在箭头上还发现了地精毒药。%SPEECH_OFF% %ch2% 点了点头。%SPEECH_ON%昨天我们才见到那个被强盗吊死的商人，今天又撞上这事。拉着一车值钱货上路太危险了。倒不是说我的剑术对不起这份薪饷，可就咱俩当值，简直每时每刻都在赌命。 先生，我认为你应该雇佣更多的人手。%SPEECH_OFF%",
 			Image = "",
 			Banner = "",
 			List = [],

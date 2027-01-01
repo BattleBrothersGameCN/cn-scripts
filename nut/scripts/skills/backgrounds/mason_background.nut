@@ -7,7 +7,7 @@ this.mason_background <- this.inherit("scripts/skills/backgrounds/character_back
 		this.m.Name = "石匠";
 		this.m.Icon = "ui/backgrounds/background_17.png";
 		this.m.BackgroundDescription = "一个优秀的石匠习惯于体力劳动和研究学习以提高他的手艺。";
-		this.m.GoodEnding = "砌石工艺有着独特的魅力，尤以精确切割的石块和高耸入云目之不及的高塔最有代表性。石匠%name%回到了他的老本行，并利用他在%companyname%赚来的钱创办了一家享有声誉的企业，以构建冬暖夏凉的石质房间而闻名。";
+		this.m.GoodEnding = "砌石工艺有着独特的魅力，尤以精确切割的石块和高耸入云、目之不及的高塔最有代表性。石匠%name%回到了他的老本行，并利用他在%companyname%赚来的钱创办了一家享有声誉的企业，以构建冬暖夏凉的石质房间而闻名。";
 		this.m.BadEnding = "%companyname%在你离开后继续遭受损失。越来越多的兄弟离开了战团，其中不少人重拾从前的手艺。石匠%name%也不例外。可悲的是，花在战斗上的时间已经摧毁了他仅存的稳重。他的手不停地颤抖，再也不能像以前那样塑造石头了。上次你听说他在做搬运石头的日结工，而不是作为石匠塑造石头。";
 		this.m.HiringCost = 90;
 		this.m.DailyCost = 8;

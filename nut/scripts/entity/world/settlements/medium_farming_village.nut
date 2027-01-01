@@ -60,7 +60,7 @@ this.medium_farming_village <- this.inherit("scripts/entity/world/settlement", {
 			"retired_soldier_background"
 		];
 		this.m.UIDescription = "富饶的土地环绕的繁荣的村庄";
-		this.m.Description = "富饶的土地环绕的繁荣的村庄. 市场上通常摆满了各种新鲜食品。";
+		this.m.Description = "富饶的土地环绕的繁荣的村庄。市场上通常摆满了各种新鲜食品。";
 		this.m.UIBackgroundCenter = "ui/settlements/townhall_02";
 		this.m.UIBackgroundLeft = "ui/settlements/bg_houses_02_left";
 		this.m.UIBackgroundRight = "ui/settlements/bg_houses_02_right";

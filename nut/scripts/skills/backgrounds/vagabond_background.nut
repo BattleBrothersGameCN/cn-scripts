@@ -6,7 +6,7 @@ this.vagabond_background <- this.inherit("scripts/skills/backgrounds/character_b
 		this.m.ID = "background.vagabond";
 		this.m.Name = "流浪汉";
 		this.m.Icon = "ui/backgrounds/background_32.png";
-		this.m.BackgroundDescription = "流浪汉惯于长途旅行，没有什么具体特长";
+		this.m.BackgroundDescription = "流浪汉惯于长途旅行，没有什么具体特长。";
 		this.m.GoodEnding = "有些人注定要漂泊。虽然与%companyname%在一起的时光很愉快，但流浪汉%name%最终还是离开了战团，重新踏上了漫漫征程。你不知道他去了哪儿，只知道他在意的从来都只有一件事，就是走下去。";
 		this.m.BadEnding = "随着战团分崩离析，流浪汉%name%会选择离开战团重新上路并不奇怪。不幸的是，由于世道艰辛，他很快就遇到了麻烦。人们在一个小农庄外发现他被吊死了，胸前钉着一块牌子，上面写着“流浪汉勿入”。";
 		this.m.HiringCost = 70;

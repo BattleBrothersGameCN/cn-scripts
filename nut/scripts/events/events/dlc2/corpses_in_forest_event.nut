@@ -10,7 +10,7 @@ this.corpses_in_forest_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 100.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_132.png[/img]{在穿越森林时，你碰到了一堆烧焦的尸体，他们在烈火中最后一次紧紧相拥。焦黑的四肢扭缠成团，偶尔露出一张仰天张嘴的脸，隐约有烤猪的味道，但周围没有猪。%randombrother%看着这一幕点头。 %SPEECH_ON% 这可真是一堆糟糕的东西。%SPEECH_OFF% 你点点头，的确是这样。}",
+			Text = "[img]gfx/ui/events/event_132.png[/img]{在穿越森林时，你碰到了一堆烧焦的尸体，他们在烈火中最后一次紧紧相拥。焦黑的四肢扭缠成团，偶尔露出一张仰天张嘴的脸，隐约有烤猪的味道，但周围没有猪。%randombrother%看着这一幕点头。%SPEECH_ON%这可真是一堆糟糕的东西。%SPEECH_OFF%你点点头，的确是这样。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -56,7 +56,7 @@ this.corpses_in_forest_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "让我们回到路上.",
+					Text = "让我们回到路上。",
 					function getResult( _event )
 					{
 						return 0;
@@ -91,7 +91,7 @@ this.corpses_in_forest_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "让我们回到路上.",
+					Text = "让我们回到路上。",
 					function getResult( _event )
 					{
 						return 0;
@@ -132,7 +132,7 @@ this.corpses_in_forest_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "让我们回到路上.",
+					Text = "让我们回到路上。",
 					function getResult( _event )
 					{
 						return 0;
@@ -161,7 +161,7 @@ this.corpses_in_forest_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "让我们回到路上.",
+					Text = "让我们回到路上。",
 					function getResult( _event )
 					{
 						return 0;

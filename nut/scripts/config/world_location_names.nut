@@ -115,7 +115,7 @@ gt.Const.World.LocationNames.BanditCamp <- [
 	"抢掠者营地",
 	"蝰蛇窝点",
 	"猩红剃刀营地",
-	"赤红猎鹰窝点",
+	"赤红雄鹰窝点",
 	"血狼府邸",
 	"自由人营地",
 	"血月窝点",
@@ -253,7 +253,7 @@ gt.Const.World.LocationNames.Crypt <- [
 	"猎犬之陵墓",
 	"贾菲戈之墓",
 	"大先知之墓",
-	"乌鸦之墓",
+	"群鸦之墓",
 	"{大帝 | 厉君 | 暴君}%randomname%之墓",
 	"先民之墓",
 	"奥格玛之陵",
@@ -513,7 +513,7 @@ gt.Const.World.LocationNames.Hideout <- [
 	"脆弱的小屋",
 	"腐朽的棚屋",
 	"坍塌的农庄",
-	"腐朽的避难所",
+	"发霉的避难所",
 	"结构不稳的小屋",
 	"简易庇护所",
 	"偷猎者隐居地",
@@ -553,7 +553,7 @@ gt.Const.World.LocationNames.GreenskinCamp <- [
 	"黑手部落集结地",
 	"碎颅者驻扎地",
 	"战首营地",
-	"猎肠者营地",
+	"裂肠者营地",
 	"千牙营地"
 ];
 gt.Const.World.LocationNames.GoblinCamp <- [
@@ -763,7 +763,7 @@ gt.Const.World.LocationNames.NomadTents <- [
 	"深红色帐篷",
 	"炽热的庇护所",
 	"流浪帐篷",
-	"用沙子覆盖的帐篷"
+	"被沙土覆盖的帐篷"
 ];
 gt.Const.World.LocationNames.HiddenCamp <- [
 	"游牧民藏身处",
@@ -780,7 +780,7 @@ gt.Const.World.LocationNames.HiddenCamp <- [
 	"沙漠天灾营",
 	"掠袭者避难所",
 	"红沙营地",
-	"烧沙营地",
+	"灼沙营地",
 	"白沙营地",
 	"自由灵魂营地",
 	"金日藏身处",
@@ -807,7 +807,7 @@ gt.Const.World.LocationNames.AncientRuins <- [
 	"满是灰尘的墙壁",
 	"被沙土覆盖的遗迹",
 	"沙化废墟",
-	"漂白石头",
+	"苍白石块",
 	"烧焦的废墟",
 	"古代遗迹",
 	"毁坏的帝国城墙",

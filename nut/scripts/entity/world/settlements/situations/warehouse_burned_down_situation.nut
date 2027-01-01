@@ -17,7 +17,7 @@ this.warehouse_burned_down_situation <- this.inherit("scripts/entity/world/settl
 
 	function getAddedString( _s )
 	{
-		return _s + "处于" + this.m.Name;
+		return _s + "发生了" + this.m.Name;
 	}
 
 	function getRemovedString( _s )
