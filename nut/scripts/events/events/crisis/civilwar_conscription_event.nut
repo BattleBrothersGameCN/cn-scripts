@@ -150,7 +150,7 @@ this.civilwar_conscription_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_43.png[/img]{你转向军官。%SPEECH_ON%这场战斗与我们无关，但若你招不到人，或许这场战斗也与你无关。回去吧。%SPEECH_OFF%军官整了整他的盔甲并挺直身子。%SPEECH_ON%不管有没有你，他们都要跟我们走。%SPEECH_OFF%他话音刚落，一块石头砸中他的脑袋，把他砸得不省人事。 他的两个手下冲到他身边，开始把他拉开。 其中一个向你吐了口唾沫。%SPEECH_ON%别以为我们会忘记这个。%SPEECH_OFF%你朝军官点头。%SPEECH_ON%是的，你最好记住，因为他肯定不会。%SPEECH_OFF% | 军官交叉双臂，好像在说“怎么样？”。你摇了摇头。%SPEECH_ON%找个人来强迫农民。 如果你自己做不到，那或许你的队伍本身就太弱了，压根就没本事打赢？%SPEECH_OFF%他怒气冲冲地走上前去，与你相撞，就像两只打架的公鸡那样。 几个农民突然拿着干草叉和镰刀从四面八方走来。 军官瞥了一眼这意想不到的增援，然后又看了看你。他走开了。%SPEECH_ON%好吧，我想是这样的。 贵族们会知道你的错误的，雇佣兵。%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_43.png[/img]{你转向军官。%SPEECH_ON%这场战斗与我们无关，但若你招不到人，或许这场战斗也与你无关。回去吧。%SPEECH_OFF%军官整了整他的盔甲并挺直身子。%SPEECH_ON%不管有没有你，他们都要跟我们走。%SPEECH_OFF%他话音刚落，一块石头砸中他的脑袋，把他砸得不省人事。 他的两个手下冲到他身边，开始把他拉开。 其中一个向你吐了口唾沫。%SPEECH_ON%别以为我们会忘记这个。%SPEECH_OFF%你朝军官点头。%SPEECH_ON%是的，你最好记住，因为他肯定不会。%SPEECH_OFF% | 军官交叉双臂，好像在说“怎么样？”。你摇了摇头。%SPEECH_ON%找别人去强迫农民吧。 如果你自己做不到，那或许你的队伍本身就太弱了，压根就没本事打赢？%SPEECH_OFF%他怒气冲冲地走上前去，用胸膛顶住你的胸膛。 几个农民突然拿着干草叉和镰刀从四面八方走来。 军官瞥了一眼这意想不到的增援，然后又看了看你。他走开了。%SPEECH_ON%好吧，我想是这样的。 贵族们会知道你的错误的，雇佣兵。%SPEECH_OFF%}",
 			Banner = "",
 			Characters = [],
 			List = [],

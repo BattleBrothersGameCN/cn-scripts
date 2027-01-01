@@ -17,7 +17,7 @@ this.large_lumber_village <- this.inherit("scripts/entity/world/settlement", {
 			"车驿城",
 			"马鹿庭",
 			"小村城",
-			"比林坪",
+			"林区坪",
 			"洼地庭",
 			"林绿城",
 			"树海城",

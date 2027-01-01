@@ -141,7 +141,7 @@ gt.Const.World.LocationNames.BanditCamp <- [
 	"刀锋兄弟会",
 	"猩红掳掠者营地",
 	"法外狂徒藏身地",
-	"莽夫营地",
+	"鲁莽兄弟营地",
 	"劫财者藏身地",
 	"拦路强盗的藏身处",
 	"强盗窝点",
@@ -291,7 +291,7 @@ gt.Const.World.LocationNames.Crypt <- [
 	"暗木陵寝",
 	"荒芜的陵墓",
 	"吱呀作响的陵墓",
-	"被遗忘者的避难所",
+	"被遗弃的墓室",
 	"冰冷的古坟"
 ];
 gt.Const.World.LocationNames.MassGrave <- [
@@ -308,10 +308,10 @@ gt.Const.World.LocationNames.MassGrave <- [
 	"堆骨之地",
 	"腐朽的骸骨埋葬地",
 	"古战场遗址",
-	"白骨墓园",
+	"白骨洼地",
 	"被遗忘的乱葬坑",
 	"冒险之终结",
-	"最后的希望",
+	"最后希望的尽头",
 	"下陷的古战场",
 	"%randomname%折戟之地",
 	"露天大坟场",

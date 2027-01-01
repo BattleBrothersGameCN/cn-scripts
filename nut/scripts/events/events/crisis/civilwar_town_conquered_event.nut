@@ -53,11 +53,11 @@ this.civilwar_town_conquered_event <- this.inherit("scripts/events/event", {
 	{
 		_vars.push([
 			"conqueror",
-			this.m.News.get("征服者")
+			this.m.News.get("Conqueror")
 		]);
 		_vars.push([
 			"defeated",
-			this.m.News.get("被击败")
+			this.m.News.get("Defeated")
 		]);
 		_vars.push([
 			"city",

@@ -27,7 +27,7 @@ this.undead_boy_who_cried_event <- this.inherit("scripts/events/event", {
 					function getResult( _event )
 					{
 						++_event.m.Refusals;
-						return "拒绝" + _event.m.Refusals;
+						return "Refuse" + _event.m.Refusals;
 					}
 
 				}
@@ -79,7 +79,7 @@ this.undead_boy_who_cried_event <- this.inherit("scripts/events/event", {
 					function getResult( _event )
 					{
 						++_event.m.Refusals;
-						return "拒绝" + _event.m.Refusals;
+						return "Refuse" + _event.m.Refusals;
 					}
 
 				}
@@ -138,7 +138,7 @@ this.undead_boy_who_cried_event <- this.inherit("scripts/events/event", {
 					function getResult( _event )
 					{
 						++_event.m.Refusals;
-						return "拒绝" + _event.m.Refusals;
+						return "Refuse" + _event.m.Refusals;
 					}
 
 				}
@@ -214,7 +214,7 @@ this.undead_boy_who_cried_event <- this.inherit("scripts/events/event", {
 					Text = "可恶的小杂种。",
 					function getResult( _event )
 					{
-						return "接受" + _event.m.Refusals + "B";
+						return "Accept" + _event.m.Refusals + "B";
 					}
 
 				}
@@ -235,7 +235,7 @@ this.undead_boy_who_cried_event <- this.inherit("scripts/events/event", {
 					Text = "别再回来。",
 					function getResult( _event )
 					{
-						return "接受" + _event.m.Refusals + "B";
+						return "Accept" + _event.m.Refusals + "B";
 					}
 
 				}

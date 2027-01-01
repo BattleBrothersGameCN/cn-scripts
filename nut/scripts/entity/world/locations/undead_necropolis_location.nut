@@ -18,7 +18,7 @@ this.undead_necropolis_location <- this.inherit("scripts/entity/world/location",
 	function setName( _n )
 	{
 		this.m.SettlementName = _n;
-		this.world_entity.setName("废墟的" + _n);
+		this.world_entity.setName("已成废墟的" + _n);
 	}
 
 	function create()

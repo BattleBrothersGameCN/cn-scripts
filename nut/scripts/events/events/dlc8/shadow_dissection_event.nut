@@ -242,7 +242,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 
 					if (this.Math.rand(1, 100) <= 50)
 					{
-						bro.improveMood(1.0, "灵感来自" + _event.m.Monk.getName());
+						bro.improveMood(1.0, "深受鼓舞，多亏了" + _event.m.Monk.getName());
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{
