@@ -380,7 +380,7 @@ this.hunting_lindwurms_contract <- this.inherit("scripts/contracts/contract", {
 					function getResult()
 					{
 						local p = this.World.State.getLocalCombatProperties(this.World.State.getPlayer().getPos());
-						p.CombatID = "林德蠕龙";
+						p.CombatID = "Lindwurms";
 						p.Music = this.Const.Music.BeastsTracks;
 						p.PlayerDeploymentType = this.Const.Tactical.DeploymentType.Edge;
 						p.EnemyDeploymentType = this.Const.Tactical.DeploymentType.Random;
@@ -409,7 +409,7 @@ this.hunting_lindwurms_contract <- this.inherit("scripts/contracts/contract", {
 					function getResult()
 					{
 						local p = this.World.State.getLocalCombatProperties(this.World.State.getPlayer().getPos());
-						p.CombatID = "林德蠕龙";
+						p.CombatID = "Lindwurms";
 						p.Music = this.Const.Music.BeastsTracks;
 						p.PlayerDeploymentType = this.Const.Tactical.DeploymentType.Edge;
 						p.EnemyDeploymentType = this.Const.Tactical.DeploymentType.Random;

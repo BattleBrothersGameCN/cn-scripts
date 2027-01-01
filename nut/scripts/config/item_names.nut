@@ -11,7 +11,7 @@ gt.Const.Strings.ShieldNames <- [
 	"保护者",
 	"护板",
 	"盾墙",
-	"覆盖",
+	"掩护",
 	"卫士",
 	"守护者",
 	"防卫者",
@@ -168,7 +168,7 @@ gt.Const.Strings.SpearNames <- [
 	"矛",
 	"背刺者",
 	"把柄",
-	"唾刺者",
+	"刺矛",
 	"刺钎",
 	"尖桩",
 	"棘刺",
@@ -182,7 +182,7 @@ gt.Const.Strings.SpearNames <- [
 	"别针"
 ];
 gt.Const.Strings.PikeNames <- [
-	"投枪",
+	"骑枪",
 	"长柄",
 	"责杖",
 	"尖桩",
@@ -281,7 +281,7 @@ gt.Const.Strings.DaggerNames <- [
 	"靴里藏",
 	"毒刃",
 	"刺针",
-	"剔骨刀"
+	"穿甲剑"
 ];
 gt.Const.Strings.CrossbowNames <- [
 	"爆矢弩",
@@ -542,7 +542,7 @@ gt.Const.Strings.OldWeaponPrefix <- [
 	"被埋葬的",
 	"先驱的",
 	"先行者的",
-	"历经百战的",
+	"战痕累累的",
 	"古董",
 	"圣遗·",
 	"纪念·",
@@ -694,7 +694,7 @@ gt.Const.Strings.RandomArmorPrefix <- [
 	"雇佣兵的",
 	"灰狼的",
 	"孑遗之",
-	"战痕累累的",
+	"久经沙场的",
 	"佣兵的",
 	"不灭的",
 	"牢固的",

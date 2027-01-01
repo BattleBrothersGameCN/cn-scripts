@@ -599,7 +599,7 @@ this.patrol_contract <- this.inherit("scripts/contracts/contract", {
 					function getResult()
 					{
 						local properties = this.World.State.getLocalCombatProperties(this.World.State.getPlayer().getPos());
-						properties.CombatID = "事件";
+						properties.CombatID = "Event";
 						properties.Music = this.Const.Music.GoblinsTracks;
 						properties.IsAutoAssigningBases = false;
 						properties.Entities = [];

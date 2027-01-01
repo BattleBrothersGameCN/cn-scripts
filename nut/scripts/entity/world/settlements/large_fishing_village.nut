@@ -16,7 +16,7 @@ this.large_fishing_village <- this.inherit("scripts/entity/world/settlement", {
 			"耙犁城",
 			"洼地城",
 			"白城",
-			"治安官港",
+			"商人港",
 			"大港",
 			"君王瀛",
 			"君王口",

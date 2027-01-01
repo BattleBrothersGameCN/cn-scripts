@@ -53,7 +53,7 @@ this.holywar_occupied_north_event <- this.inherit("scripts/events/event", {
 	{
 		_vars.push([
 			"holysite",
-			this.m.News.get("圣地")
+			this.m.News.get("Holysite")
 		]);
 		_vars.push([
 			"image",

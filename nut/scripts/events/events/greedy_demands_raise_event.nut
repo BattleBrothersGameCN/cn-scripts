@@ -9,7 +9,7 @@ this.greedy_demands_raise_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 40.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_64.png[/img]{%bro% 带着一小卷纸走进你的帐篷。 他把纸摊开，一一列举了他加入以来杀过的东西。 你问他这是什么意思。 他把那张纸按在你的办公桌上，回答。%SPEECH_ON%补偿我。从现在开始提高工资。每天 %newpay% 克朗。%SPEECH_OFF% | %bro% 想要更高的工资，每天 %newpay% 克朗，而不是现在的 %oldpay% 克朗，他的理由是在加入之后杀了不少敌人，都是为了 %companyname%。\n\n说实话，杀敌众多对你来说是个说得过去的理由，你或许会考虑给他涨工资。 | 看来，%bro% 想涨工资了，因为他为你杀了不少敌人。 你告诉他，这些都不是为了你个人的利益，只是你付钱让他这么做。他点头。%SPEECH_ON%好吧，那我希望现在你能多给我点。每天 %newpay% 克朗。%SPEECH_OFF% | %bro% 认为自己对战团的服务没有得到公平的报酬。 他要求更高的工资，每天 %newpay% 克朗，而不是现在的 %oldpay% 克朗，理由是他精通于做一位雇佣兵。 | %bro% 向你要求更高的工资，每天 %newpay% 克朗，而不是现在的 %oldpay% 克朗，因为他已经证明，自己完全有本事为 %companyname% 作战。\n\n他给出的理由合情合理，只是你不知道自己究竟愿不愿意多给点钱。}",
+			Text = "[img]gfx/ui/events/event_64.png[/img]{%bro% 带着一小卷纸走进你的帐篷。 他把纸摊开，一一列举了他加入以来杀过的东西。 你问他这是什么意思。 他把那张纸按在你的办公桌上，回答。%SPEECH_ON%补偿我。从现在开始提高工资。每天 %newpay% 克朗。%SPEECH_OFF% | %bro% 想要更高的工资，每天 %newpay% 克朗，而不是现在的 %oldpay% 克朗，他的理由是在加入之后杀了不少敌人，都是为了 %companyname%。\n\n干你们这行，杀敌众多确实是个不错的谈判筹码，这一点你倒是承认。 | 看来，%bro% 想涨工资了，因为他为你杀了不少敌人。 你告诉他，这些都不是为了你个人的利益，只是你付钱让他这么做。他点头。%SPEECH_ON%好吧，那我希望现在你能多给我点。每天 %newpay% 克朗。%SPEECH_OFF% | %bro% 认为自己对战团的服务没有得到公平的报酬。 他要求更高的工资，每天 %newpay% 克朗，而不是现在的 %oldpay% 克朗，理由是他很擅长干雇佣兵这一行。 | %bro% 向你要求更高的工资，每天 %newpay% 克朗，而不是现在的 %oldpay% 克朗，因为他已经证明，自己完全有本事为 %companyname% 作战。\n\n他给出的理由合情合理，只是你不知道自己究竟愿不愿意多给点钱。}",
 			Image = "",
 			List = [],
 			Characters = [],
