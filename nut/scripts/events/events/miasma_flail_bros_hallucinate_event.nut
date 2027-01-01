@@ -10,7 +10,7 @@ this.miasma_flail_bros_hallucinate_event <- this.inherit("scripts/events/event",
 		this.m.Cooldown = 9999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "%terrainImage%{听到佣兵们骂了起来，你不情愿地放下羽毛笔，走出了帐篷。只见%hauntedbrother1%和%hauntedbrother2%面红耳赤，争抢着大先知的链枷。他们骂的要多脏有多脏，就在你准备上前的时候，链枷发出了淡绿色的光，两人丢掉那武器，扭打在了一起。打斗很快就结束了，但这并不意味着没人受伤。}",
+			Text = "%terrainImage%{听到佣兵们骂了起来，你不情愿地放下羽毛笔，走出了帐篷。只见%hauntedbrother1%和%hauntedbrother2%面红耳赤，争抢着大先知的链枷。他们骂得要多脏有多脏，就在你准备上前的时候，链枷发出了耀眼的绿光，两人丢掉那武器，扭打在了一起。打斗很快就结束了，但这并不意味着没人受伤。}",
 			Image = "",
 			List = [],
 			Characters = [],

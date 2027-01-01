@@ -16,7 +16,7 @@ this.schrat_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "该角色的腿已经突变，可以更快、更强力地响应外部力量。实用点说，他们可以保持平衡，并对任何试图把他们推来钩去的尝试做出反应。";
+		return "该角色的双腿发生了突变，遇到外力时反应更快、更有力。换句话说，他能稳住重心，几乎不怕别人把他推开或拽走。";
 	}
 
 	function getTooltip()

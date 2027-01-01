@@ -5,7 +5,7 @@ this.smashed_hand_injury <- this.inherit("scripts/skills/injury/injury", {
 		this.injury.create();
 		this.m.ID = "injury.smashed_hand";
 		this.m.Name = "手粉碎性骨折";
-		this.m.Description = "手部被蛮力砸的稀碎，丧失了握紧武器的可能。";
+		this.m.Description = "这只手被重击砸得粉碎，几乎握不住任何武器。";
 		this.m.Type = this.m.Type | this.Const.SkillType.TemporaryInjury;
 		this.m.DropIcon = "injury_icon_19";
 		this.m.Icon = "ui/injury/injury_icon_19.png";

@@ -40,7 +40,7 @@ this.beast_hunters_scenario <- this.inherit("scripts/scenarios/world/starting_sc
 		bros[0].setStartValuesEx([
 			"beast_hunter_background"
 		]);
-		bros[0].getBackground().m.RawDescription = "%name% 在强盗的伏击中救了你，那次伏击摧毁了你的杀手团队。 他没有把这件事记挂在你身上，因为你自己救过他很多次。 在这个世界上，一个人没有一种情感不能使他活得很好，只有这种情感才能使他成为一个真正的杀手。";
+		bros[0].getBackground().m.RawDescription = "强盗设伏，几乎把你的野兽杀手小队一网打尽，是%name%救了你的命。他从不拿这件事压你，毕竟你也救过他许多回。凡是无助于在这世上活下去的情绪，他一概摒弃。光凭这一点，他就是个称职的野兽杀手。";
 		bros[0].setPlaceInFormation(3);
 		bros[0].addLightInjury();
 		bros[0].m.Talents = [];
@@ -58,7 +58,7 @@ this.beast_hunters_scenario <- this.inherit("scripts/scenarios/world/starting_sc
 		bros[1].setStartValuesEx([
 			"beast_hunter_background"
 		]);
-		bros[1].getBackground().m.RawDescription = "%name% 是一个来自城市的年轻小伙子，用他自己的话说，他是通过铲除“恶兔”的巢穴来开始猎杀野兽的。 你不确定这是真的，但不管怎样，他在战场上证明自己的次数多得你都数不清了。";
+		bros[1].getBackground().m.RawDescription = "%name%是个城里来的小伙子。照他自己的说法，他猎杀野兽的第一桩功绩，是端掉了几窝“恶兔”。这话有几分真你说不准，不过他在战场上证明过自己多少回，你早就数不清了。";
 		bros[1].setPlaceInFormation(4);
 		bros[1].addLightInjury();
 		bros[1].m.Talents = [];
@@ -75,7 +75,7 @@ this.beast_hunters_scenario <- this.inherit("scripts/scenarios/world/starting_sc
 		bros[2].setStartValuesEx([
 			"beast_hunter_background"
 		]);
-		bros[2].getBackground().m.RawDescription = "在野兽杀手里，头发花白的兽医很少见，%name% 当然不是。 相反，他是一个聪明的人，他通过阅读书籍而不是训练剑开始了对怪物狩猎的探索。 他的内心仍然是一个优秀的战士，正是他的学习和准备给了他战斗的优势。";
+		bros[2].getBackground().m.RawDescription = "野兽杀手里，身经百战、两鬓斑白的老手并不多见，%name%当然也算不上。他是个聪明人，刚入行时先捧起了书本，连剑都还没开始练。论身手他倒也不赖，不过真正让他在战斗中占得先机的，还是平日的钻研和事前的准备。";
 		bros[2].setPlaceInFormation(5);
 		bros[2].addInjury(this.Const.Injury.Brawl);
 		bros[2].m.Talents = [];

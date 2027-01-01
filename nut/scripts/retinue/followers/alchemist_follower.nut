@@ -5,7 +5,7 @@ this.alchemist_follower <- this.inherit("scripts/retinue/follower", {
 		this.follower.create();
 		this.m.ID = "follower.alchemist";
 		this.m.Name = "炼金术士";
-		this.m.Description = "炼金术士拥有丰富的，用珍奇材料制造装置和合剂的知识，只要能拿到剥制设备，他就能用更少材料做出成品。";
+		this.m.Description = "炼金术士精通用珍奇材料制作神秘器具和调配合剂的技艺。只要能用上剥制屋的设备，他就能省下不少材料。";
 		this.m.Image = "ui/campfire/alchemist_01";
 		this.m.Cost = 2500;
 		this.m.Effects = [

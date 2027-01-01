@@ -5,7 +5,7 @@ this.necromancer_potion_item <- this.inherit("scripts/items/misc/anatomist/anato
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.necromancer_potion";
 		this.m.Name = "咒缚之王药剂";
-		this.m.Description = "在一个人可以使用的众多武器中，最致命的无疑是他的头脑，而任何人在这一点上都比不过可怕的亡灵巫师。但有了这种药剂，这种可怕的智力甚至可以落到普通人的手里！";
+		this.m.Description = "在一个人可以使用的众多武器中，最致命的无疑是他的头脑，可怕的死灵法师最能说明这一点。但有了这种药剂，就连普通人也能拥有如此惊人的才智！";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_25.png";
 		this.m.Value = 0;

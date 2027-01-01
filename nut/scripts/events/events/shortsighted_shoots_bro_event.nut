@@ -10,7 +10,7 @@ this.shortsighted_shoots_bro_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 40.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_10.png[/img] 你仔细地长时间地看了这些人一眼，目光从一个人移到另一个人，然后又移回来，同时不停地摇头。%shortsightedtarget% 起头，发际处有一个很大的肿块。 他看着 %shortsighted%，然后看向你。两人耸肩。 你问 %shortsighted% 发生什么事。他解释说。%SPEECH_ON%我以为我看到了什么东西，它不在那里。%SPEECH_OFF%令人难以置信的是，%shortsightedtarget% 竟然伸出手来。%SPEECH_ON%我说了，“嘿，是我”，你还是打了我。%SPEECH_OFF%伸出自己的手，%shortsighted% 保护自己。%SPEECH_ON%嘿，这是我的声音，不是你的言语！ 任何人都能说出这些话！ 我想，凡是存心不良的人，在拿着剑跟在他们后面走之前，一定会把这些话都说出来的，我敢打赌，他一定会的！%SPEECH_OFF%看来是 %shortsighted%的视力不良导致了某种事故。",
+			Text = "[img]gfx/ui/events/event_10.png[/img] 你打量了两人好一阵，目光在他们之间来回扫动，不住地摇头。%shortsightedtarget% 捂着脑袋，发际处有一个很大的肿块。 他看着 %shortsighted%，然后看向你。两人耸肩。 你问 %shortsighted% 发生什么事。他解释说。%SPEECH_ON%我还以为看到了什么，原来看花眼了。%SPEECH_OFF%%shortsightedtarget% 难以置信地一摊手。%SPEECH_ON%我说了，“嘿，是我”，你还是打了我。%SPEECH_OFF%%shortsighted% 也一摊手，替自己辩解道。%SPEECH_ON%“嘿，是我”又不是只有你能说！谁都能说！我敢打赌，哪个心怀不轨的家伙都会先来这么一句，再给你一剑，肯定会！%SPEECH_OFF%看来是 %shortsighted%的视力不良导致了某种事故。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -34,8 +34,8 @@ this.shortsighted_shoots_bro_event <- this.inherit("scripts/events/event", {
 					icon = injury.getIcon(),
 					text = _event.m.OtherGuy.getName() + " 遭受 " + injury.getNameOnly()
 				});
-				_event.m.Shortsighted.worsenMood(1.0, "枪击" + _event.m.OtherGuy.getName() + "意外地");
-				_event.m.OtherGuy.worsenMood(1.0, "被射中于 " + _event.m.Shortsighted.getName());
+				_event.m.Shortsighted.worsenMood(1.0, "射中了" + _event.m.OtherGuy.getName() + "，纯属意外");
+				_event.m.OtherGuy.worsenMood(1.0, "被射中，射手是" + _event.m.Shortsighted.getName());
 
 				if (_event.m.OtherGuy.getMoodState() < this.Const.MoodState.Neutral)
 				{

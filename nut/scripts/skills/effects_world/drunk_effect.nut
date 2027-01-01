@@ -5,7 +5,7 @@ this.drunk_effect <- this.inherit("scripts/skills/injury/injury", {
 		this.injury.create();
 		this.m.ID = "effects.drunk";
 		this.m.Name = "醉酒";
-		this.m.Description = "嗝。这个人喝醉了，身心能力受损。";
+		this.m.Description = "嗝。该角色喝得酩酊大醉，身手和头脑都不如平时灵光了。";
 		this.m.Icon = "skills/status_effect_61.png";
 		this.m.Type = this.m.Type | this.Const.SkillType.StatusEffect | this.Const.SkillType.SemiInjury | this.Const.SkillType.DrugEffect;
 		this.m.IsHealingMentioned = false;
@@ -68,7 +68,7 @@ this.drunk_effect <- this.inherit("scripts/skills/injury/injury", {
 				id = 13,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = "有 [color=" + this.Const.UI.Color.NegativeValue + "]50%[/color] 的几率会有宿醉的症状"
+				text = "有 [color=" + this.Const.UI.Color.NegativeValue + "]50%[/color] 的几率在酒醒后出现宿醉"
 			}
 		];
 		this.addTooltipHint(ret);

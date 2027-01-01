@@ -11,7 +11,7 @@ this.volunteers_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 99999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "long-text-warning\n[img]gfx/ui/events/event_80.png[/img]{你正坐在帐篷中，手指捻弄着羽毛笔。有一段时间以前，你看到一个抄写员这样做，但你就是弄不明白他是怎么那么快捻动而不掉笔的。即使微风吹过，也能听到你在指尖打弄时发出的声音。%randombrother%摇了摇头。%SPEECH_ON%我们会从这里面经济上恢复过来吗？%SPEECH_OFF%叹了口气，你抬起头。你曾希望士兵们能够保持镇静，不为损失而担忧，但鉴于最近一系列事件，该公司似乎几乎处于不可逆转的损失边缘。士气低落，库房空虚，但即使你有钱，许多人也可能不愿意加入该公司，因为它的业绩很糟糕。就在这时，一个雇佣兵带着三个人进入了你们的营地。前面的人介绍了自己，然后陈述了他的观点。%SPEECH_ON%我们知道%companyname%的声誉，为此我们走了很远的路来见证它。现在，如果我可以坦诚地说，你们看起来很累，一点都不像传说中的那样，但是，该死，我们知道这个世界很难对付人类，唯一能做的就是克服困难。我们不是走了这么远才因小事而心烦吧？%SPEECH_OFF%这些人提供了不需要预付雇佣费的服务，而且公司的其他成员也因为这个世界仍然高度评价他们和他们的努力而感到振奋。所有那些用来充实%companyname%声誉的时间终于得到了回报。}",
+			Text = "[img]gfx/ui/events/event_80.png[/img]{你正坐在帐篷中，手指捻弄着羽毛笔。有一段时间以前，你看到一个抄写员这样做，但你就是弄不明白他是怎么那么快捻动而不掉笔的。你手指翻飞，甚至带起了一阵微风。%randombrother%摇了摇头。%SPEECH_ON%咱们的钱袋还能缓过劲来吗？%SPEECH_OFF%叹了口气，你抬起头。你曾希望士兵们能够保持镇静，不为损失而担忧，但鉴于最近一系列事件，战团眼看就要遭受无法挽回的损失。士气低落，库房空虚，但即使你有钱，许多人也可能不愿意加入战团，毕竟战绩太差了。就在这时，一个雇佣兵带着三个人进入了你们的营地。前面的人介绍了自己，然后陈述了他的观点。%SPEECH_ON%我们知道%companyname%的声誉，为此我们走了很远的路来见证它。现在，如果我可以坦诚地说，你们看起来被打得够呛，一点都不像传说中的那样，但是，该死，我们知道世道艰难，唯一能做的就是克服困难。我们不是走了这么远才因小事而心烦吧？%SPEECH_OFF%这几个人愿意免收招募费加入战团。得知世人依然看重自己和自己的付出，其他弟兄也大受鼓舞。花了这么久为%companyname%积累名望，终于有了回报。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -32,7 +32,7 @@ this.volunteers_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "我们没事，谢谢。",
+					Text = "不用了，谢谢。",
 					function getResult( _event )
 					{
 						this.World.getTemporaryRoster().clear();

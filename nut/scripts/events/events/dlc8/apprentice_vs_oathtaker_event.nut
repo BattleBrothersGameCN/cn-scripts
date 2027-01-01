@@ -10,7 +10,7 @@ this.apprentice_vs_oathtaker_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 90.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_05.png[/img]{%apprentice%学徒坐在篝火旁边，%oathtaker%誓言者开始审视他。学徒回以困惑的表情。%SPEECH_ON%怎么了？%SPEECH_OFF%誓言者咧嘴笑了。%SPEECH_ON%年轻的安瑟姆，第一位誓言者，就像你一样是一个学徒。他漫游四方，寻求知识，找到了最终之路。你甚至看起来和他一模一样。%SPEECH_OFF%学徒温暖地微笑着。看来这种与死去的誓言者有关的联结理论已经鼓舞了学徒。但就你而言，年轻的安瑟姆的头骨看起来和%apprentice%完全不一样。鼻子太大，额头太高，第一位誓言者的牙齿无懈可击，而%apprentice%看起来就像用大锤清洁牙齿一样。但也许当他也成为一个受到不动摇信仰的人关心的闪闪发光的头骨的时候，%apprentice%会更具备这一身份的特点。}",
+			Text = "[img]gfx/ui/events/event_05.png[/img]{学徒%apprentice%坐在篝火旁边，执誓者%oathtaker%开始审视他。学徒回以困惑的表情。%SPEECH_ON%怎么了？%SPEECH_OFF%执誓者咧嘴笑了。%SPEECH_ON%小安瑟姆，初代执誓者，就像你一样是一个学徒。他漫游四方，寻求知识，找到了最终之路。你甚至看起来和他一模一样。%SPEECH_OFF%学徒温暖地微笑着。看来一想到自己和已故的执誓者有这层渊源，学徒就添了几分勇气。不过依你看，小安瑟姆的颅骨和%apprentice%一点也不像。鼻子太大，眉骨太突出。初代执誓者的牙齿完美无瑕，%apprentice%却像是拿木槌刷的牙。不过等到哪天%apprentice%也成了颗由一帮狂热信徒悉心照料的锃亮颅骨，兴许就更像了。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -37,7 +37,7 @@ this.apprentice_vs_oathtaker_event <- this.inherit("scripts/events/event", {
 					text = _event.m.Apprentice.getName() + " 获得了 [color=" + this.Const.UI.Color.PositiveEventValue + "]+" + resolveBoost + "[/color] 决心"
 				});
 				_event.m.Apprentice.getFlags().add("learnedFromOathtaker");
-				_event.m.Apprentice.improveMood(1.0, "学习 " + _event.m.Oathtaker.getName());
+				_event.m.Apprentice.improveMood(1.0, "受教于" + _event.m.Oathtaker.getName());
 				_event.m.Oathtaker.improveMood(0.5, "教授了" + _event.m.Apprentice.getName() + "某些东西");
 
 				if (_event.m.Apprentice.getMoodState() >= this.Const.MoodState.Neutral)

@@ -16,7 +16,7 @@ this.grand_diviner_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "该角色目睹了本不该看见的事物，历经了本不属于他们的经历。在他们少数独处的时间里，你曾瞥见过他们脸上那不加控制的恐惧。或许只是佣兵生活终于把他们压垮了罢了。";
+		return "该角色看见了不该看见的事物，还能借用一段不属于自己的经历。偶尔撞见他独处，你会瞥见他脸上毫不掩饰的恐惧。也许只是佣兵生涯的重压终于让他吃不消了。";
 	}
 
 	function onDeath( _fatalityType )

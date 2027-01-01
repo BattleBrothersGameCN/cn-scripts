@@ -5,7 +5,7 @@ this.scavenger_follower <- this.inherit("scripts/retinue/follower", {
 		this.follower.create();
 		this.m.ID = "follower.scavenger";
 		this.m.Name = "拾荒者";
-		this.m.Description = "无论是你某个伙计的儿子，还是你拽进来的野孩子，拾荒者通过从战场上收集零零碎碎拥有了一席之地。";
+		this.m.Description = "这孩子也许是某个弟兄的儿子，也许是你一时心软收留的流浪儿。每次打完仗，拾荒者都靠捡回来的零碎东西为战团出一份力。";
 		this.m.Image = "ui/campfire/scavenger_01";
 		this.m.Cost = 3000;
 		this.m.Effects = [
@@ -15,7 +15,7 @@ this.scavenger_follower <- this.inherit("scripts/retinue/follower", {
 		this.m.Requirements = [
 			{
 				IsSatisfied = false,
-				Text = "有一颗心"
+				Text = "心存怜悯"
 			}
 		];
 	}

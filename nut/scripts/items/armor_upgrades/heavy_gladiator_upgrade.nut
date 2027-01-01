@@ -6,7 +6,7 @@ this.heavy_gladiator_upgrade <- this.inherit("scripts/items/armor_upgrades/armor
 		this.m.ID = "armor_upgrade.heavy_gladiator_upgrade";
 		this.m.Name = "金属护甲片";
 		this.m.Description = "提供了额外防护的金属护甲片。";
-		this.m.ArmorDescription = "这件盔甲安装了一块金属护甲片，提供了额外的防护。";
+		this.m.ArmorDescription = "这件盔甲装有多块金属护甲片，提供了额外的防护。";
 		this.m.Icon = "armor_upgrades/upgrade_25.png";
 		this.m.IconLarge = this.m.Icon;
 		this.m.OverlayIcon = "armor_upgrades/icon_upgrade_25.png";

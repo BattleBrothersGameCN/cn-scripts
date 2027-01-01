@@ -5,7 +5,7 @@ this.lionheart_potion_item <- this.inherit("scripts/items/item", {
 		this.item.create();
 		this.m.ID = "accessory.lionheart_potion";
 		this.m.Name = "狮心药剂";
-		this.m.Description = "勇敢如狮！这种药水能抑制恐惧，增进勇气，直到对自我能力的严重高估的程度。谨慎服用。效果持续到下一场战斗。";
+		this.m.Description = "勇敢如狮！这种药剂能抑制恐惧、激发勇气，甚至让人高估自己的本事，到了离谱的地步。请谨慎服用。效果持续整个下一场战斗。";
 		this.m.SlotType = this.Const.ItemSlot.None;
 		this.m.ItemType = this.Const.Items.ItemType.Usable;
 		this.m.IsDroppedAsLoot = true;

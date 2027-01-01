@@ -7,7 +7,7 @@ this.bone_platings_upgrade <- this.inherit("scripts/items/armor_upgrades/armor_u
 		this.armor_upgrade.create();
 		this.m.ID = "armor_upgrade.bone_platings";
 		this.m.Name = "骨质甲板";
-		this.m.Description = "这层精巧的外板由强悍但异常轻质的骨头制成，作为穿戴在常规盔甲外的崩落装甲使用。";
+		this.m.Description = "这些精美的骨板由异常轻巧却坚硬的骨骼制成，覆在普通盔甲外，能以自身破碎为代价吸收冲击。";
 		this.m.ArmorDescription = "一层精巧的骨板安装在这件盔甲上。";
 		this.m.Icon = "armor_upgrades/upgrade_06.png";
 		this.m.IconLarge = this.m.Icon;
@@ -30,7 +30,7 @@ this.bone_platings_upgrade <- this.inherit("scripts/items/armor_upgrades/armor_u
 			id = 14,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "完全吸收每场战斗中不能无视护甲的第一次命中伤害"
+			text = "每场战斗中，完全吸收首次命中躯干且未完全无视护甲的攻击伤害"
 		});
 		result.push({
 			id = 14,
@@ -47,7 +47,7 @@ this.bone_platings_upgrade <- this.inherit("scripts/items/armor_upgrades/armor_u
 			id = 14,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "完全吸收每场战斗中不能无视护甲的第一次命中伤害"
+			text = "每场战斗中，完全吸收首次命中躯干且未完全无视护甲的攻击伤害"
 		});
 	}
 

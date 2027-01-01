@@ -4,7 +4,7 @@ this.named_steppe_helmet_with_mail <- this.inherit("scripts/items/helmets/named/
 	{
 		this.named_helmet.create();
 		this.m.ID = "armor.head.named_steppe_helmet_with_mail";
-		this.m.Description = "一顶匠心独运的草原风头盔。头盔上饰有金漆，加装护颊。";
+		this.m.Description = "一顶做工精湛的草原式头盔，缀有金饰，另配护颊。";
 		this.m.NameList = [
 			"草原盔",
 			"装饰护鼻盔",

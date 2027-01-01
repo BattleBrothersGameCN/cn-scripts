@@ -10,7 +10,7 @@ this.wildman_offers_mushrooms_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 100.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_25.png[/img]你在一棵大树底下乘凉。 不知何故，一束阳光从树顶穿透重重树叶缝隙照耀到你的眼睛。 你遇到了野人 %wildman% 站起来活动了下身子。 他拿了一把各种各样的东西：蘑菇、花瓣、浆果。 放到你面前问你要不要。",
+			Text = "[img]gfx/ui/events/event_25.png[/img]你在一棵大树底下乘凉。 不知怎么的，一束阳光穿透了层层树冠，刺得你睁不开眼。你起身想换个地方，正碰上野人 %wildman%。他递来一把不知能不能吃的东西，有蘑菇、花瓣、浆果。他哼了一声，把手往你脸前凑了凑。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -24,7 +24,7 @@ this.wildman_offers_mushrooms_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "呃，不要谢谢。",
+					Text = "呃，不用了，谢谢。",
 					function getResult( _event )
 					{
 						return 0;
@@ -40,7 +40,7 @@ this.wildman_offers_mushrooms_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_25.png[/img]令人惊讶的是，这些森林食物实际上相当不错。 甜，但不太甜，并带有一丝橡木的味道。 你要感谢野人的礼物。 他把双手高高举起，摇晃着你早先错误地认为是人类出于人道目的的武器的现在的树枝。 他和你开口说话时，许多彩虹猫猫从他嘴里欢跳而出。 他的舌头吐出一串晦涩难懂的古老词汇，在他的嘴边…嘴边…嘴边飘动着。拖出一声长长的叹息。 你对他的这些把戏很满意。于是向他挥一挥手，但发现你的每根手指也是一只手，你竟然以前从来都没发现。 你的信仰受到了巨大的冲击，你童年的记忆充斥着飞逝的脚步，摇曳着你的婴儿床，你的领地，你的城堡。 都是假的。所有的一切！黑暗降临了。深渊在微笑。\n\n你醒了躺在地上，%otherguy% 轻轻地用一块湿毛巾擦着你的额头。%SPEECH_ON%他回来了！ You alright?%SPEECH_OFF%你不太记得发生了什么事，但你的理智却在拼命地告诉你不要问。 你只是点头回应，然后带着你的人继续前进。",
+			Text = "[img]gfx/ui/events/event_25.png[/img]令人惊讶的是，这些森林食物实际上相当不错。 甜，但不太甜，并带有一丝橡木的味道。 你谢、谢了野人送的礼。他升得好高好高，升上了天，万物的天，摇晃着他那两根树、树枝。先前你居然把它们错当成人的胳膊，还以为是用来干人事的。他一开口，嘴里就下起了猫雨。他的舌头是一门语言，由一颗颗大理石纹的字母组成，飘在他唇前，一声……一声……一声长叹就是一句话。你很领他的情，冲他喂了喂……挥了挥手，但发现你的每根手指也是一只手，你竟然以前从来都没发现。 你的信仰受到了巨大的冲击，你童年的记忆充斥着飞逝的脚步，摇曳着你的婴儿床，你的领地，你的城堡。 都是假的。所有的一切！黑暗降临了。黑暗在微笑。\n\n你醒来时躺在地上，%otherguy% 轻轻地用一块湿毛巾擦着你的额头。%SPEECH_ON%他醒了！你没事吧？%SPEECH_OFF%你不太记得发生了什么事，但你的理智却在拼命地告诉你不要问。 你只是点头回应，然后带着你的人继续前进。",
 			Image = "",
 			List = [],
 			Characters = [],

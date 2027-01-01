@@ -5,7 +5,7 @@ this.large_quiver_of_bolts <- this.inherit("scripts/items/ammo/ammo", {
 		this.ammo.create();
 		this.m.ID = "ammo.bolts";
 		this.m.Name = "大弩矢袋";
-		this.m.Description = "一大袋弩矢，适用于弩。弹药充足时，会在战斗后自动补充。";
+		this.m.Description = "一大袋弩矢，使用弩时必备。弹药充足时，会在战斗后自动补充。";
 		this.m.Icon = "ammo/quiver_04.png";
 		this.m.IconEmpty = "ammo/quiver_04_empty.png";
 		this.m.SlotType = this.Const.ItemSlot.Ammo;

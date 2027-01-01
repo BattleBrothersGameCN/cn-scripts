@@ -7,7 +7,7 @@ this.named_two_handed_mace <- this.inherit("scripts/items/weapons/named/named_we
 		this.updateVariant();
 		this.m.ID = "weapon.named_two_handed_mace";
 		this.m.NameList = this.Const.Strings.TwoHandedMaceNames;
-		this.m.Description = "一把出自名副其实大师之手的巨大双手大棒。尽管其头部巨大，但对有经验的人来说，它的平衡极佳且相当趁手。";
+		this.m.Description = "这把大型双手骨朵出自一位真正的锻造大师之手。尽管锤头硕大，重心却恰到好处，老手用起来也颇为顺手。";
 		this.m.Categories = "骨朵, 双手持";
 		this.m.SlotType = this.Const.ItemSlot.Mainhand;
 		this.m.BlockedSlotType = this.Const.ItemSlot.Offhand;

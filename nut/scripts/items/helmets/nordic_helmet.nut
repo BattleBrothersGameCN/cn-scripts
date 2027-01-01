@@ -5,7 +5,7 @@ this.nordic_helmet <- this.inherit("scripts/items/helmets/helmet", {
 		this.helmet.create();
 		this.m.ID = "armor.head.nordic_helmet";
 		this.m.Name = "北欧盔";
-		this.m.Description = "一顶加装有金属板，加强了防护面颈部防护的北欧式头盔。";
+		this.m.Description = "一顶加装金属板以增强面部和颈部防护的北欧式头盔。";
 		this.m.ShowOnCharacter = true;
 		this.m.IsDroppedAsLoot = true;
 		this.m.HideHair = true;

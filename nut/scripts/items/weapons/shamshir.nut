@@ -5,7 +5,7 @@ this.shamshir <- this.inherit("scripts/items/weapons/weapon", {
 		this.weapon.create();
 		this.m.ID = "weapon.shamshir";
 		this.m.Name = "狮尾弯刀";
-		this.m.Description = "这把南方异域精制弯刀的弯曲刀刃，牺牲了一些刺击和穿甲，换来了割出深伤口的能力。是件这片大陆上少有的武器。";
+		this.m.Description = "这把来自南方的异域弯刀做工精良。弧形刀刃很容易割出深深的伤口，却不太适合刺击和穿甲。这种刀在本地很少见。";
 		this.m.Categories = "剑，单手持";
 		this.m.IconLarge = "weapons/melee/scimitar_01.png";
 		this.m.Icon = "weapons/melee/scimitar_01_70x70.png";

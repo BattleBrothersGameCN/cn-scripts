@@ -13,7 +13,7 @@ this.pimp_vs_harlot_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 99999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_92.png[/img]你在小镇的一栋建筑外面遇见了一个男人和一个女人正在争吵。%SPEECH_ON%为什么我要给你所有的东西？ 所有事都是我做的！%SPEECH_OFF%女人喊道。男人摸了摸下巴，回答道。%SPEECH_ON%我负责拉拢业务！ 如果没有我，你找到的工作吗？%SPEECH_OFF%那个女人看见了你，回过头来问你愿不愿意跟她上床。 她看起来就像是两个圆圈和一个三角，你有点想要来一发。 女人伸出手来，说道。%SPEECH_ON%看？只要我张开双腿，半个世界都准备着和我做生意。%SPEECH_OFF%想当皮条客的人请你对他的“前景”讲点道理。",
+			Text = "[img]gfx/ui/events/event_92.png[/img]你在小镇的一栋建筑外面遇见了一个男人和一个女人正在争吵。%SPEECH_ON%为什么我要给你所有的东西？ 所有事都是我做的！%SPEECH_OFF%女人喊道。男人摸了摸下巴，回答道。%SPEECH_ON%我负责拉拢业务！ 如果没有我，你找得到活儿吗？%SPEECH_OFF%那个女人看见了你，回过头来问你愿不愿意跟她上床。 就算她长得只剩两个圆圈加一个三角，你大概也肯来上一回。 女人伸出手来，说道。%SPEECH_ON%看？只要我张开双腿，半个世界都准备着和我做生意。%SPEECH_OFF%想当皮条客的人请你劝劝这位“准雇员”。",
 			Image = "",
 			List = [],
 			Options = [
@@ -51,7 +51,7 @@ this.pimp_vs_harlot_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Monk != null)
 				{
 					this.Options.push({
-						Text = "我们的僧侣有什么想说的吗，对于这场…交易？",
+						Text = "我们的僧侣对这门……行当有什么话想说吗？",
 						function getResult( _event )
 						{
 							return "Monk";
@@ -76,7 +76,7 @@ this.pimp_vs_harlot_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_92.png[/img]你给出了你的答案。%SPEECH_ON%皮条客给你提供了保护。 只是因为每个摇摆的家伙都想要你两腿之间的东西并不能保证你的安全。 一次最轻微的怠慢也有可能激发一个顾客更加黑暗更加暴力的本性。%SPEECH_OFF% 皮条客点了点头。%SPEECH_ON%对嘛！听他的！%SPEECH_OFF%思考了一会，妓女点了点头，然后突然扇了皮条客一个耳光。 他哀嚎着捂着脸颊。 女人又点了点头。%SPEECH_ON%就这个弱鸡还说要来保护我？日安，先生。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_92.png[/img]你给出了你的答案。%SPEECH_ON%皮条客给你提供了保护。 别以为是个带把的都想要你两腿之间那点东西，你就安全了。 一次最轻微的怠慢也有可能激发一个顾客更加黑暗更加暴力的本性。%SPEECH_OFF% 皮条客点了点头。%SPEECH_ON%对嘛！听他的！%SPEECH_OFF%思考了一会，妓女点了点头，然后突然扇了皮条客一个耳光。 他哀嚎着捂着脸颊。 女人又点了点头。%SPEECH_ON%就这个弱鸡还说要来保护我？日安，先生。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -97,13 +97,13 @@ this.pimp_vs_harlot_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_92.png[/img]带着慈父般的微笑，你搭上了皮条客的肩膀。%SPEECH_ON%你能让一个女人从良，但是却无法让娼妓行业没有女人。%SPEECH_OFF%皮条客仔细思考了一下。 你也是，因为你从来就不是一个逻辑感很强的人。 皮条客看了向你。%SPEECH_ON%什么？%SPEECH_OFF%那个女士走上前来，搭上了皮条客的另一边肩膀。%SPEECH_ON%我认为他的意思是让你摆脱我。%SPEECH_OFF%皮条客挑了挑眉毛，女人解释道。%SPEECH_ON%打个比方来说。%SPEECH_OFF%皮条客叹了一口气。%SPEECH_ON%我就没听懂你们两个在说什么，但是好吧。 我认为我在这可以做成一单生意。 这一个女人，那一个女人，出售各种各样的东西，挣一些克朗，早早地退休。 好吧，回去磨小麦吧，直到我再也干不下去，死了为止。%SPEECH_OFF%男人一边走一边对你们嗤之以鼻。",
+			Text = "[img]gfx/ui/events/event_92.png[/img]带着慈父般的微笑，你搭上了皮条客的肩膀。%SPEECH_ON%你能从妓女身上抹去女人味，却抹不掉女人身上的婊子气。%SPEECH_OFF%皮条客仔细思考了一下。 你也是，因为你从来就不是一个逻辑感很强的人。 皮条客看向你。%SPEECH_ON%什么？%SPEECH_OFF%那个女士走上前来，搭上了皮条客的另一边肩膀。%SPEECH_ON%我认为他的意思是让你放我自由。%SPEECH_OFF%皮条客挑了挑眉毛，女人解释道。%SPEECH_ON%打个比方来说。%SPEECH_OFF%皮条客叹了一口气。%SPEECH_ON%我就没听懂你们两个在说什么，但是好吧。 我认为我在这可以做成一单生意。 这一个女人，那一个女人，让她们做些皮肉买卖，挣一些克朗，早早地退休。 好吧，回去磨小麦吧，直到我再也干不下去，死了为止。%SPEECH_OFF%男人抽着鼻子走了。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "皮条客游戏并非适合所有人。",
+					Text = "不是谁都能当皮条客的。",
 					function getResult( _event )
 					{
 						return 0;
@@ -118,7 +118,7 @@ this.pimp_vs_harlot_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Minstrel",
-			Text = "[img]gfx/ui/events/event_92.png[/img]%minstrel% 这个吟游诗人向前走了两步。%SPEECH_ON%噢，这不就是一个傻瓜和一个妓女的故事吗？ 我一眼就看出来你应该怎么做：向他们解释一下什么是永恒的爱！%SPEECH_OFF%女人叉着手，抬了抬眉毛。%SPEECH_ON%你到底再说什－%SPEECH_OFF%吟游诗人抬起了手，用歌咏般的语调打断她的话。%SPEECH_ON%啊哈！爱，是的，爱无处不在。 最好让它爆发！我说的不仅仅是他的鸡鸡和蛋蛋。 他爱你，亲爱的，你还没有发现吗？ 他为什么只和你一起从事娼妓行业？ 一个皮条客需要多种多样的职员，而不是唯一神圣的那一个哦，哦哦。%SPEECH_OFF%皮条客低下了头，羞红了脸。 他承认这是真的，所有都是真的。 女人的目光飘向了远方，脸色发红。 他们的目光相遇了。你滚你的。 最终两人拥抱在了一起，尽情地卿卿我我起来。%minstrel% 挠了挠脸颊。%SPEECH_ON%虽然我是个诗人，但是甚至没有…意识到这个。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_92.png[/img]%minstrel% 这个吟游诗人向前走了两步。%SPEECH_ON%噢，这不就是一个傻瓜和一个妓女的故事吗？ 我一眼就看出来你应该怎么做：向这娘们表白你至死不渝的爱！%SPEECH_OFF%女人叉着手，皱起眉头。%SPEECH_ON%你到底在说什－%SPEECH_OFF%吟游诗人挥手把她拨到一边，抬起手臂，放声高唱起来。%SPEECH_ON%啊哈！爱，是的，爱无处不在。 最好让它爆发！我说的不仅仅是他的鸡鸡和蛋蛋。 他爱你，亲爱的，你还没有发现吗？ 他为什么只和你一起从事娼妓行业？ 一个皮条客需要多种多样的阵容，而不是只守着这一份生意——哦，哦哦！%SPEECH_OFF%皮条客低下了头，羞红了脸。 他承认这是真的，所有都是真的。 女人望向他，脸色发红。 他们的目光相遇了。你翻了个白眼。 最终两人拥抱在了一起，尽情地卿卿我我起来。%minstrel% 挠了挠脸颊。%SPEECH_ON%我是个诗人，自己竟然还没……意识到。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -150,7 +150,7 @@ this.pimp_vs_harlot_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Tailor",
-			Text = "[img]gfx/ui/events/event_92.png[/img]\'啧啧啧\'，%tailor% 抬头挺胸地站起来，摇着头。 他用手指划过妓女的裙子。 他说道：他认为妓女们应该都是美丽的。 皮条客举起了他的手。%SPEECH_ON%你这是在侮辱我的财产。%SPEECH_OFF%%tailor% 鞠了一躬。%SPEECH_ON%不好意思，先生，但是我确定你让她穿成这样已经是对她的侮辱了。 我不知道她是否是为了不要让你用一个皮条客的，额，懒洋洋的经济眼光来对着她吼叫。%SPEECH_OFF%皮条客掏出了匕首，猛地刺向裁缝。 裁缝侧身一让，堪堪避过了利刃。 他立刻回过身来，把一把剪刀架在了皮条客的脖子上。%SPEECH_ON%嗯，这是一个多么奇怪姿势。 我敢说你现在只有两条路可走，而且一条比另一条要窄得多。 是的，没错，你明白了，不是吗？ 赔款，否则我就割开你的喉咙，解决你这个麻烦，而且我的要求会让你大吃一惊。%SPEECH_OFF%皮条客匆忙地掏出了一些克朗来拯救他的生命。 裁缝合拢了他的剪刀，收回了他的口袋。%SPEECH_ON%好的。现在是一些建议。 你可以在街那头买到一些便宜的亚麻布。 在店里工作的那个男人，嗯，特别擅长给女人装衣服…还有男人。再会。%SPEECH_OFF%%tailor% 裁缝看向你，笑了笑，问道他是不是可以走了，去店里花他刚刚挣的钱。",
+			Text = "[img]gfx/ui/events/event_92.png[/img]\'啧啧啧\'，%tailor% 大摇大摆地走上前，摇着头。 他用手指划过妓女的裙子。 他说道：他认为妓女们应该都是美丽的。 皮条客举起了他的手。%SPEECH_ON%你这是在侮辱我的财产。%SPEECH_OFF%%tailor% 鞠了一躬。%SPEECH_ON%不好意思，先生，但是我确定你让她穿成这样已经是对她的侮辱了。 要不是听见你冲她大吼大叫，显摆你们皮条客那套，嗯，漫不经心的生意经，我还真看不出来她是靠卖身挣钱的。%SPEECH_OFF%皮条客掏出了匕首，猛地刺向裁缝。 裁缝侧身一让，堪堪避过了利刃。 他立刻回过身来，把一把剪刀架在了皮条客的脖子上。%SPEECH_ON%嗯，这处境多有意思。 我敢说你现在只有两条路可走，而且一条比另一条亮闪闪得多。 是的，没错，你明白了，不是吗？ 掏钱，否则我就割开你的喉咙，剪掉你的蛋蛋。至于先剪哪儿，你可未必猜得到。%SPEECH_OFF%皮条客匆忙地掏出了一些克朗来拯救他的生命。 裁缝合拢了他的剪刀，收回了他的口袋。%SPEECH_ON%好的。现在是一些建议。 你可以在街那头买到一些便宜的亚麻布。 在店里工作的那个男人，嗯，特别擅长给女人做衣服…还有男人。再会。%SPEECH_OFF%%tailor% 裁缝看向你，笑了笑，问道他是不是可以走了，去店里花他刚刚挣的钱。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -181,7 +181,7 @@ this.pimp_vs_harlot_event <- this.inherit("scripts/events/event", {
 					text = _event.m.Tailor.getName() + " 获得了 [color=" + this.Const.UI.Color.PositiveEventValue + "]+2[/color]主动值"
 				});
 				this.Characters.push(_event.m.Tailor.getImagePath());
-				_event.m.Tailor.improveMood(1.0, "把一个皮条客剪成合适的尺寸");
+				_event.m.Tailor.improveMood(1.0, "拿剪刀挫了一个皮条客的威风");
 
 				if (_event.m.Tailor.getMoodState() >= this.Const.MoodState.Neutral)
 				{
@@ -196,7 +196,7 @@ this.pimp_vs_harlot_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Monk",
-			Text = "[img]gfx/ui/events/event_92.png[/img]%monk% 这个僧侣走上前。 他抓住皮条客的手。 如果你那样做，皮条客肯定会退缩或打你。 但这位圣人是如此优雅和谦逊，皮条客只是盯着他看。 僧侣热情地笑了。%SPEECH_ON%这不是你要走的路，这一点很清楚。 你没有办法对付这个女人，而这只是一个女人，而皮条客需要很多。 古神告诉我，你注定要走另一条路，一条适合更坚强的人的路。 我想说你适合加入一个雇佣兵战团。 把女人们的争吵留给蛇头吧。%SPEECH_OFF%皮条客想了一会儿，但你可以看出他已经被这些话打动了。 他问你是否愿意接受他加入你的战团。",
+			Text = "[img]gfx/ui/events/event_92.png[/img]%monk% 这个僧侣走上前。 他抓住皮条客的手。 如果你那样做，皮条客肯定会退缩或打你。 但这位圣人是如此优雅和谦逊，皮条客只是盯着他看。 僧侣热情地笑了。%SPEECH_ON%这不是你要走的路，这一点很清楚。 你没有办法对付这个女人，而这只是一个女人，而皮条客需要很多。 旧神告诉我，你注定要走另一条路，一条适合更坚强的人的路。 我想说你适合加入一个雇佣兵战团。 管教女人这种活儿，就留给耍蛇人吧。%SPEECH_OFF%皮条客想了一会儿，但你可以看出他已经被这些话打动了。 他问你是否愿意接受他加入你的战团。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -244,7 +244,7 @@ this.pimp_vs_harlot_event <- this.inherit("scripts/events/event", {
 					"pimp_background"
 				]);
 				_event.m.Dude.setTitle("皮条客");
-				_event.m.Dude.getBackground().m.RawDescription = "在你访问" + _event.m.Town.getName() + "期间，你发现 %name% 正在和他唯一的妓女争吵。" + _event.m.Monk.getName() + "说服他加入了战团，你同意带他一起走。希望他在盾墙里战斗的本领高过和妓女吵架的。";
+				_event.m.Dude.getBackground().m.RawDescription = "在你访问" + _event.m.Town.getName() + "期间，你发现 %name% 正在和他唯一的妓女争吵。" + _event.m.Monk.getName() + "说服他加入了战团，你也同意收下他。希望他在盾墙里作战的本事比管教妓女的本事强。";
 				_event.m.Dude.getBackground().buildDescription(true);
 				this.Characters.push(_event.m.Dude.getImagePath());
 			}

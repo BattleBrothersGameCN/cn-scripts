@@ -15,7 +15,7 @@ this.farmer_old_tricks_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "只是不要尝试把它们丢到你的肩膀上。",
+					Text = "可别想把人从肩头往身后甩。",
 					function getResult( _event )
 					{
 						return 0;

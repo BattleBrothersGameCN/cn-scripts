@@ -33,11 +33,11 @@ this.good_food_variety_event <- this.inherit("scripts/events/event", {
 					}
 					else if (bro.getSkills().hasSkill("trait.gluttonous") || bro.getSkills().hasSkill("trait.fat"))
 					{
-						bro.improveMood(2.0, "非常感谢食物的多样性");
+						bro.improveMood(2.0, "对丰富多样的伙食感到非常满意");
 					}
 					else
 					{
-						bro.improveMood(1.0, "欣赏食物的多样性");
+						bro.improveMood(1.0, "对丰富多样的伙食感到满意");
 					}
 
 					if (bro.getMoodState() >= this.Const.MoodState.Neutral)

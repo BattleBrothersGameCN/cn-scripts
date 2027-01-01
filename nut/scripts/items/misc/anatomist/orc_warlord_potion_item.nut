@@ -5,7 +5,7 @@ this.orc_warlord_potion_item <- this.inherit("scripts/items/misc/anatomist/anato
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.orc_warlord_potion";
 		this.m.Name = "力量真言药剂";
-		this.m.Description = "有许多军事家都希望兽人能被驯服，因为如果有人能控制绿皮，并用人类的智慧去引导他们的蛮力，那他们肯定会掌握一股不可阻挡的力量。只要吨了这瓶药，这样的幻想就触手可及了！";
+		this.m.Description = "有许多军事家都希望兽人能被驯服，因为如果有人能控制绿皮，并用人类的智慧去引导他们的蛮力，那他们肯定会掌握一股不可阻挡的力量。只要喝下这瓶药，这样的幻想就触手可及了！";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_17.png";
 		this.m.Value = 0;

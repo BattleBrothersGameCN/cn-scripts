@@ -8,7 +8,7 @@ this.belly_dancer_background <- this.inherit("scripts/skills/backgrounds/charact
 		this.m.Icon = "ui/backgrounds/background_64.png";
 		this.m.BackgroundDescription = "";
 		this.m.GoodEnding = "南方肚皮舞者%name%在适当的时候离开了战团。虽然他的……特殊技能让他成为了一名出色的士兵，但这并不是他生活的动力所在。通过节奏感强、性感迷人的动作来娱乐观众，才是他的人生追求。你最近听说，他不仅在维齐尔的宫廷中表演，还凭借在%companyname%的经历，提供起了军事参谋服务。";
-		this.m.BadEnding = "战团不像你想象的那么成功，许多人离开了这支队伍。来自南方肚皮舞者%name%也加入了他们的行列。不幸的是，他想在北方做生意，借此传播他的文化。没多久，当地人就指控他使用“突破身体限制的巫术”，把他送上了火刑柱。";
+		this.m.BadEnding = "战团不像你想象的那么成功，许多人离开了这支队伍。来自南方的肚皮舞者%name%也加入了他们的行列。不幸的是，他想在北方靠跳舞谋生，借此传播他的文化。没多久，当地人就指控他使用“未经许可的肢体巫术”，把他送上了火刑柱。";
 		this.m.HiringCost = 0;
 		this.m.DailyCost = 20;
 		this.m.Excluded = [

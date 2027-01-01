@@ -5,7 +5,7 @@ this.daze_bomb_item <- this.inherit("scripts/items/weapons/weapon", {
 		this.weapon.create();
 		this.m.ID = "weapon.daze_bomb";
 		this.m.Name = "闪光罐";
-		this.m.Description = "一个装满神秘粉末的投掷用罐子。这些粉末受到冲击会剧烈反应，发出强烈闪光和巨大声响。使周围的人茫然。";
+		this.m.Description = "一个装满神秘粉末的投掷用罐子。这些粉末受到冲击会剧烈反应，发出强烈闪光和巨大声响。使周围的人陷入“茫然”状态。";
 		this.m.IconLarge = "tools/daze_bomb_01.png";
 		this.m.Icon = "tools/daze_bomb_01_70x70.png";
 		this.m.SlotType = this.Const.ItemSlot.Offhand;
@@ -72,7 +72,7 @@ this.daze_bomb_item <- this.inherit("scripts/items/weapons/weapon", {
 			id = 5,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "可使最多[color=" + this.Const.UI.Color.DamageValue + "]7[/color]个目标茫然2回合。"
+			text = "可使最多[color=" + this.Const.UI.Color.DamageValue + "]7[/color] 个目标陷入“茫然”状态，持续 2 回合。"
 		});
 		result.push({
 			id = 6,

@@ -3,8 +3,8 @@ this.censer_strike <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "actives.censer_strike";
-		this.m.Name = "香炉打击";
-		this.m.Description = "用武器化的香炉击中目标，并在攻击后留下有害的瘴气。虽有些难以预测，但凭借些许运气和技巧，能够在两格距离外或绕过盾牌掩护进行攻击。";
+		this.m.Name = "提炉打击";
+		this.m.Description = "用改作武器的提炉击打目标，沿途留下有害的瘴气。招数有些难以捉摸，但凭着一点运气和技巧，既能打到2格外的目标，也能越过或绕开盾牌的掩护。";
 		this.m.KilledString = "砸击致死";
 		this.m.Icon = "skills/active_228.png";
 		this.m.IconDisabled = "skills/active_228_sw.png";

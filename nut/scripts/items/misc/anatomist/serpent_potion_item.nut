@@ -53,7 +53,7 @@ this.serpent_potion_item <- this.inherit("scripts/items/misc/anatomist/anatomist
 			id = 11,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "每有一个邻近目标的盟友，将获得额外[color=" + this.Const.UI.Color.PositiveValue + "]+3%[/color]近战命中率"
+			text = "目标身边每有一名友军，你就能额外获得 [color=" + this.Const.UI.Color.PositiveValue + "]+3%[/color]近战命中率"
 		});
 		result.push({
 			id = 65,

@@ -16,7 +16,7 @@ this.orc_warrior_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色的身体突变并长出了许多冗余的突触，使其即使受到致命打击也能够维持对视觉、听觉和肌肉控制的一定程度的掌控。";
+		return "该角色的身体发生了突变，长出了许多备用突触。即便挨了足以让人失去行动能力的重击，他仍能在一定程度上保持视听能力，控制自己的肌肉。";
 	}
 
 	function getTooltip()
@@ -36,7 +36,7 @@ this.orc_warrior_potion_effect <- this.inherit("scripts/skills/skill", {
 				id = 11,
 				type = "text",
 				icon = "ui/icons/special.png",
-				text = "[color=" + this.Const.UI.Color.PositiveValue + "]33%[/color] 的几率抵抗茫然、踉跄、昏迷、分神和凋零效果"
+				text = "[color=" + this.Const.UI.Color.PositiveValue + "]33%[/color] 的几率抵抗茫然、趔趄、昏迷、分神和凋零效果"
 			},
 			{
 				id = 12,

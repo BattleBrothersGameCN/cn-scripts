@@ -5,7 +5,7 @@ this.traumatized_injury <- this.inherit("scripts/skills/injury_permanent/permane
 		this.permanent_injury.create();
 		this.m.ID = "injury.traumatized";
 		this.m.Name = "精神创伤";
-		this.m.Description = "这个角色已经死过一次了。死亡曾经就摆在他的面前，死去活来的经历留下了一个垮了的人。";
+		this.m.Description = "该角色到鬼门关外走了一遭。亲眼见识了自己的死期，又死而复生，这番经历彻底击垮了他。";
 		this.m.Icon = "ui/injury/injury_permanent_icon_13.png";
 	}
 

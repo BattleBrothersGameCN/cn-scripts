@@ -150,7 +150,7 @@ this.mood_check <- this.inherit("scripts/skills/skill", {
 				{
 					id = 2,
 					type = "description",
-					text = "最近的事件使这名角色处于一种兴奋状态，他为把时间花在战团里感到高兴，确信能战胜任何敌人。说真的，这样有点烦人。"
+					text = "最近发生的事让该角色欣喜若狂。他乐意为战团效力，坚信无论遇到什么敌人都能取胜。说真的，都快让人嫌烦了。"
 				},
 				{
 					id = 11,

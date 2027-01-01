@@ -9,13 +9,13 @@ this.anatomist_white_nachzehrer_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 999999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_184.png[/img]{%anatomist%最近没怎么写他的日记。当他写的时候，笔只是轻轻敲打着纸张，却没有任何重要的内容。你询问他为什么烦恼。他用忧郁的语气回答道，他来这片土地的首要目标就是要找到白色纳克扎勒，一种比它种族中的任何一种都大的怪物。你告诉他你已经杀了几只相当肥大的纳克，但解剖学家摇了摇头。%SPEECH_ON% 根据文献，这种纳克扎勒无人能杀，因为它变得如此之大，肉已经变成了白色，而且它被覆盖着一层一层厚厚的老茧，任何钢铁都无法 penetrate。我希望在这片土地找到它，但看来我可能是被唬弄了。也许告诉我这个故事的解剖学家让我去了一次徒劳的狩猎。我担心，流氓，我已经变成了一个傻瓜。%SPEECH_OFF% 你告诉他这个生物听起来像纳克扎勒的“国王”，如果是这样，那么它可能不再漫游，而是使用一些较小的纳克扎勒来为它工作。解剖学家笑了起来。 %SPEECH_ON%确实，这可能就是真相！当然，这需要我亲自去查探。%SPEECH_OFF% 你进一步证实自己的想法，指出也许“白色纳克扎勒”之所以如此苍白是因为它没有得到足够的阳光。解剖学家笑了。%SPEECH_ON%拜托，流氓，你的第一次观察就足够了。%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_184.png[/img]{%anatomist%最近没怎么写他的日记。当他写的时候，笔只是轻轻敲打着纸张，却没有任何重要的内容。你询问他为什么烦恼。他用忧郁的语气回答道，他来这片土地的首要目标就是要找到白色食尸鬼，一头比所有同类都更庞大的怪物。你告诉他你已经杀了几只相当肥大的食尸鬼，但解剖学家摇了摇头。%SPEECH_ON%据文献记载，无人能杀死这头食尸鬼。它长得太大，连血肉都变成了白色，全身布满高高隆起的老茧，任何钢铁都无法刺穿。有人看见它在这一带游荡，我本想找到它，可现在看来，我兴许是被人误导了。也许讲这故事给我听的解剖学家们就是想让我白忙一场。流氓，我担心自己让人耍了。%SPEECH_OFF%你告诉他，这怪物听起来像是食尸鬼的“国王”。果真如此，它也许早就不再四处游荡，转而驱使一小支低等食尸鬼组成的军队替它办事。解剖学家笑了。%SPEECH_ON%说得对，还真有这个可能！果然还得靠你们这些平日里仰望紫袍领主惯了的平民，凭着洞察一切的慧眼，才能点醒我这糊涂人！%SPEECH_OFF%你越想越觉得有理，又说也许“白色食尸鬼”那么白，就是因为不常晒太阳。解剖学家笑了起来。%SPEECH_ON%拜托，流氓，头一个见解就已经够你贡献的了。%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "不要让你的“白娜恰”让你眼瞎，该死的蠢蛋。",
+					Text = "别为你的白色食尸鬼挨一拳落个黑眼圈，蠢货。",
 					function getResult( _event )
 					{
 						return 0;
@@ -26,7 +26,7 @@ this.anatomist_white_nachzehrer_event <- this.inherit("scripts/events/event", {
 			function start( _event )
 			{
 				this.Characters.push(_event.m.Anatomist.getImagePath());
-				_event.m.Anatomist.improveMood(1.5, "他对白色纳希扎尔存在的信念得以更新。");
+				_event.m.Anatomist.improveMood(1.5, "又相信白色食尸鬼确有其物了");
 
 				if (_event.m.Anatomist.getMoodState() > this.Const.MoodState.Neutral)
 				{

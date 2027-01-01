@@ -11,7 +11,7 @@ this.drunkard_loses_stuff_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 14.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_05.png[/img]当昨晚清点存货时，%drunkard% 多喝了一点酒，结果丢失了 %item%！\n\n你已经把叫带到你身边，而这个摇摇晃晃站着的男人仍然散发着酒气。 当他试图为自己辩解时候，他打了个嗝，但他所能做的就是倒在地上，变成一个酒鬼。 他一个劲儿地笑，但你看不出有啥可笑的。%otherguy% 问你该怎么处置这个家伙。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]当昨晚清点存货时，%drunkard% 多喝了一点酒，结果丢失了 %item%！\n\n你派人把他带到面前，而这个摇摇晃晃站着的男人仍然散发着酒气。 当他试图为自己辩解的时候，他打了个嗝，但他所能做的就是醉倒在地，瘫成一团。 他一个劲儿地笑，但你看不出有啥可笑的。%otherguy% 问你该怎么处置这个家伙。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -25,7 +25,7 @@ this.drunkard_loses_stuff_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "罚他打扫茅厕一个月作为惩罚！",
+					Text = "罚他打扫茅厕一个月！",
 					function getResult( _event )
 					{
 						return "C";
@@ -54,7 +54,7 @@ this.drunkard_loses_stuff_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_05.png[/img]酒鬼仰面朝天，漫无目的地望着天空。 你看到他眼中的泪水，他掩面，试图掩盖他的羞耻。 关于他和他的过去，有一些你不知道的东西，也许是某些事情首先导致他喝酒。 你不可能因为一些人为不可控因素而惩罚他。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]酒鬼仰面朝天，漫无目的地望着天空。 你看到他眼中的泪水，他掩面，试图掩盖他的羞耻。 关于他和他的过去，有一些你不知道的东西，也许是某些事情首先导致他喝酒。 他自己都控制不住的事，你怎么能因此惩罚他呢？",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -76,7 +76,7 @@ this.drunkard_loses_stuff_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_05.png[/img]你拿起一把刷子，一个水桶，和一团缠在棍子上的硬羊毛。%SPEECH_ON%罚你刷马桶。一个月。%SPEECH_OFF%酒鬼睁大眼睛望着你，像是在恳求。%SPEECH_ON%先生，求你。我－嗝－没有…这些人，先生，他们－嗝－…%SPEECH_OFF%你抬起手，打断他。 那人试图站直身子，身子却在摇晃。 掰着指关节，你解释另一种选择。%SPEECH_ON%如果你不想承担这些责任，我们可以用鞭子加速惩罚你。 你更喜欢哪一个？%SPEECH_OFF%令人惊讶的是，这个酒鬼确实花了一些时间来思考这个问题，他的眉毛时而扬，时而降，他的鬼脸从嘴的一边传递另一边，深刻的意识到没有办法逃避。 最后，他同意了两种选择中最臭的那个。 你很震惊地看到这个选择居然花了这么长时间，你会开始怀疑战团的待遇到底有多糟糕。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]你拿起一把铲子，一个水桶，和一团缠在棍子上的硬羊毛。%SPEECH_ON%罚你打扫茅厕。一个月。%SPEECH_OFF%酒鬼睁大眼睛望着你，像是在恳求。%SPEECH_ON%先生，求你。我－嗝－没有…这些人，先生，他们－嗝－…%SPEECH_OFF%你抬起手，打断他。 那人试图站直身子，身子却在摇晃。 掰着指关节，你解释另一种选择。%SPEECH_ON%如果你不想承担这些责任，我们可以用鞭子加速惩罚你。 你更喜欢哪一个？%SPEECH_OFF%令人惊讶的是，这个酒鬼确实花了一些时间来思考这个问题，他的眉毛时而扬，时而降，嘴角左右抽搐，逐渐意识到没有办法逃避。 最后，他同意了两种选择中最臭的那个。 你很震惊地看到这个选择居然花了这么长时间，你会开始怀疑战团的伙食到底有多糟糕。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -98,7 +98,7 @@ this.drunkard_loses_stuff_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_38.png[/img]那人是被迫酗酒的，所以你打算逼他戒酒。 你下令鞭打。 几个能打的兄弟把酒鬼拖走了。 他不停地打嗝呻吟，头不停地晃动，似乎不知道发生了什么。 他们把他吊在树下，把他的衣服从背上扯下来。 挨了几下鞭子后，酒鬼意识到自己受到了惩罚，不由自主地大哭起来。 他以一种因酗酒和痛苦而变得模糊的语言乞求怜悯，就像一个在噩梦中为自由而战的人。 有一件事是肯定的：他再也不会犯这个错误了。",
+			Text = "[img]gfx/ui/events/event_38.png[/img]那人是被逼得借酒浇愁的，所以你打算逼他戒酒。 你下令鞭打。 几个战团兄弟把酒鬼拖走了。 他不停地打嗝呻吟，头不停地晃动，似乎不知道发生了什么。 他们把他吊在树下，把他的衣服从背上扯下来。 挨了几下鞭子后，酒鬼意识到自己受到了惩罚，不由自主地大哭起来。 酒劲和疼痛让他口齿不清，他苦苦求饶，仿佛正拼命挣脱一场噩梦。 有一件事是肯定的：他再也不会犯这个错误了。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -129,7 +129,7 @@ this.drunkard_loses_stuff_event <- this.inherit("scripts/events/event", {
 					icon = "ui/traits/trait_icon_29.png",
 					text = _event.m.Drunkard.getName() + "不再是个酒鬼"
 				});
-				_event.m.Drunkard.worsenMood(2.5, "被你命令鞭打了");
+				_event.m.Drunkard.worsenMood(2.5, "按你的命令受了鞭刑");
 				this.List.push({
 					id = 10,
 					icon = this.Const.MoodStateIcon[_event.m.Drunkard.getMoodState()],
@@ -149,7 +149,7 @@ this.drunkard_loses_stuff_event <- this.inherit("scripts/events/event", {
 						continue;
 					}
 
-					bro.worsenMood(1.0, "你的命令让人感到愤慨" + _event.m.Drunkard.getName() + "鞭打");
+					bro.worsenMood(1.0, "对你下令鞭打" + _event.m.Drunkard.getName() + "一事感到愤慨");
 
 					if (bro.getMoodState() < this.Const.MoodState.Neutral)
 					{
@@ -165,7 +165,7 @@ this.drunkard_loses_stuff_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_38.png[/img]那人是被迫酗酒的，所以你打算逼他戒酒。 你下令鞭打。 几个能打的队员把酒鬼拖走了。 他不停地打嗝呻吟，头不停地晃动，似乎不知道发生了什么。 他们把他吊在树下，把他的衣服从背上扯下来。 挨了几下鞭子后，酒鬼意识到自己受到了惩罚，不由自主地大哭起来。 他以一种因酗酒和痛苦而变得模糊的语言乞求怜悯，就像一个在噩梦中为自由而战的人。",
+			Text = "[img]gfx/ui/events/event_38.png[/img]那人是被逼得借酒浇愁的，所以你打算逼他戒酒。 你下令鞭打。 几个队员把酒鬼拖走了。 他不停地打嗝呻吟，头不停地晃动，似乎不知道发生了什么。 他们把他吊在树下，把他的衣服从背上扯下来。 挨了几下鞭子后，酒鬼意识到自己受到了惩罚，不由自主地大哭起来。 酒劲和疼痛让他口齿不清，他苦苦求饶，仿佛正拼命挣脱一场噩梦。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -190,7 +190,7 @@ this.drunkard_loses_stuff_event <- this.inherit("scripts/events/event", {
 						text = _event.m.Drunkard.getName() + "受到一处创伤"
 					}
 				];
-				_event.m.Drunkard.worsenMood(2.5, "被你命令鞭打了");
+				_event.m.Drunkard.worsenMood(2.5, "按你的命令受了鞭刑");
 				this.List.push({
 					id = 10,
 					icon = this.Const.MoodStateIcon[_event.m.Drunkard.getMoodState()],
@@ -210,7 +210,7 @@ this.drunkard_loses_stuff_event <- this.inherit("scripts/events/event", {
 						continue;
 					}
 
-					bro.worsenMood(1.0, "你的命令让人感到愤慨" + _event.m.Drunkard.getName() + "鞭打");
+					bro.worsenMood(1.0, "对你下令鞭打" + _event.m.Drunkard.getName() + "一事感到愤慨");
 
 					if (bro.getMoodState() < this.Const.MoodState.Neutral)
 					{

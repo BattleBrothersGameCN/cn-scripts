@@ -5,12 +5,12 @@ this.bounty_hunter_follower <- this.inherit("scripts/retinue/follower", {
 		this.follower.create();
 		this.m.ID = "follower.bounty_hunter";
 		this.m.Name = "赏金猎人";
-		this.m.Description = "这位穿着花哨的赏金猎人有个专装合同的口袋，合同上尽是那些最危险的人。他知道如何找到他们的藏身处，还会为所有完成的悬赏付上一大笔钱。";
+		this.m.Description = "这位引人注目的赏金猎人口袋里塞满了悬赏合同，通缉的尽是最危险的人物。他知道怎么把那些家伙引出藏身之处，每完成一项悬赏，他都会付上一大笔钱。";
 		this.m.Image = "ui/campfire/bounty_hunter_01";
 		this.m.Cost = 4000;
 		this.m.Effects = [
 			"显著增加遇到冠军的机会",
-			"为每一个被杀的冠军支付300到750克朗"
+			"每击杀一名冠军，你就能获得300到750克朗"
 		];
 		this.m.Requirements = [
 			{

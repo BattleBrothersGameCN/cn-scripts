@@ -11,7 +11,7 @@ this.killer_vs_others_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 30.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_06.png[/img]当你正在研究如何重绘一幅精度很差的地图时，刀刃被拔出鞘的声音闯入了你的耳中。 你把面前的地图卷起来然后将它收入袖口然后着手去解决那场骚乱。\n\n%killerontherun% 被一个兄弟用膝盖压着，并且看起来 %otherguy1% 和 %otherguy2% 正准备砍下他的脑袋。 看到你的到来，这些人冷静了一些。 他们向你解释这件事情的起因是这个杀手准备杀掉他们其中的一员。 事实上，这个兄弟的脖子上有一道伤痕。 如果它再深点那么现在就会有其他东西伴随着他的话一起从嘴里出来。 这些人要求对 %killerontherun% 处以绞刑。",
+			Text = "[img]gfx/ui/events/event_06.png[/img]当你正在研究几张画得很糟的地图时，刀刃被拔出鞘的声音闯入了你的耳中。 你把面前的地图卷起来然后将它放进卷轴套里，随后着手去解决那场骚乱。\n\n%killerontherun% 被一个兄弟用膝盖压着，并且看起来 %otherguy1% 和 %otherguy2% 正准备砍下他的脑袋。 看到你的到来，这些人冷静了一些。 他们向你解释这件事情的起因是这个杀手刚才企图杀掉他们中的一人。 事实上，这个兄弟的脖子上有一道伤痕。 如果它再深点，这会儿从他嘴里涌出来的恐怕就不是话了。 这些人要求对 %killerontherun% 处以绞刑。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -33,7 +33,7 @@ this.killer_vs_others_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "这是你的家庭。 不要再胆敢做出同样的事！",
+					Text = "他们现在都是你的家人。你绝不许再干这种事！",
 					function getResult( _event )
 					{
 						local r = this.Math.rand(1, 3);
@@ -63,7 +63,7 @@ this.killer_vs_others_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_38.png[/img]你命令鞭打这个人。%killerontherun% 唾弃着你当那几个兄弟把他绑在树上的时候。 你说你如果再继续这样的话你会挨更多的鞭子。 他们扯下他的衬衫轮流用鞭子抽他你站在一旁，数数。 第一鞭抽下他背部被剥去了一条直线的皮肤。 那人往后一缩你听到捆绑他的绳子绷得紧紧的他的双手也紧握成拳头。 到第五下鞭打的时候他已经坚持不住了。 到第十下的时候他已经昏了过去。 鞭子在这之后又打了五次你叫着些人把他带下去好好照料。",
+			Text = "[img]gfx/ui/events/event_38.png[/img]你下令鞭打那人。弟兄们将%killerontherun%绑到树上时，他指名道姓地骂你。你警告他，再骂就多挨几鞭。他们撕下他的衬衫，轮流挥鞭，你站在一旁计数。第一鞭就从他背上抽掉一长条皮。他猛地一缩，双拳紧握，你听见捆着他的绳子骤然绷紧。到第五鞭时，他已经站不住了。到第十鞭时，他已经昏了过去。又抽了五鞭，你叫停了行刑，命弟兄们把他放下来，给他处理伤口。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -82,7 +82,7 @@ this.killer_vs_others_event <- this.inherit("scripts/events/event", {
 				this.Characters.push(_event.m.OtherGuy1.getImagePath());
 				this.Characters.push(_event.m.Killer.getImagePath());
 				_event.m.Killer.addLightInjury();
-				_event.m.Killer.worsenMood(3.0, "被你命令鞭打了");
+				_event.m.Killer.worsenMood(3.0, "按你的命令受了鞭刑");
 				this.List = [
 					{
 						id = 10,
@@ -104,7 +104,7 @@ this.killer_vs_others_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_02.png[/img]你将这个人判处以绞刑。 战团里面有一半的人在欢呼而 %killerontherun% 听到你下的命令以后适时的发出了尖叫。 他们把那个人拖到树下。 绳子被扔到树枝上，缠了一圈又一圈，往下一拉收紧它。 一个人绑好绞索而其他人则欢呼、鼓掌、喝啤酒。 凳子放好了死刑犯被迫站在凳子上。 当 %killerontherun%的头被放进绞索里面以后，他说他有些话想对你们所有人说，但是 %otherguy1% 从他下面踢出凳子他要说的话就被打断了。\n\n这可不是一个好的死法。 这个经常出现在行刑者手上或者他的表演单上。 通常从平台上掉下来的人会摔断脖子，甚至直接被斩首。 这个人喘不过气来不停地踢腿。 你可以听见他的肺发出像坏掉的鼓风箱一样的声音，但是那些新鲜的空气很难通过他的喉咙。 几分钟过去了他还在挣扎。%otherguy2% 走到这个垂死的人身边，抓住他抽搐的一只脚不让他动，然后用另一只手刺向 %killerontherun% 的心脏。就这样。\n\n{令人惊讶的是，这兄弟俩同意把这个人从树上解下来埋了。 | 当战团的旅程重新开始时，这个人被留在那里。}",
+			Text = "[img]gfx/ui/events/event_02.png[/img]你将这个人判处绞刑。 战团里面有一半的人在欢呼，而 %killerontherun% 听到你下的命令以后发出了一声凄厉的尖叫。 他们把那个人拖到树下。 绳子被扔到树枝上，缠了一圈又一圈，往下一拉收紧它。 一个人绑好绞索，而其他人则欢呼、鼓掌、喝啤酒。 凳子放好后，死刑犯被迫站在凳子上。 当 %killerontherun% 的头被放进绞索里面以后，他说他有些话想对你们所有人说，但是 %otherguy1% 一脚踢开他脚下的凳子，打断了他的话。\n\n这可不是一个好的死法。 那得靠刽子手的手段和器械。 通常从平台上掉下来的人会摔断脖子，甚至直接被斩首。 这个人喘不过气来，不停地踢腿。 你听得见他胸腔里的惨叫声，却几乎传不出喉咙。 几分钟过去了他还在挣扎。%otherguy2% 走到这个垂死的人身边，抓住他抽搐的一只脚不让他动，然后用另一只手刺进 %killerontherun% 的心脏。就这样。\n\n{令人惊讶的是，弟兄们同意把这个人从树上解下来埋了。 | 当战团重新开拔时，这个人仍被吊在那里。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -130,7 +130,7 @@ this.killer_vs_others_event <- this.inherit("scripts/events/event", {
 				_event.m.Killer.getItems().transferToStash(this.World.Assets.getStash());
 				_event.m.Killer.getSkills().onDeath(this.Const.FatalityType.None);
 				this.World.getPlayerRoster().remove(_event.m.Killer);
-				_event.m.OtherGuy1.improveMood(2.0, "达成满意\"" + _event.m.Killer.getNameOnly() + "\'s 绞刑");
+				_event.m.OtherGuy1.improveMood(2.0, "对" + _event.m.Killer.getNameOnly() + "被绞死感到满意");
 
 				if (_event.m.OtherGuy1.getMoodState() >= this.Const.MoodState.Neutral)
 				{
@@ -145,7 +145,7 @@ this.killer_vs_others_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_64.png[/img]当你试图为一群互相争斗的人之间带来和平时，你试图保持中立的做法似乎激怒了某些人。 尤其是那个脖子上有伤口的男人，他怒火中烧骂骂咧咧还把东西踢翻了。 其他一些人则因为缺乏纪律而大声疾呼。",
+			Text = "[img]gfx/ui/events/event_64.png[/img]你本想让这群刺头和解，保持中立的做法似乎激怒了某些人。 尤其是那个脖子上有伤口的男人，他怒火中烧骂骂咧咧还把东西踢翻了。 其他一些人则说出了对纪律松弛的担忧。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -163,7 +163,7 @@ this.killer_vs_others_event <- this.inherit("scripts/events/event", {
 			{
 				this.Characters.push(_event.m.OtherGuy1.getImagePath());
 				this.Characters.push(_event.m.Killer.getImagePath());
-				_event.m.OtherGuy1.worsenMood(4.0, "对你指挥下缺乏的公正感到愤怒");
+				_event.m.OtherGuy1.worsenMood(4.0, "对你治下缺乏公正感到愤怒");
 				this.List.push({
 					id = 10,
 					icon = this.Const.MoodStateIcon[_event.m.OtherGuy1.getMoodState()],
@@ -194,7 +194,7 @@ this.killer_vs_others_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_64.png[/img]当 %killerontherun%的尸体被发现的时候，似乎冷静下来的要求已经失败了。 {好像有人在背后捅了他一刀。 | 有人用一根结实的细麻布把那人勒死。 | 他几乎被劈成了两半，可以看出出手的人有多愤怒。 | 他的头被发现搁在他的胸前，他的手摆成托举的样子，举着它。 | 必须强调“身体”这个词，因为他的头不见了。 | 有人在夜里割破了他的喉咙。 | 身上的瘀伤和手上的刀伤意味着一场搏斗，但不管怎样到底是谁把这个人的内脏掏出来的。} 你很容易猜出是谁干的，但似乎没有一个人对这个人的死那么难过任何调查都无法提供确凿的证据。 虽然可能真的像你想的那样的但你仍然命令被怀疑是凶手的兄弟帮忙埋葬死者。",
+			Text = "[img]gfx/ui/events/event_64.png[/img]当 %killerontherun%的尸体被发现的时候，似乎冷静下来的要求已经失败了。 {好像有人在背后捅了他一刀。 | 有人用一根结实的麻绳把那人勒死。 | 他几乎被劈成了两半，可以看出出手的人有多愤怒。 | 他的头被发现搁在他的胸前，他的手摆成托举的样子，举着它。 | 必须强调“身体”这个词，因为他的头不见了。 | 有人在夜里割破了他的喉咙。 | 身上的瘀伤和手上的刀伤意味着一场搏斗，但不论凶手是谁，终究还是给他开了膛。} 你很容易猜出是谁干的，但似乎没有一个人对这个人的死那么难过，而且再怎么调查也都无法提供确凿的证据。 尽管如此，你仍然命令被怀疑是凶手的兄弟帮忙埋葬死者。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -260,7 +260,7 @@ this.killer_vs_others_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "F",
-			Text = "好吧，虽然 %killerontherun% 没有死，但是他被你打的遍体鳞伤之后站在你的身前。 得让他知道对于他犯下的罪行审判最终还是降临在了他的头上。 他要求对那些有伤害嫌疑的兄弟进行惩罚因为他们违背了你的命令。 你考虑一下，然后问这个男人如果你继续这样的暴力循环将会发生什么。 满脸的瘀伤将他脸变得黑紫交错这让人很难看清他的脸，眼睛藏在皱巴巴的眼睑后面，最后他小心翼翼地点了点头。 你是对的，他说。 最好让这件事平息下来，以免失控。",
+			Text = "好吧，虽然 %killerontherun% 没有死，但是站在你面前的他已经被人打得遍体鳞伤。看来他终究还是遭了报复。 他要求对那些有伤害嫌疑的兄弟进行惩罚因为他们违背了你的命令。 你考虑一下，然后问这个男人如果你继续这样的暴力循环将会发生什么。 他肿得青一块紫一块，几乎看不出本来的模样，眼睛藏在皱巴巴的眼睑后面，最后他小心翼翼地点了点头。 你是对的，他说。 最好让这件事平息下来，以免失控。",
 			Image = "",
 			List = [],
 			Characters = [],

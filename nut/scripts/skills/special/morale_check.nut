@@ -66,7 +66,7 @@ this.morale_check <- this.inherit("scripts/skills/skill", {
 				{
 					id = 2,
 					type = "description",
-					text = "呃，哦。这个角色摇摆不定，不确定是否能赢。"
+					text = "呃，糟了。该角色的士气开始动摇，拿不准这场仗能不能打赢。"
 				},
 				{
 					id = 11,

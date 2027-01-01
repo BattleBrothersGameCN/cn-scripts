@@ -20,11 +20,11 @@ this.oathtakers_confrontation_event <- this.inherit("scripts/events/event", {
 			{
 				if (this.World.Statistics.getFlags().getAsInt("OathbringerConfrontationTimesDelayed") > 0)
 				{
-					this.Text = "[img]gfx/ui/events/event_180.png[/img]{誓言守护者回来了。一个狰狞地笑着向前走来。%SPEECH_ON%我们是要见证年轻的安瑟姆的愿景，还是你们又要再次对神圣的领导权掉链子？%SPEECH_OFF%你看着你的队员做出了决定...}";
+					this.Text = "[img]gfx/ui/events/event_180.png[/img]{渡誓者又来了。其中一人狞笑着上前一步。%SPEECH_ON%执誓者，这次咱们是要让小安瑟姆的预言应验，还是说你又要脱下裤子，往神意上头拉一泡屎？%SPEECH_OFF%你看了看队员们，决定…}";
 				}
 				else
 				{
-					this.Text = "[img]gfx/ui/events/event_180.png[/img]{“我们还会再见面的”，他们说道，说得很温和就像老朋友一样，但是他们在玩真的，这是只有仇敌才会有的一种认真。 他们，那些誓言使者。现在就站在你的面前，身披闪亮的铠甲，趾高气昂并且武器出鞘，突显的仇恨，显示小安瑟姆死的真不是时候。  你本以为他们会人数更多一些，但是现在只有两个人在面对 %companyname%。向前跨出一步。 你看见小安瑟姆的下颌骨在他的脖子上晃悠。那个誓者使者点点头。%SPEECH_ON%我们分开那天我就知道再次遇到你就只是个时间问题。 我能看出来你们一直在打仗，我们也是一样。 很明显小安瑟姆的预言影响深远以至于整个世界都能见证我们最终某天宿命的相遇，考虑到那些强盗和绿皮怪物我们就不搞仪式了。 你和我都被命运保护着，披上了一种必然的不可战胜的外衣。 宣誓者。誓言使者。我们来一劳永逸地解决这个分歧吧。 接受小安瑟姆的裁决，选出你最强壮的战士，让我们来看看我们之间谁更有资格维护这神圣的誓言！%SPEECH_OFF%}";
+					this.Text = "[img]gfx/ui/events/event_180.png[/img]{“总有一天我们会再见。”当初他们说这话时语气轻柔，像是老友道别，却带着仇敌才有的那份决绝。他们。渡誓者。此刻就站在你面前，身披闪亮的钢甲，昂首执兵，仿佛是小安瑟姆早逝所引发的仇恨化作了人形。你本以为会有更多人，可眼下只有两人要向 %companyname% 挑战。其中一人上前一步。 你看见小安瑟姆的下颌骨在他的脖子上晃悠。那个渡誓者点点头。%SPEECH_ON%我们分开那天我就知道再次遇到你就只是个时间问题。 我能看出来你们一直在打仗，我们也是一样。 小安瑟姆的预言果然分量十足。天地要让我们最后相会一次，区区强盗或绿皮也休想夺走我们这场仪式。命运庇佑着你我，这场注定的相逢使我们在此之前无往不胜。执誓者。渡誓者。我们来一劳永逸地解决这个分歧吧。 遵照小安瑟姆的谕令，选出你最出色的战士，让我们来看看我们之间谁更有资格维护这神圣的誓言！%SPEECH_OFF%}";
 				}
 
 				local roster = this.World.getPlayerRoster().getAll();
@@ -50,7 +50,7 @@ this.oathtakers_confrontation_event <- this.inherit("scripts/events/event", {
 				{
 					local bro = roster[i];
 					this.Options.push({
-						Text = "{代表我们参与这场战斗 | 成为我们的冠军 | 夺回安瑟姆的颚骨 | 杀死这些誓言守护者}，" + bro.getName() + ".",
+						Text = "{代表我们出战 | 做我们的勇士 | 夺回安瑟姆的下颌骨 | 杀了这些渡誓者}，" + bro.getName() + ".",
 						function getResult( _event )
 						{
 							_event.m.Bro1 = bro;
@@ -95,7 +95,7 @@ this.oathtakers_confrontation_event <- this.inherit("scripts/events/event", {
 					this.Characters.push(_event.m.Bro2.getImagePath());
 				}
 
-				this.Text = "[img]gfx/ui/events/event_180.png[/img]誓者使者站在你面前，等待你挑选冠军。\n\n";
+				this.Text = "[img]gfx/ui/events/event_180.png[/img]渡誓者站在你面前，等你挑选出战的勇士。\n\n";
 
 				if (_event.m.Bro2 != null)
 				{
@@ -103,7 +103,7 @@ this.oathtakers_confrontation_event <- this.inherit("scripts/events/event", {
 				}
 				else
 				{
-					this.Text += _event.m.Bro1.getName() + " 随时准备战斗。 谁能加入他？";
+					this.Text += _event.m.Bro1.getName() + " 已准备好出战。派谁与他并肩作战？";
 				}
 
 				local raw_roster = this.World.getPlayerRoster().getAll();
@@ -139,7 +139,7 @@ this.oathtakers_confrontation_event <- this.inherit("scripts/events/event", {
 				{
 					local bro = roster[i];
 					this.Options.push({
-						Text = "{代表我们参与这场战斗 | 成为我们的冠军 | 夺回安瑟姆的颚骨 | 杀死这些誓言守护者}，" + bro.getName() + ".",
+						Text = "{代表我们出战 | 做我们的勇士 | 夺回安瑟姆的下颌骨 | 杀了这些渡誓者}，" + bro.getName() + ".",
 						function getResult( _event )
 						{
 							if (_event.m.Bro2 == null)
@@ -185,7 +185,7 @@ this.oathtakers_confrontation_event <- this.inherit("scripts/events/event", {
 				}
 
 				$[stack offset 0].Options.push({
-					Text = "我已经选好了所有我想选的人。 现在打败那些誓言使者！",
+					Text = "人选定了。现在去打败那些渡誓者！",
 					function getResult( _event )
 					{
 						local properties = this.World.State.getLocalCombatProperties(this.World.State.getPlayer().getPos());
@@ -232,13 +232,13 @@ this.oathtakers_confrontation_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Victory",
-			Text = "[img]gfx/ui/events/event_87.png[/img]{两具躯体倒在地上，你总算卸下了心头的大石头。 不过…你觉得一切都会有所不同。 你并非对结果不满意，毕竟誓言使者已经不再对你构成威胁，但是你还是怅然若失。 这就好像你扑灭了一场即将烧毁你房子的大火，结果却发现你亲手扑灭的大火竟然是你在这个冰冷世界上唯一的温暖和慰藉。%SPEECH_ON%很好的解脱。%SPEECH_OFF%你的一个手下这样说道并朝尸体吐了一口唾沫。 盯着尸体，你意识到你开始沉迷于狩猎，沉迷于挑战，沉迷于不断变强。 你不会被一个威胁所拖累。 你曾经为了目标而战，而现在你已经迷失了。%randombrother% 弯腰捡起了小安瑟姆的下颌骨并且递给你。 你拿着它，把这部分拼接到小安瑟姆的颅骨上。 很轻松就拼接上去了，就好像长年的腐蚀磨损都没能使它们分开过。 大家欢呼起来。他们欢呼着宣誓者。 他们欢呼着你的名字。 他们为小安瑟姆欢呼在死后终于能被合为一体。 你最后一次看向誓言使者们并且点了点头。 他们也有目标，显然如此，但现在他们的目标已经完成了。 愿古神怜悯他们这些异教者的灵魂。}",
+			Text = "[img]gfx/ui/events/event_87.png[/img]{两具躯体倒在地上，你总算卸下了心头的大石头。 不过…你原以为会是另一番滋味。 你并非对结果不满意，毕竟渡誓者已经不复存在，但是你还是怅然若失。 这就好像你扑灭了一场即将烧毁你房子的大火，结果却发现你亲手扑灭的大火竟然是你在这个冰冷世界上唯一的温暖和慰藉。%SPEECH_ON%死得好。%SPEECH_OFF%你的一个手下这样说道并朝尸体吐了一口唾沫。 盯着尸体，你意识到你开始沉迷于狩猎，沉迷于挑战，沉迷于不断变强。 一直压在你肩上的哪里是什么威胁，分明是使命的分量。如今，这份使命消失了。%randombrother% 弯腰捡起了小安瑟姆的下颌骨并且递给你。 你拿着它，把这部分拼接到小安瑟姆的颅骨上。 很轻松就拼接上去了，就好像长年的腐蚀磨损都没能使它们分开过。 大家欢呼起来。他们为执誓者欢呼，高喊着你的名字，也为死后终于重归完整的小安瑟姆欢呼。 你最后一次看向渡誓者们并且点了点头。 他们也有目标，显然如此，但现在他们的目标已经完成了。 愿旧神怜悯他们这些异教者的灵魂。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "致誓言使者之死…",
+					Text = "让渡誓者去死吧…",
 					function getResult( _event )
 					{
 						return 0;
@@ -315,7 +315,7 @@ this.oathtakers_confrontation_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Defeat",
-			Text = "[img]gfx/ui/events/event_87.png[/img]{你难以置信地看着你选择的战士被打倒在地。 你的大脑里飞快闪过一个念头想要干掉这个誓言使者，但是规矩就是规矩你不敢在一场公平决斗中违背小安瑟姆的誓言。 你看着一个誓言使者捡起小安瑟姆的下颌骨，把拇指插进下颚处，然后迅速地把这件圣物掰成两段。%SPEECH_ON%尽管我们赢了，甚至我们誓言使者都能看出来我们都有错误。 所以让分歧来解决分歧吧！ 我们立下的誓言失败了，并且环顾世界让我们在这个世界上找到真正的追随者…%SPEECH_OFF%那个誓言使者的目光从破碎的骨头间穿过盯着你，而他本人却因为已逝者的法令保护而使你徒呼奈何。%SPEECH_ON%只有小安瑟姆的指引得到了满足，他才能够被拼接成一个整体。%SPEECH_OFF%那个誓言使者转身离开。 你的心在不断闪过一个个念头想要在背后给他一刀，把小安瑟姆的遗体拼接完整，并且完成你的终极任务。 但这些念头最终还是全部烟消云散。 这么做会让你永受诅咒毁掉你最坚定的信念。 你只是看着那个誓言使者离开，你知道那个誓言和它所有的信徒也许终有一天能重现，但对于你来说已经是此生无望。}",
+			Text = "[img]gfx/ui/events/event_87.png[/img]{你难以置信地看着你选择的战士被打倒在地。 一瞬间，你想杀光这些渡誓者。可规矩就是规矩，你不敢违背小安瑟姆关于公平决斗的誓言。 你看着一个渡誓者捡起小安瑟姆的下颌骨，用拇指抵住骨头，然后迅速地把这件圣物掰成两段。%SPEECH_ON%尽管我们赢了，连我们渡誓者也看得出来，双方都有过错。那么，就让这裂痕映照咱们的分裂吧！借由我们，所有人都立下失败誓言，去世间寻找真正信奉誓言的人…%SPEECH_OFF%那个渡誓者透过断骨盯着你，一个死人的谕令庇护着他。%SPEECH_ON%只有当小安瑟姆的指引化为现实，他才能重归完整。%SPEECH_OFF%那个渡誓者转身离开。 你心跳加速，想从背后给他一刀，把安瑟姆的遗骨重新拼好，完成你最终的使命。 但这些念头最终还是全部烟消云散。 这么做会亲手毁掉你最坚定的信仰，让你永受诅咒。你只能望着那个渡誓者离去。你知道，或许终有一天，誓言和所有信徒会重归一统，只是你此生无缘得见了。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -337,7 +337,7 @@ this.oathtakers_confrontation_event <- this.inherit("scripts/events/event", {
 				{
 					if (this.Math.rand(1, 100) <= 75 || bro.getBackground().getID() == "background.paladin")
 					{
-						bro.worsenMood(1.5, "战团输给了誓约者。");
+						bro.worsenMood(1.5, "战团输给了渡誓者。");
 
 						if (bro.getMoodState() < this.Const.MoodState.Neutral)
 						{
@@ -356,7 +356,7 @@ this.oathtakers_confrontation_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "FightAvoided1",
-			Text = "[img]gfx/ui/events/event_180.png[/img]{你的每一根神经都在反抗，但你还是拒绝了这场战斗。现实很简单： %companyname% 没有为这场战斗做好准备。毫不出奇地，誓言捍卫者并不特别高兴，事实上他们非常关心你会错过一次猎杀誓言布道者的机会。至于誓言布道者本身，在你离开时嘲笑着你。%SPEECH_ON%年轻的安塞姆(Anselm)看不到你的任何好处，誓言捍卫者们！你对他的幻象都是谎言！你们的整个存在都是谎言！我会说，在你们还能加入我们之前，加入我们吧，但我们不想和你们这些蠕虫有任何关系！%SPEECH_OFF%你祈祷在接下来的日子里，你能够向你的士兵证明你在这里做出了正确的决定。}",
+			Text = "[img]gfx/ui/events/event_180.png[/img]{你的每一根神经都在反抗，但你还是拒绝了这场战斗。现实很简单： %companyname% 没有为这场战斗做好准备。不出所料，执誓者们很不高兴。眼看你把斩杀渡誓者的大好机会白白糟蹋了，他们实在忧心忡忡。至于渡誓者们，你离开时他们还在得意地冲你大笑叫嚣。%SPEECH_ON%执誓者们，小安瑟姆压根就没看上你们！你们说见过他的幻象，那是谎言！你们的存在本身就是谎言！我本想劝你们趁早投奔我们，可我们才不想跟你们这些臭虫扯上关系！%SPEECH_OFF%你祈祷在接下来的日子里，你能够向你的士兵证明你在这里做出了正确的决定。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -378,7 +378,7 @@ this.oathtakers_confrontation_event <- this.inherit("scripts/events/event", {
 				{
 					if (this.Math.rand(1, 100) <= 25 || bro.getBackground().getID() == "background.paladin")
 					{
-						bro.worsenMood(2.0, "你有机会却拒绝与誓言守护者战斗。");
+						bro.worsenMood(2.0, "你有机会却拒绝与渡誓者战斗。");
 
 						if (bro.getMoodState() < this.Const.MoodState.Neutral)
 						{
@@ -397,13 +397,13 @@ this.oathtakers_confrontation_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "FightAvoided2",
-			Text = "[img]gfx/ui/events/event_180.png[/img]{战团还没有准备好。你担心他们会全部离开你，愤怒地离去，但你宁愿他们生气，也不愿看到他们躺在地下。心里沉重，听着队长的训话，你命令战团再次撤出战斗。}",
+			Text = "[img]gfx/ui/events/event_180.png[/img]{战团还没有准备好。队员们气成这样，你担心他们会弃你而去，可你宁愿他们生气，也不愿看他们送命。你心情沉重，耳边尽是渡誓者的叫骂声，还是再一次下令让战团避战离开。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "你还没准备好！",
+					Text = "你们还没准备好！",
 					function getResult( _event )
 					{
 						return 0;
@@ -419,7 +419,7 @@ this.oathtakers_confrontation_event <- this.inherit("scripts/events/event", {
 				{
 					if (this.Math.rand(1, 100) <= 50 || bro.getBackground().getID() == "background.paladin")
 					{
-						bro.worsenMood(2.5, "你拒绝对抗誓约者，且已经有多次机会。");
+						bro.worsenMood(2.5, "你有多次机会，却拒绝与渡誓者战斗。");
 
 						if (bro.getMoodState() < this.Const.MoodState.Neutral)
 						{

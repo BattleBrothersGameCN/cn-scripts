@@ -5,7 +5,7 @@ this.serpent_skin_upgrade <- this.inherit("scripts/items/armor_upgrades/armor_up
 		this.armor_upgrade.create();
 		this.m.ID = "armor_upgrade.serpent_skin";
 		this.m.Name = "蛇皮斗篷";
-		this.m.Description = "一件用薄而闪亮的沙漠大蛇蛇皮制成的斗篷，尤其能经受高温和火烧。";
+		this.m.Description = "一件用沙漠大蛇轻薄闪亮的鳞片制成的斗篷，尤其能经受高温和火烧。";
 		this.m.ArmorDescription = "一件大蛇蛇皮斗篷附在盔甲上，让它更耐高温和火烧。";
 		this.m.Icon = "armor_upgrades/upgrade_27.png";
 		this.m.IconLarge = this.m.Icon;

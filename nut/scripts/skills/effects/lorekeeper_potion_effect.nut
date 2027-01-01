@@ -29,7 +29,7 @@ this.lorekeeper_potion_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色的身体里整合进了博学者的部分骨骼，结果是具备了在遭受看似致命的伤口时快速恢复的能力。如果他们能别在夜里尖叫就更好了……";
+		return "该角色体内融合了博学者的一部分骨骼，即便受了看似致命的伤，也能很快恢复。要是他哪天夜里能睡个安稳觉，不再梦中尖叫就好了……";
 	}
 
 	function getTooltip()

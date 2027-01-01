@@ -10,7 +10,7 @@ this.anatomist_vs_splinter_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 110.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_184.png[/img]{你看到%anatomist%拿着%splinterbro%的赤裸裸的脚。当然，你问了他们在干什么。解剖学家拿着镊子，夹着一个巨大的木屑，站了起来。 %splinterbro%扭动着脚趾，然后站了起来。他在房间里走来走去，然后迅速地把脚落在地上并向前和向后走动。%SPEECH_ON%该死，我以为我的脚或者其他什么地方出了毛病，结果原来我带着一个巨大的垃圾碎片走了好多年！感觉太棒了！%SPEECH_OFF% %anatomist%没有扔掉木片，而是将其放在一个木盒子里，那里还有其他的医疗奇异物品。}",
+			Text = "[img]gfx/ui/events/event_184.png[/img]{你发现%anatomist%正托着%splinterbro%的一只光脚，自然要问一句他们在干什么。解剖学家直起身来，手里的镊子上夹着一根硕大的木刺。%splinterbro%动了动脚趾，站起身来。他走了几步，突然脚下一定，转了个身，又倒着走了走，往前走了走。%SPEECH_ON%真见鬼。我还以为脚伤了还是怎么了，原来这几年我一直踩着这么大一根木刺走路！现在可真舒坦！%SPEECH_OFF%%anatomist%没把木刺扔掉，而是收进了一个木盒子，里面还滚动着些别的医学奇物。}",
 			Image = "",
 			List = [],
 			Characters = [],

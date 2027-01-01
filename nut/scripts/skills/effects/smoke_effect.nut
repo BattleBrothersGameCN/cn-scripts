@@ -14,7 +14,7 @@ this.smoke_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色被层层浓烟所笼罩。烟雾中的景象忽隐忽现，让他们有机会无视控制区域自由移动。";
+		return "该角色笼罩在浓烟之中，身影若隐若现，可以无视一切控制区域，自由移动。";
 	}
 
 	function getTooltip()

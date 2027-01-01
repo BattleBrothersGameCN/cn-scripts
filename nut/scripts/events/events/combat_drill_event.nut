@@ -9,7 +9,7 @@ this.combat_drill_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 60.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_05.png[/img]你走出帐篷去观察那些人。 他们中的许多人是新雇来的菜鸟，紧张不安地尝试结交新朋友或试着用手拿起武器。%oldguard% 来到你身边。%SPEECH_ON%我知道你在想什么。 你在想你刚刚雇了一堆小鲜肉来打谷子。 我该怎么鞭策这些孩子靠谱一些，使他们在第一次上战场的时候不会吃到兽人的利刃？%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_05.png[/img]你走出帐篷去观察那些人。 他们中的许多人是新雇来的菜鸟，紧张不安地尝试结交新朋友或上手试试武器。%oldguard% 来到你身边。%SPEECH_ON%我知道你在想什么。 你在想，自己刚雇了一堆等着塞进打谷机的肉。要不我来好好操练操练这帮小子，省得他们头一回上阵就挨兽人的刀？%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -55,7 +55,7 @@ this.combat_drill_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B1",
-			Text = "[img]gfx/ui/events/event_05.png[/img]%oldguard% 告诉新兵拿起武器。 当他们每个人都拿起一把剑的时候，老兵对他们大吼，说不是每一个想让你死在墓地的敌人都会用同样的利刃。 他们点了点头，然后匆匆地把剑换成了斧头和长矛。 队员们装备好后，训练就开始了。 大多数情况下，%oldguard% 教授一些基础知识，比如如何让一个阵形不仅能让你更容易地保护队友，还能让你更容易地保护自己。%SPEECH_ON%你不需要注视每个角落，如果你的战友在你身边。 但是，如果你们分开了，如果你们都在外面孤单地呆着，那你们就会被狠狠地揍一场，免得你们用一把刀走到一条未知的路上去，我会继续下去，假设你没有的话。%SPEECH_OFF%训练内容变为进攻，%oldguard% 用各种武器展示一些技巧。%SPEECH_ON%用剑你可以砍，切，刺和还击。 不错－用剑很难失手，因为它的每一面都是致命的。 如果我看到你们中的任何一个想要用剑砍断一支箭，就像童话里告诉你们的那样，我会亲自揍你一顿的。 这不是真的，所以别胡思乱想了！\n\n长矛很适合保持距离。 它们不会让你的装甲更厚，但他们会让你更安全。 把矛尖离自己远点。 如果一个穿护甲的畜生通过了这尖尖的一端，那你可就惨了，所以不要让这种事情发生。\n\n最后，该说说斧子了。 只要假装对方是一棵树，然后把它劈成两半就行。 现在我们开始练习！%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_05.png[/img]%oldguard% 告诉新兵拿起武器。 当他们每个人都拿起一把剑的时候，老兵对他们大吼，说不是每一个想让你死在墓地的敌人都会用同样的利刃。 几个人点了点头，然后匆匆地把剑换成了斧头和长矛。 队员们装备好后，训练就开始了。 大多数情况下，%oldguard% 教授一些基础知识，比如如何让一个阵形不仅能让你更容易地保护队友，还能让你更容易地保护自己。%SPEECH_ON%有兄弟在身边，你就不用眼观六路。可一旦跟人走散，落了单，那就他妈的完了。除非你藏着一手谁都没见识过的好剑法，不过我就当你们没这本事了。%SPEECH_OFF%训练内容变为进攻，%oldguard% 用各种武器展示一些技巧。%SPEECH_ON%用剑你可以砍，切，刺和还击。 用剑真的很难失手，因为它的每一面都是致命的。 如果我看到你们中的任何一个想要用剑砍断一支箭，就像童话里告诉你们的那样，我会亲自揍你一顿的。 这不是真的，所以别胡思乱想了！\n\n长矛很适合保持距离。 长矛破甲不行，但能保你平安。记住矛尖朝外。 如果一个穿护甲的畜生通过了这尖尖的一端，那你可就惨了，所以不要让这种事情发生。\n\n最后，该说说斧子了。 只要假装对方是一棵树，然后把它劈成两半就行。 现在我们开始练习！%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -172,7 +172,7 @@ this.combat_drill_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C1",
-			Text = "[img]gfx/ui/events/event_05.png[/img]%oldguard%集合众人并开始分发训练用的弓箭。%SPEECH_ON%现在这些东西用于杀人可就有点勉强，除非你有械斗弱智儿童的毒瘤，但现在我们只是拿来练习。\n\n这个东西是怎么工作的，哦，你们已经知道了？你们不是一群傻子？好了，那就来展示一下你们的神射手本领吧。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_05.png[/img]%oldguard%集合众人并开始分发训练用的弓箭。%SPEECH_ON%这些弓杀不了人，除非你们跟刚出生的娃娃有仇。我敢说你们个个都有，不过眼下咱们只拿它练习。\n\n这个东西是怎么工作的，哦，你们已经知道了？你们不是一群傻子？好了，那就来展示一下你们的神射手本领吧。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -195,7 +195,7 @@ this.combat_drill_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C2",
-			Text = "[img]gfx/ui/events/event_10.png[/img]这些人在练习射击靶子，箭在他们的目标周围乱射，少数幸运的人射到了他们应该射的地方。%oldguard% 精疲力竭地指导队员们不停地射击，直到他们的运气完全消失为止。",
+			Text = "[img]gfx/ui/events/event_10.png[/img]这些人在练习射击靶子，箭在他们的目标周围乱射，少数几支幸运的箭射到了该中的地方。%oldguard% 用这天剩下的时间让队员们一箭接一箭地练得精疲力竭，直练到射中目标再也不用靠运气为止。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -267,7 +267,7 @@ this.combat_drill_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D1",
-			Text = "[img]gfx/ui/events/event_05.png[/img]%oldguard% 吹响尖锐的口哨，把新兵召集在他周围。 他环顾四周，咧嘴一笑，然后点了点头。%SPEECH_ON%好了，你们这些笨蛋，乳臭未干的，娘娘腔，蠢货，我们会进行一场行军！%SPEECH_OFF%老兵把剩下的时间都花在无情地驱赶新兵上，直到最后一个人精疲力竭。%SPEECH_ON%呼吸，小宝贝，呼吸！全收进去。 我们有很多事要做，别难过！ 就像你妈妈把你吞下去一样。 现在，我己经找到污点了，就是我比你们许多人跑的都快，所以我明天一定会再见到你们的，时间有的是。 那是太阳出来之前的事了，蠢货们。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_05.png[/img]%oldguard% 吹响尖锐的口哨，把新兵召集在他周围。 他环顾四周，咧嘴一笑，然后点了点头。%SPEECH_ON%好了，你们这群软蛋、奶娃子、细胳膊、操羊的，开拔行军了！%SPEECH_OFF%老兵把剩下的时间都花在无情地驱赶新兵上，直到最后一个人累趴下。%SPEECH_ON%呼吸，小宝贝，呼吸！使劲吸！空气多得是，够我们剩下的人用，别不好意思！大口咽下去，就像你娘当初就该把你咽下去一样。老子射在地上的那摊玩意儿流得都比你们跑得快！明天全给我准时来报到，日出之前，听见没，狗屎们！%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -290,7 +290,7 @@ this.combat_drill_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D2",
-			Text = "%oldguard% 表现的毫无怜悯之心，让这些人在未来的日子里一次又一次奔跑。 毕竟，他说，这是为了他们自己。",
+			Text = "%oldguard% 毫不留情，让这些人在未来的日子里一次又一次奔跑。 毕竟，他说，这是为了他们自己。",
 			Image = "",
 			List = [],
 			Characters = [],

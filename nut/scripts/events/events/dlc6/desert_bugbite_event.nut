@@ -9,7 +9,7 @@ this.desert_bugbite_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 30.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_161.png[/img]{你在地图边转着检查仓库，突然 %bitbro% 喊叫着摔倒在沙地上。 他拍打他的腿把一只黑色的蝎子拍上半空。 另一个佣兵尖叫着把那虫子切成两半，力道比你在战场上看到他用过的任何攻击都大。%bitbro% 咬着牙拿下他的靴子。 看起来像给人钉了一钉子在脚踝上似的。 他说他有点恍惚，但不是很严重。}",
+			Text = "[img]gfx/ui/events/event_161.png[/img]{大家正站着查看地图、清点物资，突然 %bitbro% 喊叫着摔倒在沙地上。 他拍打他的腿把一只黑色的蝎子拍上半空。 另一个佣兵尖叫着把那虫子切成两半，力道比你在战场上看到他用过的任何攻击都大。%bitbro% 咬着牙脱下靴子。 看起来像是有人往他的脚踝里钉了颗钉子。 他说他有点恍惚，但不是很严重。}",
 			Image = "",
 			List = [],
 			Characters = [],

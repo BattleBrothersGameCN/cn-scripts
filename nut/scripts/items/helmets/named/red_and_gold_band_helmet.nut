@@ -4,7 +4,7 @@ this.red_and_gold_band_helmet <- this.inherit("scripts/items/helmets/named/named
 	{
 		this.named_helmet.create();
 		this.m.ID = "armor.head.red_and_gold_band_helmet";
-		this.m.Description = "这顶南方风头盔可不只是看着气派，其重量分布合理，所用材料更是优中选优。";
+		this.m.Description = "这顶南方风头盔可不只是看着气派，它配重得当，用的更是上等金属。";
 		this.m.NameList = [
 			"板条盔",
 			"多层盔",

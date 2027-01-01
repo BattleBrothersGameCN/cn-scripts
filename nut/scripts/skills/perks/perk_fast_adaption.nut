@@ -24,7 +24,7 @@ this.perk_fast_adaption <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "该角色快速适应了对手的动作，下次攻击的命中率提高[color=" + this.Const.UI.Color.PositiveValue + "]+" + this.m.Stacks * 10 + "%[/color]。";
+		return "该角色快速适应了对手的动作，所有攻击的命中率获得额外加成 [color=" + this.Const.UI.Color.PositiveValue + "]+" + this.m.Stacks * 10 + "%[/color]。";
 	}
 
 	function onUpdate( _properties )

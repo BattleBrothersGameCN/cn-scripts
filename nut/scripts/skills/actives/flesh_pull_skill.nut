@@ -144,7 +144,7 @@ this.flesh_pull_skill <- this.inherit("scripts/skills/skill", {
 
 		if (!_user.isHiddenToPlayer() && this.m.DestinationTile.IsVisibleForPlayer)
 		{
-			this.Tactical.EventLog.log("肉质触手出现并拖拽" + this.Const.UI.getColorizedEntityName(_targetTile.getEntity()) + "!");
+			this.Tactical.EventLog.log("血肉触手冒了出来，一把卷住并拉近了" + this.Const.UI.getColorizedEntityName(_targetTile.getEntity()) + "!");
 		}
 
 		if (!_user.isHiddenToPlayer() || !target.isHiddenToPlayer())

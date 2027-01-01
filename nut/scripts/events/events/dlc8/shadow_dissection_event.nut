@@ -17,7 +17,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 99999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_05.png[/img]{战团已在一座废弃的祈祷堂旁扎营，士兵们围着篝火，将影兽投射在石墙上。先是兔子，然后是喘息的狗，当然还有鸟、蛇头以及小老鼠。一位雇佣兵思考着，这些影子在没有人看的时候在干什么。他举起手来，黑色的影子映在石墙上。%SPEECH_ON%我的意思是无论我们去哪里，这些东西都跟着我们，我们戏弄它们，但我们真的没有想太多。看看这个，这是什么？%SPEECH_OFF%他张开双手，在墙上投出十个黑影。士兵们若有所思……}",
+			Text = "[img]gfx/ui/events/event_05.png[/img]{战团已在一座废弃的修道院旁扎营，士兵们围着篝火，在石墙上玩起动物手影。先是兔子，然后是喘息的狗，当然还有鸟、蛇头以及给蛇吃的小老鼠。一位雇佣兵思考着，这些影子在没有人看的时候在干什么。他举起手来，黑色的影子映在石墙上。%SPEECH_ON%我的意思是无论我们去哪里，这些东西都跟着我们，我们戏弄它们，但我们真的没有想太多。看看这个，这是什么？%SPEECH_OFF%他张开双手，在墙上投出十个黑影。士兵们若有所思……}",
 			Banner = "",
 			Characters = [],
 			Options = [],
@@ -38,7 +38,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Cultist != null)
 				{
 					this.Options.push({
-						Text = "[邪教徒]%cultist%又在喃喃自语了。",
+						Text = "邪教徒%cultist%又在喃喃自语了。",
 						function getResult( _event )
 						{
 							return "C";
@@ -50,7 +50,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Monk != null)
 				{
 					this.Options.push({
-						Text = "我们的武僧%monk%似乎很热衷于回答。",
+						Text = "我们的僧侣%monk%似乎很想回答。",
 						function getResult( _event )
 						{
 							return "D";
@@ -62,7 +62,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Mercenary != null)
 				{
 					this.Options.push({
-						Text = "为什么大家都看着这个最牛的自由佣兵？",
+						Text = "为什么大家都盯着个头最大的那个佣兵？",
 						function getResult( _event )
 						{
 							return "E";
@@ -86,7 +86,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Minstrel != null)
 				{
 					this.Options.push({
-						Text = "自然，吟游诗人[%minstrel%]已经准备好了谈话。",
+						Text = "吟游诗人%minstrel%自然早就想开口了。",
 						function getResult( _event )
 						{
 							return "G";
@@ -111,7 +111,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_184.png[/img]{%anatomist% 解剖学家从篝火旁抬起头，脸上的阴影随着火焰的升降而扭曲。%SPEECH_ON%我们的影子只是对这个世界的切割，一步黑暗既伤害又治愈，用我们存在的阴影切割地球，这种短暂的方式只能预示我们留在这里的景象。但是影子是否会想要解剖你？它是否希望解放其他类似自己的实体？它肯定不是独自一人。肯定我们的内心也有阴影。它们是否会在我们内心的墙壁上反复映射？当我们睡觉时怎么办？这些东西是否会从内部针对我们，还是溜到外面漫游？它们是否是我们内心精神的守卫，离开我们在晚上并将我们留给梦魇般的恐怖，当我们清醒时，这些梦魇肯定存在吗？比起我们的影子透过我们的阴影在地上落下的那些短暂的记忆，早晨的清晨更能映射出真相。%SPEECH_OFF%一名雇佣兵盯着他。%SPEECH_ON%什么？%SPEECH_OFF%其余的雇佣兵嘲笑起来。%SPEECH_ON%嘿, 老兄, 我们只是想像男人和妓女那样做，玩玩而已。看这个, 我是 %anatomist% 的影子。胡说八道！%SPEECH_OFF%众人大笑，一个雇佣兵模仿嘴巴一遍又一遍地张合。}",
+			Text = "[img]gfx/ui/events/event_184.png[/img]{解剖学家%anatomist%从篝火旁抬起头，脸上的阴影随着火焰的起落而蠕动。%SPEECH_ON%我们的影子不过是世界身上的切口，黑影迈出一步，伤口便随之裂开又愈合。我们和自己的影子就这样剖开大地，转瞬即逝，想必也预示着我们在世间的短暂停留。可影子会不会也想解剖你呢？它是不是想放出其他同类？它肯定并不孤单。我们的体内一定也有影子。它们会在我们的身体内壁上变戏法吗？我们入睡时又如何？它们会在体内与我们作对，还是会溜到外面的世界去游荡？它们会不会一直保护着我们，抵御我们自己的心智，却在夜里离去，让我们独自面对梦里的恐怖？那些恐怖在我们清醒时也一定存在。影子又回来驱赶它们了。还有什么比投在地上的影子和那些恐怖转瞬即逝的记忆，更能揭示晨光的真谛呢？%SPEECH_OFF%一名雇佣兵盯着他。%SPEECH_ON%啥？%SPEECH_OFF%其余的雇佣兵嗤笑起来。%SPEECH_ON%嘿，老兄，我们就是想比划个鸡巴、婊子什么的。瞧好了，我是%anatomist%的影子。叽里呱啦，叽里呱啦！%SPEECH_OFF%那人模仿一张嘴不停地一张一合，逗得战团众人哈哈大笑。}",
 			Banner = "",
 			Characters = [],
 			Options = [
@@ -163,7 +163,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_03.png[/img]{%cultist%邪教徒向火堆倾斜，脸几乎贴着火焰。 他的眼睛睁大，湿润的皮肤变干并脱落，直到血管在白色上肥厚。 他往后靠。%SPEECH_ON%阴影只是更大黑暗的大使。%SPEECH_OFF%营火发出噼啪声，男人们看着他，他的影子在修道院的墙上绽放，一瞬间，队伍在那黑暗中看到了其他东西，扭曲而倾斜的实体，而不是受到%cultist%形状支配的东西。当火势减弱时，阴影分解成碎片，并逐渐消失在更大的夜晚中，只剩下邪教徒自己的被阴影笼罩的身影在修道院的墙上摇曳不定。}",
+			Text = "[img]gfx/ui/events/event_03.png[/img]{邪教徒%cultist%俯身凑向火堆，脸几乎贴着火焰。 众人瞥向他，只见他瞪大双眼，眼里的水分渐渐烤干，眼白上暴起了道道血丝。 他往后靠。%SPEECH_ON%影子不过是无边黑暗的使者。%SPEECH_OFF%营火发出噼啪声，他的影子在修道院的墙上绽放，一瞬间，队伍在那黑暗中看到了其他东西，那东西扭曲着身子向前探来，丝毫不受%cultist%身形的支配。当火势减弱时，阴影分解成碎片，并逐渐消失在茫茫夜色中，只剩下邪教徒自己的影子在修道院的墙上摇曳不定。}",
 			Banner = "",
 			Characters = [],
 			Options = [
@@ -198,7 +198,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 					}
 					else if (this.Math.rand(1, 100) <= 20)
 					{
-						bro.worsenMood(1.0, "感到不安" + _event.m.Cultist.getName());
+						bro.worsenMood(1.0, "令他不安的是" + _event.m.Cultist.getName());
 
 						if (bro.getMoodState() < this.Const.MoodState.Neutral)
 						{
@@ -215,7 +215,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_40.png[/img]{%monk%大师站起来，向古老的神祈祷。他一手放在胸前，另一只手高举，仿佛在做一次伟大的演讲。%SPEECH_ON%我们应该关注产生暗影的火焰，因为这正是我们的神灌注给我们的火焰，让我们把白昼带入黑夜，使我们的生产习惯永不止息，使我们对善良的忠诚无误。%SPEECH_OFF%众人高呼“听听！”}",
+			Text = "[img]gfx/ui/events/event_40.png[/img]{僧侣%monk%站起来，向旧神祈祷。他一手放在胸前，另一只手高举，仿佛在做一次伟大的演讲。%SPEECH_ON%我们该关注的并非影子，而是投下这些影子的火。诸神赐予我们火焰，让我们把白昼带入黑夜，得以劳作不息，一心向善。%SPEECH_OFF%众人高呼“说得好！”}",
 			Banner = "",
 			Characters = [],
 			Options = [
@@ -242,7 +242,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 
 					if (this.Math.rand(1, 100) <= 50)
 					{
-						bro.improveMood(1.0, "受...启发" + _event.m.Monk.getName());
+						bro.improveMood(1.0, "灵感来自" + _event.m.Monk.getName());
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{
@@ -269,7 +269,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_82.png[/img]{其中一名雇佣兵站起来，指着篝火对面宣称%mercenary%的影子最可怕。这个高大的佣兵听到自己的名字被大声说出恼怒地看了过来，咬紧牙关缓缓举起双手，战团的其他人都害怕地后退。%mercenary%交叉双手，伸出大拇指。%SPEECH_ON%这是只小鸡，看见了吧？%SPEECH_OFF%其他人看看墙上的影像，那看上去绝对不像只小鸡，但是没有人敢这么说，他们都点头表示赞同.%SPEECH_ON%实话说，%mercenary%，这是我见过最好的公鸡了。%SPEECH_OFF%众人发出笑声，但是%mercenary%站了起来，笑声戛然而止。%SPEECH_ON%我说了这是只小鸡，对吧？%SPEECH_OFF%其他人急忙点头，承认这是只小鸡，紧张的气氛舒缓下来，但是影子游戏就此结束了。}",
+			Text = "[img]gfx/ui/events/event_82.png[/img]{其中一名雇佣兵站起来，指着篝火对面宣称%mercenary%的影子最可怕。这个高大的佣兵听到自己的名字被大声说出恼怒地看了过来，咬紧牙关缓缓举起双手，战团的其他人都害怕地后退。%mercenary%交叉双手，伸出大拇指。%SPEECH_ON%这是只小鸡，看见了吧？%SPEECH_OFF%其他人看看墙上的影像，那看上去绝对不像只小鸡，但是没有人敢这么说，他们都点头表示赞同。%SPEECH_ON%实话说，%mercenary%，这是我见过最棒的“大公鸡”了。%SPEECH_OFF%众人发出笑声，但是%mercenary%站了起来，笑声戛然而止。%SPEECH_ON%我说了这是只小鸡，对吧？%SPEECH_OFF%那人急忙点头，承认这确实是只小鸡，紧张的气氛舒缓下来，但是影子游戏就此结束了。}",
 			Banner = "",
 			Characters = [],
 			Options = [
@@ -296,7 +296,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 
 					if (this.Math.rand(1, 100) <= 33)
 					{
-						bro.improveMood(0.75, "很高兴他能并肩作战。" + _event.m.Mercenary.getName());
+						bro.improveMood(0.75, "庆幸自己的战友是" + _event.m.Mercenary.getName());
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{
@@ -326,12 +326,12 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "F",
-			Text = "[img]gfx/ui/events/event_17.png[/img]{剑术大师%swordmaster%点头并跟它说话。%SPEECH_ON%我一直在想影子的问题。当你在白天战斗时，是否有两场战斗在进行？一场是肉体的，一场是在你脚下的影子的战斗？当你杀死一个人时，你是否也杀死了他的影子？或者你的影子杀死了他的？我们自己的影子又是什么？因为当我发现自己在没有光的战斗中时，这根本不是一场战斗，而是一种无意义的事，四肢乱动，刀剑乱舞。盲目表现。只有在影子靠近腰部时，我们才能真正说这是人的战斗，是他们天赋的战斗。%SPEECH_OFF%一名雇佣兵恭敬地倾斜了一个杯子。%SPEECH_ON%那么不管任何事情或者方式如何，愿我的影子永远都不会越过你的智慧，%swordmaster%。%SPEECH_OFF%战团举起酒杯。乾杯!}",
+			Text = "[img]gfx/ui/events/event_17.png[/img]{剑术大师%swordmaster%点点头，接过话头。%SPEECH_ON%我一直在想影子的问题。当你在白天战斗时，是否有两场战斗在进行？一场是肉体的，一场是在你脚下的影子的战斗？当你杀死一个人时，你是否也杀死了他的影子？或者你的影子杀死了他的？在自己的影子眼里，我们又算什么？因为当我发现自己在没有光的战斗中时，这根本不是一场战斗，而是一种无意义的事，四肢乱动，刀剑乱舞。简直就是瞎打。似乎只有影子伴在身侧时，我们才能真正说这是人的战斗，是彼此技艺的较量。%SPEECH_OFF%一名雇佣兵恭敬地举杯致敬。%SPEECH_ON%不管怎么说，愿我的影子永远不会与你的影子为敌，%swordmaster%。%SPEECH_OFF%战团举起酒杯。说得好！}",
 			Banner = "",
 			Characters = [],
 			Options = [
 				{
-					Text = "他的影子穿越着巨大的危险。",
+					Text = "他的影子所到之处，凶险万分。",
 					function getResult( _event )
 					{
 						return 0;
@@ -353,7 +353,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 
 					if (this.Math.rand(1, 100) <= 50)
 					{
-						bro.improveMood(1.0, "乐意并肩作战和" + _event.m.Swordmaster.getName());
+						bro.improveMood(1.0, "庆幸与自己并肩作战的是" + _event.m.Swordmaster.getName());
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{
@@ -370,7 +370,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "G",
-			Text = "[img]gfx/ui/events/event_26.png[/img]{%minstrel% 旅行诗人站起身来，头歪向一侧，脚步蹒跚，眼睛盯着自己在修道院墙上的影子，每走一步就是一步，影子也越来越小。他像看待一个身体一样凝视着那个影子，然后向它靠近，就像必须解决的命案一样。突然，他站直了起来，双手叉腰。%SPEECH_ON%老天保佑，伙计们，我已经看透了！我的影子绝对是个花心大萝卜！一个臭味相投的家伙。他裤裆里有一把大锤子，每个女人都像个钉子！他是个风流浪子！还是个酒鬼，可怜的穷鬼。还有...还有一个小偷！这个贼再怎么脏也掩饰不了它的明艳。还是一个小恶魔，一个充满突发事件的小老鼠。就在前几天，我的影子在%othersellsword%的靴子里屙了一坨便便！我简直不敢相信！%SPEECH_OFF%%othersellsword%跳了起来，撞倒了营火，火星散落而出，仿佛在欢笑中旋转扭曲。他走了过来。%SPEECH_ON%我就知道那不是狗屎你这个混蛋！什么样的男人在另一个男人的靴子里拉屎！%SPEECH_OFF%佣兵滑倒了一跤，这引起了战团的掌声，旅行诗人轻盈地舞蹈着，他的影子与一个吻和挥手告别。}",
+			Text = "[img]gfx/ui/events/event_26.png[/img]{吟游诗人%minstrel%站起身来，头歪向一侧，脚步蹒跚，眼睛盯着自己在修道院墙上的影子，每走一步，影子就缩小一分。他盯着那影子，仿佛那是一具尸体，而自己每走近一步，就离查明凶手更近一步。突然，他站直了起来，双手叉腰。%SPEECH_ON%老天保佑，伙计们，我已经看透了！我的影子绝对是个花心大萝卜！一个专门追着女人裙子跑的流氓。他裤裆里有一把大锤子，每个女人都像个钉子！他是个风流浪子！还是个酒鬼，可怜的醉鬼。还是……还是个贼！就忍不住要从那些脏鬼身上顺走几枚克朗。他还爱捉弄人，是只一肚子坏水的小耗子。就在前几天，我的影子在%othersellsword%的靴子里屙了一坨便便！我简直不敢相信！%SPEECH_OFF%%othersellsword%跳了起来，撞倒了营火，火星散落而出，仿佛在欢笑中旋转扭曲。他走了过来。%SPEECH_ON%我就知道那不是狗屎你这个混蛋！什么样的男人在另一个男人的靴子里拉屎！%SPEECH_OFF%佣兵滑倒了一跤，这引起了战团的掌声，吟游诗人轻快地蹦跳着离开，他的影子送上飞吻，挥手道别。}",
 			Banner = "",
 			Characters = [],
 			Options = [
@@ -414,7 +414,7 @@ this.shadow_dissection_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "H",
-			Text = "[img]gfx/ui/events/event_51.png[/img]{当男人们玩弄着影子时，披头散发且正在逃亡中的%killer%，被认为是凶手的人，提着珠宝和其他物品向营地走来，它们的金属表面闪现着深红色的光彩。他自言自语着，但突然停下来看着战团的其他成员。%SPEECH_ON%哦。你们还醒着吗？我只是，呃，出去转了一圈。%SPEECH_OFF%他的脸上有血迹，在指甲下也粘满了血。意识到自己有麻烦了，他放下了物品。%SPEECH_ON%这些当然是给战团的。我只是太，呃，感激你们收留我了。想着要回报你们，你们懂吧？%SPEECH_OFF%男人们注视着这些物品。你问这个人是否有人会来找这些物品。他咧嘴一笑。%SPEECH_ON%不会的，先生，当然不会。我保证过了。哦，队长，我保证了，嘿嘿嘿。%SPEECH_OFF%你让这个人把货物放进清单里，但先清洗干净。当他走开时，其他人悄悄地交换了眼色。似乎没有更多的阴谋游戏可玩了。}",
+			Text = "[img]gfx/ui/events/event_51.png[/img]{当男人们玩弄着影子时，涉嫌杀人而在逃的%killer%抱着满怀的珠宝和其他物品向营地走来，它们的金属表面闪现着深红色的光彩。他自言自语着，但突然停下来看着战团的其他成员。%SPEECH_ON%哦。你们还醒着吗？我只是，呃，出去了一趟。办了点事。%SPEECH_OFF%他的脸上有血迹，在指甲下也粘满了血。意识到自己有麻烦了，他放下了物品。%SPEECH_ON%这些当然是给战团的。我只是太，呃，感激你们收留我了。想着要回报你们，你们懂吧？%SPEECH_OFF%男人们注视着这些物品。你问这个人是否有人会来找这些物品。他咧嘴一笑。%SPEECH_ON%不会的，先生，当然不会。我已经确保没人会来了。哦，队长，我可真是做得滴水不漏啊，嘿嘿嘿。%SPEECH_OFF%你让这个人把这些东西收进仓库，但先清洗干净。当他走开时，其他人悄悄地交换了眼色。看来大家都没心思再玩手影了。}",
 			Banner = "",
 			Characters = [],
 			Options = [

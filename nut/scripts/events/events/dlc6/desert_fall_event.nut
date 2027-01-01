@@ -9,7 +9,7 @@ this.desert_fall_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 30.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_161.png[/img]{随着你走下一个沙丘的斜坡，%fallbro% 脚滑了一下开始向下滑动。 他叫着求助，手舞足蹈的往下滚着。 每一次颠簸都在加速，每一次滚动肢体都好像把他比上一次弹的更高了。 尽管沙丘的斜坡如丝顺滑，谷地的底下则充满了硬物，而那个佣兵一路剐蹭过去直到完全停下来。 他没死，但是受了点冲击，划伤，淤青，灼伤还有点羞耻。}",
+			Text = "[img]gfx/ui/events/event_161.png[/img]{随着你走下一个沙丘的斜坡，%fallbro% 脚滑了一下开始向下滑动。 他一边呼救一边四肢乱挥地往下滚，越滚越快，每翻一个跟头似乎都比上一次弹得更高。沙坡虽如丝般滑溜，谷底却坚硬无比，佣兵一路擦着地面滑出去老远才停下。他倒没死，只是添了些擦伤、淤青和灼伤，还有几分难堪。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -25,7 +25,7 @@ this.desert_fall_event <- this.inherit("scripts/events/event", {
 			],
 			function start( _event )
 			{
-				_event.m.SomeGuy.worsenMood(1.0, "从沙丘上滑下来时擦伤了腿");
+				_event.m.SomeGuy.worsenMood(1.0, "从沙丘滑下来时撞青了腿");
 				local injury = _event.m.SomeGuy.addInjury([
 					{
 						ID = "injury.bruised_leg",

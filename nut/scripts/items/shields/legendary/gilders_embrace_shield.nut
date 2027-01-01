@@ -5,7 +5,7 @@ this.gilders_embrace_shield <- this.inherit("scripts/items/shields/shield", {
 		this.shield.create();
 		this.m.ID = "shield.gilders_embrace";
 		this.m.Name = "镀金者之拥";
-		this.m.Description = "一面有着明亮镀金光泽的华丽金属盾牌，凭借着太阳的力量反射着最微弱的光线。";
+		this.m.Description = "一面华丽的金属盾，镀金的盾面光辉耀目。哪怕只照上一缕微光，也能反射出烈日般的强光。";
 		this.m.ItemType = this.Const.Items.ItemType.Shield | this.Const.Items.ItemType.Legendary;
 		this.m.AddGenericSkill = true;
 		this.m.ShowOnCharacter = true;
@@ -103,7 +103,7 @@ this.gilders_embrace_shield <- this.inherit("scripts/items/shields/shield", {
 			id = 8,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "攻击这面盾牌的人会被赋予“茫然”效果"
+			text = "凡是击中这面盾牌的人都会陷入“茫然”状态"
 		});
 		return result;
 	}
@@ -123,7 +123,7 @@ this.gilders_embrace_shield <- this.inherit("scripts/items/shields/shield", {
 
 			if (_attacker.getTile().IsVisibleForPlayer)
 			{
-				this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(_attacker) + "被镀金者之拥茫然了");
+				this.Tactical.EventLog.log(this.Const.UI.getColorizedEntityName(_attacker) + "因镀金者之拥而陷入茫然");
 			}
 		}
 	}

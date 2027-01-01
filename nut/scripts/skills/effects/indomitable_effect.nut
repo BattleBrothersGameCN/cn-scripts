@@ -14,7 +14,7 @@ this.indomitable_effect <- this.inherit("scripts/skills/skill", {
 
 	function getDescription()
 	{
-		return "这个角色聚集了他所有的体力和意志，变得不屈不挠，直到下回合为止。";
+		return "该角色凝聚了全身的力量和意志，进入“不屈”状态，持续到他下次行动时。";
 	}
 
 	function getTooltip()

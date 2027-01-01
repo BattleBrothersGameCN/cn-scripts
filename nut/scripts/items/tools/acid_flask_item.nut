@@ -5,7 +5,7 @@ this.acid_flask_item <- this.inherit("scripts/items/weapons/weapon", {
 		this.weapon.create();
 		this.m.ID = "weapon.acid_flask";
 		this.m.Name = "酸瓶";
-		this.m.Description = "一瓶浓缩的林德虫酸血。对很多材料都有极高的腐蚀性，能在短时间内烧穿盔甲。可以短距离投掷。";
+		this.m.Description = "一瓶浓缩的林德蠕龙酸血。对很多材料都有极高的腐蚀性，能在短时间内烧穿盔甲。可以短距离投掷。";
 		this.m.IconLarge = "tools/acid_flask_01.png";
 		this.m.Icon = "tools/acid_flask_01_70x70.png";
 		this.m.SlotType = this.Const.ItemSlot.Offhand;

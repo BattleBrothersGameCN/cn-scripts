@@ -5,7 +5,7 @@ this.throwing_net <- this.inherit("scripts/items/weapons/weapon", {
 		this.weapon.create();
 		this.m.ID = "tool.throwing_net";
 		this.m.Name = "投网";
-		this.m.Description = "一张用来投向目标，通过阻止目标移动来有效保护自己的网。";
+		this.m.Description = "一张投向目标的网，能限制目标移动，使其难以有效防御。";
 		this.m.IconLarge = "tools/inventory_throwing_net.png";
 		this.m.Icon = "tools/throwing_net_70x70.png";
 		this.m.SlotType = this.Const.ItemSlot.Offhand;

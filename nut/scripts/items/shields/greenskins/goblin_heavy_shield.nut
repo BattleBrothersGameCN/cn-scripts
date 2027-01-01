@@ -5,7 +5,7 @@ this.goblin_heavy_shield <- this.inherit("scripts/items/shields/shield", {
 		this.shield.create();
 		this.m.ID = "shield.goblin_heavy_shield";
 		this.m.Name = "强化散兵盾";
-		this.m.Description = "一面地精制作的加固木盾。轻便却太小，保护不了人类。";
+		this.m.Description = "一面地精制作的加固木盾。盾身轻巧，可惜尺寸太小，人类用起来防护有限。";
 		this.m.AddGenericSkill = true;
 		this.m.ShowOnCharacter = true;
 		this.m.Variant = this.Math.rand(1, 2);

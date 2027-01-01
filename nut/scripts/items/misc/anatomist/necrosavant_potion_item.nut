@@ -5,7 +5,7 @@ this.necrosavant_potion_item <- this.inherit("scripts/items/misc/anatomist/anato
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.necrosavant_potion";
 		this.m.Name = "暗夜行者药剂";
-		this.m.Description = "无论是谁，喝下这种用死灵学者的灰烬制成的不可思议的药水，都会发现自己拥有了不死生物的神奇治疗能力！然而，它并不能像让你像那些可憎之物一样延年益寿——事实上恰恰相反。可能会有让服用者在喝下血液时十分愉悦的副作用。";
+		this.m.Description = "无论是谁，喝下这种用死灵学者的灰烬制成的不可思议的药水，都会发现自己拥有了不死生物的神奇治疗能力！不过，它并不能让你像那群怪物一样长寿，事实上恰恰相反。倘若服药的人喝血喝上了瘾，寿命短点儿倒也算个好处。";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_20.png";
 		this.m.Value = 0;

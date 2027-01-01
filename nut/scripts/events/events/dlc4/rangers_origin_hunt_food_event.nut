@@ -10,7 +10,7 @@ this.rangers_origin_hunt_food_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 7.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_10.png[/img]{作为猎人圈子中的一员，很明显你已经进入了一个良好的狩猎场。%randombrother% 建议战团去狩猎，但他警告说，团队应该重视适度猎杀这些丰富的猎物。}",
+			Text = "[img]gfx/ui/events/event_10.png[/img]{你们这群猎人一眼就看出自己进了一处绝佳的猎场。%randombrother% 建议战团去狩猎，但他警告说，这儿猎物虽多，下手也要有分寸。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -52,7 +52,7 @@ this.rangers_origin_hunt_food_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_10.png[/img]{这些人奉命去打猎，他们得寸进尺！ 他们射杀，掠夺和屠戮几乎所有能呼吸的动物。 你担心这会引起当地贵族的注意，但他们一点也不知道。 商店的库存马上就会爆满的！}",
+			Text = "[img]gfx/ui/events/event_10.png[/img]{这些人奉命去打猎，他们得寸进尺！ 射程之内凡是喘气的动物几乎都被他们射杀剥了皮。 你担心这会引起当地贵族的注意，但他们一点也不知道。 战团的仓库马上就会爆满的！}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -87,7 +87,7 @@ this.rangers_origin_hunt_food_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_10.png[/img]{几个人出发去打猎，回来的时候带回几个猎物。 你问他们有没有遇到什么麻烦，他们摇摇头说没有。 看起来存货中会补充一些美味，贵族也没那么聪明！}",
+			Text = "[img]gfx/ui/events/event_10.png[/img]{几个人出发去打猎，回来的时候带回几个猎物。 你问他们有没有遇到什么麻烦，他们摇摇头说没有。 看起来存货中会补充一些美味，贵族们还毫不知情！}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -115,13 +115,13 @@ this.rangers_origin_hunt_food_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "%terrainImage%{大约一个小时后，这些人出去打猎，他们回来了。 只是他们拖着一个血肉模糊的 %bearbrother% 回到营地。 他们报告说，这群人遇到了一只母棕熊。 她的战斗非常激烈，之所以她停止殴打受伤的偷猎者，是因为一个队员用火把威胁她的孩子。 你很高兴那些人都还活着，尽管 %bearbrother% 需要很长一段时间才能恢复。}",
+			Text = "%terrainImage%{你派队员们出去打猎，大约一个小时后他们回来了。 只是他们拖着一个血肉模糊的 %bearbrother% 回到营地。 他们报告说，这群人遇到了一只母棕熊。 母熊凶猛异常，直到一个队员用火把威胁它的幼崽，它才停止撕咬那个受伤的偷猎者。 你很高兴那些人都还活着，尽管 %bearbrother% 需要很长一段时间才能恢复。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "这种雇佣兵的工作使我们麻木不仁。",
+					Text = "当佣兵当得咱们的感官都迟钝了。",
 					function getResult( _event )
 					{
 						return 0;

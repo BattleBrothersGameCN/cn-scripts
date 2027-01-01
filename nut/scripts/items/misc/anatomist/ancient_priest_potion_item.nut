@@ -5,7 +5,7 @@ this.ancient_priest_potion_item <- this.inherit("scripts/items/misc/anatomist/an
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.ancient_priest_potion";
 		this.m.Name = "懦夫之勇药剂";
-		this.m.Description = "就算是胆小如鼠的怂比，喝下这瓶药剂也会变成真正的勇士。无论遇到什么困难或敌人，他们都将不屈不挠！副作用可能包括在情况必要时无法退缩而导致的生命丧失。";
+		this.m.Description = "再胆小如鼠的人喝下这瓶药剂，也会勇气倍增。不论敌人是谁、胜算如何，都将无所畏惧！可能的副作用包括该退时死不肯退，最后把命搭进去。";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_21.png";
 		this.m.Value = 0;

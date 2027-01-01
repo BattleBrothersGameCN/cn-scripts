@@ -16,7 +16,7 @@ this.cripple_vs_injury_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "很好地鼓舞了那个人。",
+					Text = "这家伙可真有骨气。",
 					function getResult( _event )
 					{
 						return 0;
@@ -28,7 +28,7 @@ this.cripple_vs_injury_event <- this.inherit("scripts/events/event", {
 			{
 				this.Characters.push(_event.m.Cripple.getImagePath());
 				this.Characters.push(_event.m.Injured.getImagePath());
-				_event.m.Injured.improveMood(1.0, "精神振奋，来自 " + _event.m.Cripple.getName());
+				_event.m.Injured.improveMood(1.0, "让他振作起来的是" + _event.m.Cripple.getName());
 				this.List.push({
 					id = 10,
 					icon = this.Const.MoodStateIcon[_event.m.Injured.getMoodState()],

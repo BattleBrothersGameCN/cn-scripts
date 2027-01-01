@@ -10,7 +10,7 @@ this.apprentice_vs_anatomist_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 90.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_05.png[/img]{你在解剖学家%anatomist%的翅膀下找到了学徒%apprentice%。这是一个有点可怕的景象，你短暂地想到蛋头是否在策划一些邪恶的事情。但是%apprentice%只是从他那里学到了一些东西，就像他在战团里的大多数人一样。这一次，解剖学家不是知晓战争事务而学徒不知道，而是关于思考、记忆以及召回方法。你看到%anatomist%轻拍自己的脑袋。%SPEECH_ON%现在记住，最微不足道的墨水，比最不可思议的头脑更加强大。所有你所记得的，你都要写下来，但也要记住这一点：你的头脑会记得你认为自己已经忘记的事情。如果在需要的时刻，不要沉浸在你的思考中，但是让它们自己浮现，它们将会自己走向光明，而不需要帮助，但如果你去寻找它们，它们只会变得更加难以找到，希望被遗忘。%SPEECH_OFF%学徒专注地点头并记笔记。只要这些谈话不涉及动物解剖和质疑古老的神灵，你对此并没有真正的担忧。}",
+			Text = "[img]gfx/ui/events/event_05.png[/img]{你发现学徒%apprentice%正跟着解剖学家%anatomist%学东西。这景象有点吓人，你一度怀疑那书呆子在打什么坏主意。不过%apprentice%只是来求教的，他也常向战团里的其他人求教。这回解剖学家要传授给学徒的不是武艺，而是如何思考，如何记住，又如何回想起来。你看见%anatomist%轻点自己的脑袋。%SPEECH_ON%记住，再淡的墨迹也胜过再好的记性。凡是记住的东西，都要写下来。还有一点别忘了，你以为自己忘掉的事，脑子其实还记得。真到要用的时候，别绞尽脑汁去想，让它们自行浮现。没人帮忙，它们也会自己走到亮处来。你若去找，它们反而会越藏越深，巴不得你把它们忘掉。%SPEECH_OFF%学徒专心地点头做笔记。只要谈话内容不涉及解剖动物和质疑旧神，你倒没什么意见。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -35,11 +35,11 @@ this.apprentice_vs_anatomist_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = effect.getIcon(),
-					text = _event.m.Apprentice.getName() + "获得训练经验"
+					text = _event.m.Apprentice.getName() + "获得了训练经历"
 				});
 				_event.m.Apprentice.getSkills().add(effect);
 				_event.m.Apprentice.getFlags().add("learnedFromAnatomist");
-				_event.m.Apprentice.improveMood(1.0, "学习 " + _event.m.Anatomist.getName());
+				_event.m.Apprentice.improveMood(1.0, "受教于" + _event.m.Anatomist.getName());
 				_event.m.Anatomist.improveMood(0.5, "教授了" + _event.m.Apprentice.getName() + "某些东西");
 
 				if (_event.m.Apprentice.getMoodState() >= this.Const.MoodState.Neutral)

@@ -4,7 +4,7 @@ this.throw_spear_skill <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.ID = "actives.throw_spear";
 		this.m.Name = "投矛";
-		this.m.Description = "向目标投掷投矛以使目标的盾牌无法使用。装备盾牌的目标总是会被命中，相反没有装备盾牌的目标不一定会被命中，但如果命中可以造成大量伤害。无法在陷入近战时使用。";
+		this.m.Description = "向目标掷出投矛，试图废掉其盾牌。若目标持盾，必定命中。面对无盾目标则可能落空，但一旦命中就能造成重创。陷入近战时无法使用。";
 		this.m.KilledString = "刺穿";
 		this.m.Icon = "skills/active_138.png";
 		this.m.IconDisabled = "skills/active_138_sw.png";

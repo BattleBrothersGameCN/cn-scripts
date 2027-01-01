@@ -24,7 +24,7 @@ this.trader_scenario <- this.inherit("scripts/scenarios/world/starting_scenario"
 			local bro;
 			bro = roster.create("scripts/entity/tactical/player");
 			bro.m.HireTime = this.Time.getVirtualTimeF();
-			bro.worsenMood(0.5, "遇到了另一个被绿皮屠杀的商队");
+			bro.worsenMood(0.5, "遇见另一支惨遭绿皮屠戮的商队");
 
 			while (names.find(bro.getNameOnly()) != null)
 			{
@@ -49,7 +49,7 @@ this.trader_scenario <- this.inherit("scripts/scenarios/world/starting_scenario"
 		bros[1].setStartValuesEx([
 			"caravan_hand_background"
 		]);
-		bros[1].getBackground().m.RawDescription = "你发现 %name% 被扔出了一家酒吧，乍一看只不过是个醉酒的恶棍。 但你看到他击退了三个抢劫未遂者。 他们最终成功地夺走了他的靴子，当然，但他们无法真正打败他的精神。 印象深刻的是，你带走他成为了商队队员。";
+		bros[1].getBackground().m.RawDescription = "你撞见%name%被人扔出酒馆，乍看就是个喝醉的混账。可接着你亲眼见他以一敌三，打退了几个想抢劫他的家伙。没错，那些人最后还是抢走了他的靴子，可没能挫掉他的锐气。你很欣赏他，就雇他当了商队帮工。";
 		bros[1].setPlaceInFormation(4);
 		bros[1].m.Talents = [];
 		local talents = bros[1].getTalents();

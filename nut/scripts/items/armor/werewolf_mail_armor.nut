@@ -26,7 +26,7 @@ this.werewolf_mail_armor <- this.inherit("scripts/items/armor/armor", {
 			id = 15,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "将所有近战对手的决心减少[color=" + this.Const.UI.Color.NegativeValue + "]-5[/color]"
+			text = "与穿戴者近战缠斗的所有敌人的决心 [color=" + this.Const.UI.Color.NegativeValue + "]-5[/color]"
 		});
 		return result;
 	}

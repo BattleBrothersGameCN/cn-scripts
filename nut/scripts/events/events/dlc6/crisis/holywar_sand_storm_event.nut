@@ -7,7 +7,7 @@ this.holywar_sand_storm_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 70.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_161.png[/img]{你遇到一队半埋进沙子的士兵。 北方人，扎营过夜时被卷入沙尘暴。 他们在痛苦中哀嚎，至少还在活着那些。 有的人皮开肉绽，而其他的已经在被蝎子与秃鹫啄着。 看起来有的选择了自杀。 没有一个人可以被拯救，他们只是艰难的扒在终结的边缘。}",
+			Text = "[img]gfx/ui/events/event_161.png[/img]{你遇到一队半埋进沙子的士兵。 这些北方人夜里遭遇了沙尘暴。还活着的都在痛苦地扭动。有的人皮肉剥离，露出白骨，有的已成了蝎子和秃鹫的食物。 看起来有的选择了自杀。 没有一个人可以被拯救，他们只是在弥留之际苦苦支撑。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -36,7 +36,7 @@ this.holywar_sand_storm_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_161.png[/img]{拔出你的剑，你询问他们是否接受你所给予他们的尊严。 他们太渴，太饿，难以说话，但是几个人点头了。 其中一个在他能回答前便死去了。 你走过每一个人，蹲下，愿他们安息，并将剑推入。 皮肤在锋刃下裂开，正在死去的人们因疼痛短暂的恢复一丝活力后便不情愿的离开了这个世界。 队伍里的几个人对此有不同的意见。\n\n你让佣兵们拿上他们可以带走的，尽管大部分的装备都被狂躁的沙漠损坏了。}",
+			Text = "[img]gfx/ui/events/event_161.png[/img]{你拔出剑，问他们是否愿意在你的剑下死个痛快，保全最后的尊严。 他们太渴，太饿，难以说话，但是几个人点头了。 其中一个在他能回答前便死去了。 你走过每一个人，蹲下，愿他们安息，并将剑推入。 皮肤在锋刃下裂开，垂死之人因刺痛短暂地恢复了一丝生气，随即便解脱离世。 队伍里的几个人对此有不同的意见。\n\n你让佣兵们拿上他们可以带走的，尽管大部分的装备都被狂躁的沙漠损坏了。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -100,7 +100,7 @@ this.holywar_sand_storm_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_161.png[/img]{你命令佣兵们从半死不活的士兵们身上扒下任何有用的装备。 十字军只能随着他们的武器和盔甲被拿走时嘟哝和哀嚎。 他们身体裸露在灼热的沙漠里，而随着你带着可用的废品离开，荒野上的动物们已经进场开始进食。 对于这一决定 %companyname% 有所争执，但是最终争论与支持都安静了下来。}",
+			Text = "[img]gfx/ui/events/event_161.png[/img]{你命令佣兵们从半死不活的士兵们身上扒下任何有用的装备。 武器和盔甲被剥走时，十字军战士只能低声嘟囔、呻吟。 他们身体裸露在灼热的沙漠里，而随着你带着还能派上用场的零碎装备离开，荒野上的动物们已经进场开始进食。 对于这一决定，%companyname%的队员们各有想法，但无论赞成还是反对，终究没人作声。}",
 			Image = "",
 			List = [],
 			Characters = [],

@@ -6,9 +6,9 @@ this.cultist_background <- this.inherit("scripts/skills/backgrounds/character_ba
 		this.m.ID = "background.cultist";
 		this.m.Name = "邪教徒";
 		this.m.Icon = "ui/backgrounds/background_34.png";
-		this.m.BackgroundDescription = "邪教徒有决心让他们那首屈一指的邪教广为流传。";
-		this.m.GoodEnding = "邪教徒%name%离开了战团，还带走了一群披着斗篷的皈依者。你不知道他后来如何，但你偶尔会梦见他，梦见他独自站在无垠的虚空中，深邃的虚空深处有什么东西在徜徉徘徊。日复一日，这个画面变得越来越清晰，为了避免做梦，你不自觉熬得越来越晚。";
-		this.m.BadEnding = "你听说，邪教徒%name%在某个时刻离开了战团，出去传播他的信仰。没人知道他近况如何，但前不久的一场宗教审判中，因邪恶信仰被捕的人数以百计，审判庭指控他们“黑斗篷底下包藏黑心”，把他们处以火刑。";
+		this.m.BackgroundDescription = "论起传教的决心，邪教徒可谓鲜有对手。";
+		this.m.GoodEnding = "邪教徒%name%离开了战团，还带走了一群披着斗篷的皈依者。你不知道他后来如何，但你偶尔会梦见他，梦里他往往独自站在无垠的虚空中，更远处的黑暗里总有个人，又或者是什么东西，徘徊不去。一夜又一夜，这个画面变得越来越清晰，为了避免做梦，你不自觉熬得越来越晚。";
+		this.m.BadEnding = "你听说，邪教徒%name%在某个时刻离开了战团，出去传播他的信仰。没人知道他近况如何，不过，前不久的一场异端审判中，全国各地有数百个“斗篷漆黑、用心更黑的家伙”被绑上火刑柱活活烧死。";
 		this.m.HiringCost = 50;
 		this.m.DailyCost = 6;
 		this.m.Excluded = [

@@ -5,7 +5,7 @@ this.fountain_of_youth_item <- this.inherit("scripts/items/item", {
 		this.item.create();
 		this.m.ID = "misc.bodily_reward";
 		this.m.Name = "水袋";
-		this.m.Description = "一个皮水袋，灌满了那棵奇异人形树下的液体。它常在脑海里低语，催促你饮水疗伤。";
+		this.m.Description = "一个皮水袋，灌满了那棵奇异人形树下的液体。它曾在你脑海里低语，催促你饮水疗伤。";
 		this.m.Icon = "consumables/youth_01.png";
 		this.m.SlotType = this.Const.ItemSlot.None;
 		this.m.ItemType = this.Const.Items.ItemType.Usable;

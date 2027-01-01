@@ -11,7 +11,7 @@ this.wildman_causes_havoc_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 50.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "%townImage%城市文明是不适合像 %wildman% 的野人的，他很快就证明了这一点。\n\n显然，那该死的乡巴佬在商店里发疯了，他把整个地方弄得乱七八糟。 正如之前所想的，他只是走进来，开始拿东西，却不太了解购买商品的社会规矩。 店主拿着扫帚追赶他，想把他赶出商店。 野人从没见过像扫帚这样的怪物，于是他完全疯狂了。 从报告来看，当时相当混乱，包括野人把他的屎丢的满天飞。\n\n现在店主当着你的面要求赔偿所造成的损失。 很明显，他想要 %compensation% 的补偿。 在他身后，有几个城镇的民兵站在那里，个个眼里闪着警觉的光芒。",
+			Text = "%townImage%文明社会可不适合 %wildman% 这样的野人，他很快就证明了这一点。\n\n显然，那该死的乡巴佬在商店里发疯了，他把整个地方弄得乱七八糟。 据说，他只是走进来，开始拿东西，却不太了解购买商品的社会规矩。 店主拿着扫帚追赶他，想把他赶出商店。 野人把扫帚当成了怪物，这下彻底发了疯。 从报告来看，当时相当混乱，包括野人把屎扔得满天飞。\n\n现在店主当着你的面要求赔偿所造成的损失。 很明显，他想要 %compensation% 克朗的赔偿。 在他身后，有几个城镇的民兵站在那里，个个眼里闪着警觉的光芒。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -33,7 +33,7 @@ this.wildman_causes_havoc_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "好吧，战团会赔偿－费用由 %wildman% 自己负担。",
+					Text = "好吧，战团先赔，%wildman% 得干活把这笔钱抵回来。",
 					function getResult( _event )
 					{
 						return "D";
@@ -49,13 +49,13 @@ this.wildman_causes_havoc_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "%townImage%你一把推开店主，并告诉他，你什么都不欠他的。 当他再次向前跳的时候，你的手灵巧地摸向你的剑鞘，店主迅速停止了他的挑衅动作。 他举起双手，一边后退一边点头。 有几个镇上的人看到了这个情况，眼神躲闪的避开你的目光。 民兵注意到了这边的情况，但他们似乎不确定是否对此采取行动。",
+			Text = "%townImage%你一把推开店主，并告诉他，你什么都不欠他的。 当他再次向前跳的时候，你利落地把手往剑柄上一按，店主立刻停住脚步。 他举起双手，一边后退一边点头。 有几个镇上的人看到了这个情况，纷纷绕道而行，生怕与你对视。 民兵注意到了这边的情况，但他们似乎不确定是否对此采取行动。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "去你店里。",
+					Text = "让你的破店见鬼去吧。",
 					function getResult( _event )
 					{
 						return this.Math.rand(1, 100) <= 50 ? "E" : 0;
@@ -72,7 +72,7 @@ this.wildman_causes_havoc_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_01.png[/img]你去看了看商店。 The wildman truly did a number on the place. 还有他的味道…气味。 如果队伍不能非常小心地处理这个问题，那将会很糟糕。 你同意赔偿损失，这是大多数雇佣兵团不会做的。 这种善意的行为能稳定城镇秩序，不会让镇上的人因混乱逃离。",
+			Text = "[img]gfx/ui/events/event_01.png[/img]你去看了看商店。 野人真把这儿砸了个稀烂，满屋子还弥漫着他的……气味。这事要是处理得不够妥当，战团的名声就要受损了。 你同意赔偿损失，这是大多数雇佣兵团不会做的。 镇民们把这份善意都看在眼里。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -93,14 +93,14 @@ this.wildman_causes_havoc_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/asset_money.png",
-					text = "你花了[color=" + this.Const.UI.Color.NegativeEventValue + "]" + _event.m.Compensation + "[/color]克朗"
+					text = "你花了[color=" + this.Const.UI.Color.NegativeEventValue + "]" + _event.m.Compensation + "[/color] 克朗"
 				});
 			}
 
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "%townImage%调查损失后，你同意赔偿商人。 但这不是你的错，是野人的错。 你扣他的工资：在将来的一段时间里，这个雇佣兵的收入会减半。 而且，你会把他挣的钱拿去交给店主。 它甚至根本不够赔偿损失，但它是一个开始。 一个人很高兴，而另一个人很不高兴。\n\n如果你问那个白痴，他现在是否会重新考虑在别人的墙上涂上屎。 但是野人似乎无法理解你。 他只知道，他曾经拥有的金子已经给了别人，他看着这些的离去而悲伤和愤怒。",
+			Text = "%townImage%调查损失后，你同意赔偿商人。 但这不是你的错，是野人的错。 你扣他的工资：在将来的一段时间里，这个雇佣兵的收入会减半。 此外，你把他已经挣到的钱也拿来交给店主。这点钱离赔清损失还差得远，好歹算是个开头。 一个人很高兴，而另一个人很不高兴。\n\n你告诉那野蛮的蠢货，下回想往别人墙上抹屎，先掂量掂量。 但是野人似乎无法理解你。 他只知道，他曾经拥有的金子已经给了别人，只能眼巴巴地看着金子离他而去，满心委屈，憋着一肚子火。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -120,7 +120,7 @@ this.wildman_causes_havoc_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/asset_money.png",
-					text = "你花了[color=" + this.Const.UI.Color.NegativeEventValue + "]" + _event.m.Compensation + "[/color]克朗"
+					text = "你花了[color=" + this.Const.UI.Color.NegativeEventValue + "]" + _event.m.Compensation + "[/color] 克朗"
 				});
 				this.Characters.push(_event.m.Wildman.getImagePath());
 				_event.m.Wildman.getBaseProperties().DailyWage -= this.Math.floor(_event.m.Wildman.getDailyCost() / 4);
@@ -129,7 +129,7 @@ this.wildman_causes_havoc_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/asset_daily_money.png",
-					text = _event.m.Wildman.getName() + "现在支付[color=" + this.Const.UI.Color.NegativeEventValue + "]" + _event.m.Wildman.getDailyCost() + "[/color] 克朗每天"
+					text = _event.m.Wildman.getName() + "现在的日薪为[color=" + this.Const.UI.Color.NegativeEventValue + "]" + _event.m.Wildman.getDailyCost() + "[/color] 克朗每天"
 				});
 				_event.m.Wildman.worsenMood(2.0, "减薪了");
 
@@ -146,7 +146,7 @@ this.wildman_causes_havoc_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_141.png[/img]当你离开小镇的时候，你听到你身后的吠声。 但这不是狗干的：你转过身去，发现有一群民兵聚集在路上，他们从家里和商店里陆续出来。 他们说商人那件事你做错了，他们不会再让你这样的人住在这个地方了。 你要么现在就把钱付清，要么他们就会用武力把钱拿走。",
+			Text = "[img]gfx/ui/events/event_141.png[/img]当你离开小镇的时候，你听见背后一声吼。可出声的并不是狗：你转过身去，发现有一群民兵聚集在路上，他们从家里和商店里陆续出来。 他们说商人那件事你做错了，他们再也不容你这种人在这地方撒野了。 你要么现在就把钱付清，要么他们就会用武力把钱拿走。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -184,7 +184,7 @@ this.wildman_causes_havoc_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "G",
-			Text = "[img]gfx/ui/events/event_141.png[/img]在你们面前的，是从镇子中的软弱，谦卑，被欺压的人中拼凑出来的有力量的人矮子中的高个。 在他们的队伍中没有一个是对你有麻烦的大商人。 虽然你钦佩他们的坚韧，但你不能因为一件小事而去杀戮半个城镇。 你伸手摸向你的身后，那群武装不济的人中有几个倒抽一口冷气，结果你手里却提溜一个钱包，你把钱包丢给他们，收回手 一笔交易达成了，赔偿也支付了。 虽然有些人不太愿意放弃战斗，但是大部分镇上的人都松了一口气。",
+			Text = "[img]gfx/ui/events/event_141.png[/img]你面前这帮人瘦弱不堪，是一支由老实巴交、饱受欺压的人拼凑起来的队伍。跟你起争执的商人本人倒不见踪影。 虽然你钦佩他们的坚韧，但你不能因为一件小事而去杀戮半个城镇。 你伸手摸向腰间，那群装备简陋的人里有几个倒抽一口冷气，结果你掏出来的只是个钱袋。双方谈妥，你付了赔偿。镇民们松了一口气，你手下却有几个人对临阵退让颇为不满。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -205,7 +205,7 @@ this.wildman_causes_havoc_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/asset_money.png",
-					text = "你花了[color=" + this.Const.UI.Color.NegativeEventValue + "]" + _event.m.Compensation + "[/color]克朗"
+					text = "你花了[color=" + this.Const.UI.Color.NegativeEventValue + "]" + _event.m.Compensation + "[/color] 克朗"
 				});
 				local brothers = this.World.getPlayerRoster().getAll();
 
@@ -213,7 +213,7 @@ this.wildman_causes_havoc_event <- this.inherit("scripts/events/event", {
 				{
 					if (bro.getBackground().isCombatBackground() && this.Math.rand(1, 100) <= 33)
 					{
-						bro.worsenMood(1.0, "战团在一场战斗中退缩了");
+						bro.worsenMood(1.0, "战团在开打前退让了");
 					}
 
 					if (bro.getMoodState() < this.Const.MoodState.Neutral)

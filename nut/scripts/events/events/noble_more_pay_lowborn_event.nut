@@ -10,7 +10,7 @@ this.noble_more_pay_lowborn_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 60.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_64.png[/img] %noble% 突然进入你的帐篷。 他穿着盔甲佩戴着武器。 他看起来是精心打扮过之后来的似乎很重视这次会面的而且他确实站得很端正。 你问他想要什么，他昂着头眼睛直视前方。%SPEECH_ON%我注意到 %lowborn% 得到的报酬比我多。 尽管我对他个人没有什么意见，但是我想要指出他除了行走的双脚以外没有任何与生俱来的东西。 一个出身卑贱的人不可能比一个出身高贵的人挣得多。 我们贵族应该得到更多。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_64.png[/img] %noble% 突然进入你的帐篷。 他穿着盔甲佩戴着武器。 他似乎特地为这次会面打扮了一番，站姿也的确端正。 你问他想要什么，他昂着头眼睛直视前方。%SPEECH_ON%我注意到 %lowborn% 得到的报酬比我多。 尽管我对他个人没有什么意见，但是我想要指出他生来能继承的也就只有自己那双脚。 你怎么能让一个出身卑贱的人比一个贵族挣得还多？ 我们贵族应该得到更多。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -24,7 +24,7 @@ this.noble_more_pay_lowborn_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "我们用经验和技巧挣取报酬，而不是出身。",
+					Text = "我们按经验和本事发薪，不看血统。",
 					function getResult( _event )
 					{
 						return "C";
@@ -71,7 +71,7 @@ this.noble_more_pay_lowborn_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/asset_daily_money.png",
-					text = _event.m.Noble.getName() + "现在被支付" + _event.m.Noble.getDailyCost() + "克朗每天"
+					text = _event.m.Noble.getName() + "的日薪现在为" + _event.m.Noble.getDailyCost() + "克朗"
 				});
 				_event.m.Noble.improveMood(1.0, "得到加薪");
 
@@ -88,7 +88,7 @@ this.noble_more_pay_lowborn_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_64.png[/img]你叫那个人看着你。 他慢慢地把目光转向你的。 在他的注视下，你解释了现在的情况。%SPEECH_ON%我关注的是经验和战斗技巧，而不是你在签署合同之前的身份。 我不在意你之前是个牧羊人还是其他什么的，只要你会挥剑战斗我就给你报酬，如果你的经验和战斗技巧远比其他人高超我可以向你保证，你绝对会比别人得到的更多！ 你还有什么不明白的地方？%SPEECH_OFF%%noble% 似乎受到了极大的侮辱脸颊不断抽动。 他咬着牙说。%SPEECH_ON%没有，先生。%SPEECH_OFF%你挥了挥手腕，示意让他离开。 他匆忙地离开了，他原本笔直的站姿瞬间就垮了下来。",
+			Text = "[img]gfx/ui/events/event_64.png[/img]你叫那个人看着你。 他慢慢与你对视。 在他的注视下，你解释了现在的情况。%SPEECH_ON%我按资历和实战经验发薪，而不是你在签署合同之前的身份。 我不在意你之前是个牧羊人还是其他什么的，只要你会挥剑战斗我就给你报酬，要是你剑使得比别人好，我敢保证，你绝对会比别人得到的更多！ 你还有什么不明白的地方？%SPEECH_OFF%%noble% 强压着怒火，脸颊不断抽动。 他咬着牙说。%SPEECH_ON%没有，先生。%SPEECH_OFF%你挥了挥手腕，示意让他离开。 他匆忙地离开了，他原本笔直的站姿瞬间就垮了下来。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -105,7 +105,7 @@ this.noble_more_pay_lowborn_event <- this.inherit("scripts/events/event", {
 			function start( _event )
 			{
 				this.Characters.push(_event.m.Noble.getImagePath());
-				_event.m.Noble.worsenMood(2.0, "不满意一个出身低贱的人");
+				_event.m.Noble.worsenMood(2.0, "针对一名平民提出的要求遭到拒绝");
 
 				if (_event.m.Noble.getMoodState() < this.Const.MoodState.Neutral)
 				{
@@ -120,7 +120,7 @@ this.noble_more_pay_lowborn_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_64.png[/img]你从椅子上站起来，对着那个看着你的这位成员喝骂。 他会如同刚才说的那样所以你也要向他解释他将会遭遇上面样的状况。%SPEECH_ON%%lowborn% 通过自己的努力把自己从原来的泥潭中拉出来向这个世界证明自己的实力。 你是出身高贵没错，但是在这里出身没有任何用处不是吗？ 所以从今天开始思考一下为什么你的工资被降低了。 你想要获得加薪的权力？证明自己。%SPEECH_OFF%贵族因为你的决定开始动摇了。 他张了嘴张嘴想说些什么，但你很快举起手来制止了他。%SPEECH_ON%别再说了。离开我的视线。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_64.png[/img]你从椅子上站起来，大喝一声，叫那人看着你。他照做了，于是你告诉他接下来会发生什么。%SPEECH_ON%%lowborn% 是靠自己从泥潭里爬出来，才在这世道活到了今天。你是含着金汤匙出生的没错，但这里可不是你出生的地方，不是吗？所以从今天起，你的薪水就降了。你想要加薪？凭本事去挣。%SPEECH_OFF%贵族的站姿一下子垮了。他张嘴想说些什么，但你很快举起手来制止了他。%SPEECH_ON%别再说了。离开我的视线。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -142,10 +142,10 @@ this.noble_more_pay_lowborn_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/asset_daily_money.png",
-					text = _event.m.Noble.getName() + "现在被支付" + _event.m.Noble.getDailyCost() + "克朗每天"
+					text = _event.m.Noble.getName() + "的日薪现在为" + _event.m.Noble.getDailyCost() + "克朗"
 				});
 				_event.m.Noble.worsenMood(2.0, "被队长羞辱了");
-				_event.m.Noble.worsenMood(2.0, "不满意一个出身低贱的人");
+				_event.m.Noble.worsenMood(2.0, "针对一名平民提出的要求遭到拒绝");
 				_event.m.Noble.worsenMood(2.0, "减薪了");
 
 				if (_event.m.Noble.getMoodState() < this.Const.MoodState.Neutral)

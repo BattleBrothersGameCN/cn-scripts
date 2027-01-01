@@ -5,7 +5,7 @@ this.severe_concussion_injury <- this.inherit("scripts/skills/injury/injury", {
 		this.injury.create();
 		this.m.ID = "injury.severe_concussion";
 		this.m.Name = "重度脑震荡";
-		this.m.Description = "重度脑震荡让人注意力涣散，视物困难，甚至走不了直线。更何况恶心和偶然出现的失忆症状。";
+		this.m.Description = "重度脑震荡让人注意力涣散，视物困难，甚至走不了直线。此外还会感到恶心，有时甚至会失忆。";
 		this.m.Type = this.m.Type | this.Const.SkillType.TemporaryInjury;
 		this.m.DropIcon = "injury_icon_17";
 		this.m.Icon = "ui/injury/injury_icon_17.png";

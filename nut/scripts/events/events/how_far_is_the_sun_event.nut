@@ -13,7 +13,7 @@ this.how_far_is_the_sun_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 99999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_05.png[/img]在休息的时候，伙计们开启了一个关于太阳有多远的话题。%otherbrother% 抬头看着，咬紧牙关、呲牙咧嘴地，在眼镜快被亮瞎之前完成了测量。 最后，他低下头来。%SPEECH_ON%我敢打赌，它离我们大概十到十五英里远。%SPEECH_OFF%他在自认为非常正确的结论中点了点头。%SPEECH_ON%没错，甚至可能没有那么远。 我听说过这么一个故事，在遥远的国度里甚至有个弓箭手用弓箭击中了太阳。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_05.png[/img]在休息的时候，伙计们开启了一个关于太阳有多远的话题。%otherbrother% 抬头看着，咬紧牙关、呲牙咧嘴地，在眼睛快被晃瞎之前完成了测量。 最后，他低下头来。%SPEECH_ON%我敢打赌，它离我们大概十到十五英里远。%SPEECH_OFF%他在自认为非常正确的结论中点了点头。%SPEECH_ON%没错，甚至可能没有那么远。 我听说过这么一个故事，在遥远的国度里甚至有个弓箭手用弓箭击中了太阳。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Options = [],
@@ -80,13 +80,13 @@ this.how_far_is_the_sun_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Historian",
-			Text = "[img]gfx/ui/events/event_05.png[/img]%historian% 历史学家开始加入这个话题。%SPEECH_ON%我对那个用弓射击的说法的真实性表示质疑。 我曾读过一个更加真实的故事：在东方的大山中，有一群人用大型望远镜观测夜空。 他们认为太阳离我们非常远。 甚至至少有一万英里远。 他们还认为，群星是其他的太阳，而非已故英雄们的灵魂。%SPEECH_OFF%%otherbrother% 站了起来。%SPEECH_ON%嘴上有点把门的，傻子，别说咱祖宗的坏话。%SPEECH_OFF%历史学家点了点头。%SPEECH_ON%当然这只是一个观点。%SPEECH_OFF%狗屁，你这什么“聪明的” %historian% 就是一坨狗屎。其他兄弟开始嘲笑历史学家这个愚蠢的观点。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]%historian% 历史学家开始加入这个话题。%SPEECH_ON%我对那个用弓射击的说法的真实性表示质疑。 我曾读过一个更加真实的故事：在东方的大山中，有一群人用大型望远镜观测夜空。 他们认为太阳离我们非常远。 甚至至少有一万英里远。 他们还认为，群星是其他的太阳，而非已故英雄们的灵魂。%SPEECH_OFF%%otherbrother% 站了起来。%SPEECH_ON%嘴上有点把门的，傻子，别说咱祖宗的坏话。%SPEECH_OFF%历史学家点了点头。%SPEECH_ON%当然这只是一个观点。%SPEECH_OFF%简直是胡说八道。像 %historian% 这样的“聪明人”居然会说出这么蠢的话。其他兄弟开始嘲笑历史学家这个愚蠢的观点。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "他真是个笑柄。",
+					Text = "他可真是个活宝。",
 					function getResult( _event )
 					{
 						return 0;
@@ -108,7 +108,7 @@ this.how_far_is_the_sun_event <- this.inherit("scripts/events/event", {
 
 					if (this.Math.rand(1, 100) <= 33)
 					{
-						bro.improveMood(0.5, "被招待于" + _event.m.Historian.getName() + "的关于太阳的\"愚蠢想法\"");
+						bro.improveMood(0.5, "逗乐他的是" + _event.m.Historian.getName() + "关于太阳的荒唐想法");
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{
@@ -125,7 +125,7 @@ this.how_far_is_the_sun_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Monk",
-			Text = "[img]gfx/ui/events/event_05.png[/img]%monk% 僧侣开始加入这个话题。%SPEECH_ON%太阳既不远也不近。 它是诸神之眼，是照向我们的诸神之镜。%SPEECH_OFF%%otherbrother% 点了点头，然后好奇地问道，那月亮呢。 僧侣自信地笑着。%SPEECH_ON%你认为诸神整天都照耀着我们？ 他们当然要调低一点亮度，给我们这些凡人一个美好的夜晚来睡觉。%SPEECH_OFF%你点头。这些古老的神明一直在照顾着我们。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]%monk% 僧侣开始加入这个话题。%SPEECH_ON%太阳既不远也不近。 它是诸神之眼，诸神便是透过它守望着我们。%SPEECH_OFF%%otherbrother% 点了点头，然后好奇地问道，那月亮呢。 僧侣自信地笑着。%SPEECH_ON%你认为诸神整天都照耀着我们？ 他们当然要调低一点亮度，给我们这些凡人一个美好的夜晚来睡觉。%SPEECH_OFF%你点头。旧神一直在照顾着我们。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -153,7 +153,7 @@ this.how_far_is_the_sun_event <- this.inherit("scripts/events/event", {
 
 					if (this.Math.rand(1, 100) <= 33)
 					{
-						bro.improveMood(0.5, "受到鼓舞于" + _event.m.Monk.getName() + "的布道");
+						bro.improveMood(0.5, "鼓舞他的是" + _event.m.Monk.getName() + "的布道");
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{
@@ -170,7 +170,7 @@ this.how_far_is_the_sun_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Cultist",
-			Text = "[img]gfx/ui/events/event_05.png[/img]%cultist% 邪教徒站了起来，看着太阳。 在他注视着太阳的时候，一片阴影渐渐浮现在他的脸上，就好像有什么东西帮他遮住了阳光。 突然，他举起双手，开始在手上绘制一些宗教图案。 你敢发誓他脸上的阴影开始动了起来，就像他绘制的印记，一种移动的纹身。 当他结束之后，他坐了下来。%SPEECH_ON%太阳正在死亡。%SPEECH_OFF%伙计们很担心，一个人插嘴道。%SPEECH_ON%正在死亡？这话怎么说？%SPEECH_OFF%%cultist% 盯着他。%SPEECH_ON%达库尔的意志一切终将消亡。%SPEECH_OFF%一个人问这个所谓的“达库尔”是否也会死。邪教徒点头。%SPEECH_ON%当万物消亡之后，达库尔便会陷入沉睡。 一个残酷的神将逝去。 达库尔的恩赐在于他将最后一个离去，这也是我们赞美他的地方。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_05.png[/img]%cultist% 邪教徒站了起来，看着太阳。 在他注视着太阳的时候，一片阴影渐渐浮现在他的脸上，就好像有什么东西帮他遮住了阳光。 突然，他举起一只手，在空中比画起仪式的符号。 你敢发誓他脸上的阴影开始动了起来，就像他绘制的印记，一种移动的纹身。 当他结束之后，他坐了下来。%SPEECH_ON%太阳正在死亡。%SPEECH_OFF%伙计们很担心，一个人插嘴道。%SPEECH_ON%正在死亡？这话怎么说？%SPEECH_OFF%%cultist% 盯着他。%SPEECH_ON%达库尔的意愿是让万物皆得一死。%SPEECH_OFF%一个人问这个所谓的“达库尔”是否也会死。邪教徒点头。%SPEECH_ON%当万物消亡之后，达库尔终于可以安息了。换作更残酷的神，早就离去了。 达库尔的恩赐在于他将最后一个离去，这也是我们赞美他的地方。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -206,7 +206,7 @@ this.how_far_is_the_sun_event <- this.inherit("scripts/events/event", {
 					}
 					else if (bro.getBackground().getID() == "background.cultist")
 					{
-						bro.improveMood(0.5, "喜爱的" + _event.m.Cultist.getName() + "的关于垂死的太阳的演讲");
+						bro.improveMood(0.5, "很喜欢" + _event.m.Cultist.getName() + "关于太阳濒死的演讲");
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{
@@ -219,7 +219,7 @@ this.how_far_is_the_sun_event <- this.inherit("scripts/events/event", {
 					}
 					else if (bro.getEthnicity() == 1)
 					{
-						bro.worsenMood(1.0, "对异端言论感到愤怒来自 " + _event.m.Cultist.getName());
+						bro.worsenMood(1.0, "发表异端言论惹他发怒的是" + _event.m.Cultist.getName());
 
 						if (bro.getMoodState() < this.Const.MoodState.Neutral)
 						{
@@ -249,7 +249,7 @@ this.how_far_is_the_sun_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Archer",
-			Text = "[img]gfx/ui/events/event_05.png[/img]%archer% 拿出他的弓和一对箭，开始了尝试。 舔了舔手指，他举起手来。%SPEECH_ON%现在的风向正好适合来一箭。%SPEECH_OFF%弓箭手搭上一只箭，拉紧弓弦，然后瞄准。 炙热的阳光顿时让他感觉非常刺眼。%SPEECH_ON%妈的，我看不见了。%SPEECH_OFF%黑斑开始覆盖他的视线，他的瞄准变得摇摆不定。 弓箭丢失了它的目标，向着远离太阳的方向飞去。非常远。 他看向自己的同伴，眼中一片模糊，不得不在视力恢复之前伸出手来保持平衡。%SPEECH_ON%我击中它了吗？%SPEECH_OFF%%otherbrother% 停止了偷笑。%SPEECH_ON%正中靶心！%SPEECH_OFF%伙计们开始大笑起来。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]%archer% 拿出他的弓和两支箭，开始了尝试。 舔了舔手指，他举起手来。%SPEECH_ON%现在的风向正好适合来一箭。%SPEECH_OFF%弓箭手搭上一支箭，拉紧弓弦，然后瞄准。 炙热的阳光顿时让他感觉非常刺眼。%SPEECH_ON%妈的，我看不见了。%SPEECH_OFF%黑斑开始覆盖他的视线，他的瞄准变得摇摆不定。 箭离弦飞出，远远偏离了太阳。偏得可真够远的。 他看向自己的同伴，眼中一片模糊，不得不在视力恢复之前伸出手来保持平衡。%SPEECH_ON%我击中它了吗？%SPEECH_OFF%%otherbrother% 强忍着笑。%SPEECH_ON%正中靶心！%SPEECH_OFF%伙计们开始大笑起来。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -272,7 +272,7 @@ this.how_far_is_the_sun_event <- this.inherit("scripts/events/event", {
 				{
 					if (this.Math.rand(1, 100) <= 33)
 					{
-						bro.improveMood(0.5, "被招待于" + _event.m.Archer.getName() + "的尝试射击太阳。");
+						bro.improveMood(0.5, "逗乐他的是" + _event.m.Archer.getName() + "试着射太阳的举动");
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{

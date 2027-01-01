@@ -5,7 +5,7 @@ this.goblin_overseer_potion_item <- this.inherit("scripts/items/misc/anatomist/a
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.goblin_overseer_potion";
 		this.m.Name = "死神之眼药剂";
-		this.m.Description = "一个既可怕又恼人的事实是，长期以来，绝大多数人都认为那些统治阶级的地精那诡异的射术根本就不是人类能学得会的。然而，有了这种神奇的药剂，一位知觉敏锐的战士就可以利用一部分地精督军的伪装技巧，代价只不过是变丑一点儿！";
+		this.m.Description = "上层地精的射术高得邪门，既让人胆寒又让人恼火。长久以来，人们都觉得凡是有点自尊心的普通人就学不来这一手。可有了这种神奇的药剂，有眼光的战士也能掌握几分这样的天赋，代价不过是相貌稍受影响！";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_13.png";
 		this.m.Value = 0;

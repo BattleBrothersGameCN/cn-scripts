@@ -5,7 +5,7 @@ this.scrap_metal_armor <- this.inherit("scripts/items/armor/armor", {
 		this.armor.create();
 		this.m.ID = "armor.body.scrap_metal_armor";
 		this.m.Name = "废金属甲";
-		this.m.Description = "这件护甲由固定在结实皮外套上的回收金属件拼接而成。";
+		this.m.Description = "这件护甲由固定在粗制皮外套上的回收金属件拼接而成。";
 		this.m.SlotType = this.Const.ItemSlot.Body;
 		this.m.IsDroppedAsLoot = true;
 		this.m.ShowOnCharacter = true;

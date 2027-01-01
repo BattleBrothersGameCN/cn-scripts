@@ -57,7 +57,7 @@ this.cursed_crystal_skull <- this.inherit("scripts/items/accessory/accessory", {
 			id = 15,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "将所有近战对手的决心减少[color=" + this.Const.UI.Color.NegativeValue + "]-10[/color]"
+			text = "与佩戴者近战缠斗的所有敌人的决心 [color=" + this.Const.UI.Color.NegativeValue + "]-10[/color]"
 		});
 		result.push({
 			id = 11,

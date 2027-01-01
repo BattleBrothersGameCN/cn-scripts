@@ -5,7 +5,7 @@ this.geist_potion_item <- this.inherit("scripts/items/misc/anatomist/anatomist_p
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.geist_potion";
 		this.m.Name = "不死人药剂";
-		this.m.Description = "这种药剂是由一个“被杀”的灵魂仅存的一点残留所合成的，它会改变任何服用它的人的身体，使其呈现出幽灵般的面貌。这些战士所用的武器肯定会获得像那些幽灵一样穿透装甲的部分能力！幻听是服用该药物的预期副作用，可能会在一段时间后停止。可能，大概吧。";
+		this.m.Description = "这种药剂是由一只被“杀死”的幽灵残存的少许灵质合成的，它会改变任何服用它的人的身体，使其呈现出幽灵般的面貌。这些战士所用的武器肯定会获得像那些幽灵一样穿透装甲的部分能力！幻听是服用该药物的预期副作用，可能会在一段时间后停止。可能，大概吧。";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_24.png";
 		this.m.Value = 0;

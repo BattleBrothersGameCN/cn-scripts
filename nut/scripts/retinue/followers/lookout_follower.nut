@@ -5,7 +5,7 @@ this.lookout_follower <- this.inherit("scripts/retinue/follower", {
 		this.follower.create();
 		this.m.ID = "follower.lookout";
 		this.m.Name = "哨兵";
-		this.m.Description = "无论回避危险还是发现胜地，一名行动迅速目光敏锐的哨兵都可谓是战团的无价之宝。";
+		this.m.Description = "派个腿脚利索、眼神锐利的哨兵走在战团前头大有好处。旁人还没发现战团，他就能先一步发现险情和有价值的地点。";
 		this.m.Image = "ui/campfire/lookout_01";
 		this.m.Cost = 2500;
 		this.m.Effects = [

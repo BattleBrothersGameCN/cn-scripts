@@ -14,7 +14,7 @@ this.dismiss_injured_event <- this.inherit("scripts/events/event", {
 		this.m.IsSpecial = true;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_64.png[/img]%dismissed%的伤势实在太重了：那个人没有死，但是在你看来，他还是死了的好，因为他已经不适合战斗了。 你让他走了。 虽然这可能是一个拯救这个佣兵生命的举动，但战团的其他人不这么认为。 他们看到的是，你只因受了一次伤，就能够把一个人解雇掉。 现在她们担心，如果他们受伤了，你也会对他们做同样的事情，就像自私的人骑着瘸腿的马一样。",
+			Text = "[img]gfx/ui/events/event_64.png[/img]%dismissed%的伤势实在太重了：他没死，但在你看来，既然不能再上阵，也就跟死了没什么两样。 你让他走了。 你或许是出于好意，想保住这名佣兵的性命，但战团的其他人不这么认为。 在他们看来，一个人只要受一次伤，你就能把他扫地出门。现在他们担心，如果他们受伤了，你也会对他们做同样的事情，就像自私的主人丢弃瘸马一样。",
 			Image = "",
 			List = [],
 			Characters = [],

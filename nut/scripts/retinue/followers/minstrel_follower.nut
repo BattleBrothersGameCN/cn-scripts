@@ -5,7 +5,7 @@ this.minstrel_follower <- this.inherit("scripts/retinue/follower", {
 		this.follower.create();
 		this.m.ID = "follower.minstrel";
 		this.m.Name = "吟游诗人";
-		this.m.Description = "好的歌曲和故事在塑造战团声誉的过程中扮演着重要角色。而吟游诗人正是这方面的行家，他能帮你把事迹传到所有人的耳朵里 —— 管它们愿不愿意呢。";
+		this.m.Description = "好的歌曲和故事在塑造战团声誉的过程中扮演着重要角色。而吟游诗人正是这方面的行家，他能把你的事迹讲给所有人听，管他们愿不愿意听呢。";
 		this.m.Image = "ui/campfire/minstrel_01";
 		this.m.Cost = 2000;
 		this.m.Effects = [

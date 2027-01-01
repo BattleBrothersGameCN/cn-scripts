@@ -11,7 +11,7 @@ this.wild_dog_sounds_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 90.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_33.png[/img]{营地里 %randombrother% 停下了手里的活并仔细聆听着什么。%SPEECH_ON%都听到那东西了吗？%SPEECH_OFF%是的。野狗在歇斯底里的狂吠。 你耸耸肩说没什么，但接下来那叫声变成了咆哮声你能感觉出这是只有战斗才能发出歇斯底里般的声音。 咆哮声逐渐变成了呜咽声。 一定有什么东西输了这场战斗。%randombrother% 转向你。%SPEECH_ON%声音听起来很近，我们应该检查一下吗？ 我可不想在这儿睡觉。%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_33.png[/img]{营地里 %randombrother% 停下磨刀的动作，抬起头来。%SPEECH_ON%都听到那东西了吗？%SPEECH_OFF%你确实听到了。野狗正尖声吠叫嚎叫。 你耸耸肩说没什么，可紧接着一声惨叫，犬吠变成了咆哮，你清清楚楚地听见野兽搏斗的动静。 咆哮声逐渐变成了呜咽声。 一定有什么东西输了这场战斗。%randombrother% 转向你。%SPEECH_ON%声音听起来很近，我们应该检查一下吗？ 那东西就在附近，我可不想这么睡下。%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -67,13 +67,13 @@ this.wild_dog_sounds_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_33.png[/img]{你告诉战团不要去理会这些声音。 这是个艰巨的任务，因为野狗的叫声越来越大，就这样直到它们停下来为止。 你的人神情呆滞，好像随便弄点声音出来就能让人感到该死的恐怖。 最后什么也没发生，但有几个人整夜难以入睡。}",
+			Text = "[img]gfx/ui/events/event_33.png[/img]{你告诉战团不要去理会这些声音。 这是个艰巨的任务，因为野狗的叫声越来越大，却又突然戛然而止。队员们一动不动，仿佛发出丁点声音就会把外面那个可怕的东西招来。 最后什么也没发生，但有几个人整夜难以入睡。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "加强警备，白痴们。",
+					Text = "拿出点胆量来，你们这群蠢货。",
 					function getResult( _event )
 					{
 						return 0;
@@ -114,7 +114,7 @@ this.wild_dog_sounds_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_33.png[/img]{你告诉大伙如果这声音让他们感到担忧，就把耳朵堵上。 大伙随即用蜡球堵上耳朵来应对野狗的狂吠声越来越大。 最终，他们又恢复到了往常傻不拉几的样子。 你也想缓解下，就拿了个蜡球堵上了一只耳朵，还没来得及堵另一只耳朵的时候仓库那边传来了巨大的碰撞声紧接着仓库帐篷坍塌了冒出大量的烟雾。 你清空了耳朵并且快速指挥着雇佣兵们分散开来。}",
+			Text = "[img]gfx/ui/events/event_33.png[/img]{你告诉大伙如果这声音让他们感到担忧，就把耳朵堵上。 野狗的狂吠声愈来愈响，大伙就地取材用蜡堵上耳朵。到头来，这群什么都听不见的佣兵走起路来像一具具僵硬的机关人偶。 你也想缓解下，就拿了个蜡球堵上了一只耳朵，还没来得及堵另一只耳朵的时候，只听一声巨响，物资四处飞散，一顶帐篷鼓了起来，随即轰然倒塌。你掏出耳里的蜡球，冲着散落在营地各处的佣兵们大声发号施令。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -142,13 +142,13 @@ this.wild_dog_sounds_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_14.png[/img]{加强警备似乎不会缓解这些人的情绪。%hunter% 决定去探明一下声音的问题，因为他觉得那不过是野狗为了争夺族群里的狗王才发出的声音。 你同意了，他冒险独自一人走进黑暗。 他一走进去那些狗就停止了叫声，紧接着你听到了类似低吼的声音从更高的地方传来。 整个营地甚至动都不敢动，一片死寂。\n\n 一个小时后他走进营地了，但没人听到他回来的动静。 他用泥巴和树叶把自己伪装起来。 帽子里插着树枝，看起来就像树林修女院院长。 大伙压低声音问他看到了什么。他耸耸肩。%SPEECH_ON%额。我看到了十几只死狗。 一些被撕碎了。一些在几个巨大的脚印坑里找到了，它们被踩死了，你懂的。 我还看见一些东西在树梢的阴影里移动，往另一个方向去了，我没跟着。 我发现有一只鹿撞在树上死了。 我想，管我看见的是什么我的心都害怕地发抖。 我已经竭尽所能。%SPEECH_OFF%他转过身来，掏出一吊子肉上面沾着树叶。%SPEECH_ON%有人饿了吗？%SPEECH_OFF%} ",
+			Text = "[img]gfx/ui/events/event_14.png[/img]{看来光叫大伙拿出胆量并不能让他们安心。%hunter% 决定去探明一下声音的问题，因为他觉得那不过是野狗为了争夺族群里的狗王才发出的声音。 你同意了，他冒险独自一人走进黑暗。 他一走进去那些狗就停止了叫声，紧接着你听到了类似低吼的声音从更高的地方传来。 整个营地甚至动都不敢动，一片死寂。\n\n 一个小时后他走进营地了，但没人听到他回来的动静。 他用泥巴和树叶把自己伪装起来。 帽子里插着树枝，看起来就像树林修女院院长。 大伙压低声音问他看到了什么。他耸耸肩。%SPEECH_ON%额。我看到了十几只死狗。 一些被撕碎了。一些在几个巨大的脚印坑里找到了，它们被踩死了，你懂的。 我还看见一些东西在树梢的阴影里移动，往另一个方向去了，我没跟着。 我发现一只鹿靠着树站着，已经死了。大概是看见了什么，吓得心脏都停了。我把能割的肉都割了下来。%SPEECH_OFF%他转身甩出一架子肉，肉都串在木条和树叶搭成的架子上。%SPEECH_ON%有人饿了吗？%SPEECH_OFF%} ",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "我觉得这是一趟地狱之旅。",
+					Text = "看来收获还真不小。",
 					function getResult( _event )
 					{
 						return 0;
@@ -189,7 +189,7 @@ this.wild_dog_sounds_event <- this.inherit("scripts/events/event", {
 
 					if (this.Math.rand(1, 100) <= 15)
 					{
-						bro.worsenMood(0.5, "担心外面有大事");
+						bro.worsenMood(0.5, "担心外面潜伏着什么庞然大物");
 					}
 				}
 			}
@@ -197,7 +197,7 @@ this.wild_dog_sounds_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_33.png[/img]{恐惧笼罩着营地，但是你把 %wildman% 叫到身边。 野人哼的一声揉揉鼻子，你的做法让他摸不着头脑。 他挑了挑眉毛看着你，你手舞足蹈的比划表明想让他去找到噪音。 你掏空心思表明清楚后，这家伙才嘟囔着跑进了树林。\n\n 你发誓他离你已经有一百多米远，但你还是能听到他在灌木丛中发出奔驰的声音，发出这世上最该死的噪音。 野狗停止了吠叫，但接着那地方传来了一声大的咆哮和狗的一小声惨叫。 你的人佛口蛇心的讨论着，你能感到大地在颤动。 之后颤动减弱了和叫声一起直到消失。 你开始担心起来，这时候野人回来了。 他做在营火旁打了个哈欠，一翻身就睡着了。 好像他就没出去过一样。}",
+			Text = "[img]gfx/ui/events/event_33.png[/img]{恐惧笼罩着营地，但是你把 %wildman% 叫到身边。 野人哼的一声揉揉鼻子，好像你耽搁了他那不知打算怎么打发的宝贵时间。 他挑了挑眉毛看着你，你使出浑身解数打手势，示意他去找声音的源头。没等你再怎么催促，他就哼了一声，跑进树林。\n\n 你发誓他离你已经有一百多米远，但你还是能听到他在灌木丛中发出奔驰的声音，发出这世上最该死的噪音。 野狗停止了吠叫，取而代之的是一声响亮的低吼和几声较小的怪叫。两种声音此起彼伏，你感觉脚下的大地都在震颤。震动渐渐消退，尖叫声也彻底停了。 你开始担心起来，这时候野人回来了。 他坐在营火旁打了个哈欠，一翻身就睡着了。 好像他就没出去过一样。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -214,7 +214,7 @@ this.wild_dog_sounds_event <- this.inherit("scripts/events/event", {
 			function start( _event )
 			{
 				this.Characters.push(_event.m.Wildman.getImagePath());
-				_event.m.Wildman.improveMood(1.0, "睡个好觉");
+				_event.m.Wildman.improveMood(1.0, "睡了个好觉");
 
 				if (_event.m.Wildman.getMoodState() >= this.Const.MoodState.Neutral)
 				{
@@ -229,7 +229,7 @@ this.wild_dog_sounds_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "F",
-			Text = "[img]gfx/ui/events/event_33.png[/img]{你环顾了一下战团。 一个年轻的 %recruit% 向后看。 他低下头避开你的眼神，好像他和自己内心争斗了一番，然后赶紧站起来。%SPEECH_ON%不用说了，队长。 我会找出这骚乱是什么的。%SPEECH_OFF%他收拾好，站在营火的光亮边缘，漆黑的森林在那头正望着他。 他再次低下头，拳头握了又松。%SPEECH_ON%好吧。好吧。%SPEECH_OFF%他抬头看看。%SPEECH_ON%就这么做吧。%SPEECH_OFF%他去了后你就再没见过这个人。}",
+			Text = "[img]gfx/ui/events/event_33.png[/img]{你环顾了一下战团。 年轻的%recruit%也看向你。 他低下头避开你的眼神，好像他和自己内心争斗了一番，然后赶紧站起来。%SPEECH_ON%不用说了，队长。 我会找出这骚乱是什么的。%SPEECH_OFF%他收拾好，站在营火的光亮边缘，漆黑的森林在那头正望着他。 他再次低下头，拳头握了又松。%SPEECH_ON%好吧。好吧。%SPEECH_OFF%他抬头看看。%SPEECH_ON%就这么做吧。%SPEECH_OFF%他去了后你就再没见过这个人。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -270,7 +270,7 @@ this.wild_dog_sounds_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "G",
-			Text = "[img]gfx/ui/events/event_33.png[/img]{你环顾了一下战团。 一个年轻的 %recruit% 向后看。 他低下头避开你的眼神，好像他和自己内心争斗了一番，然后赶紧站起来。%SPEECH_ON%不用说了，队长。 我会找出这骚乱是什么的。%SPEECH_OFF%他收拾好，站在营火的光亮边缘，漆黑的森林在那头正望着他。 他再次低下头，拳头握了又松。 他愤愤地迈步向前随即消失在阴影里。 过了段时间。他最终回来了。 他的衣服破烂不堪。 武器也不见了。 他唾沫横飞的讲了一个又一个故事。 什么魔戒，火山，巨鹰，满嘴疯言疯语。 不管他看到了什么，这家伙需要好好睡一觉了。 自从可怕的声音停下来后，他真得睡个好觉。}",
+			Text = "[img]gfx/ui/events/event_33.png[/img]{你环顾了一下战团。 年轻的%recruit%也看向你。 他低下头避开你的眼神，好像他和自己内心争斗了一番，然后赶紧站起来。%SPEECH_ON%不用说了，队长。 我会找出这骚乱是什么的。%SPEECH_OFF%他收拾好，站在营火的光亮边缘，漆黑的森林在那头正望着他。 他再次低下头，拳头握了又松。 他愤愤地迈步向前随即消失在阴影里。 几小时后，他终于回来了。 他的衣服破烂不堪。 武器也不见了。 他唾沫横飞地讲了一个又一个故事。 什么魔戒，火山，巨鹰，满嘴疯言疯语。 不管他看到了什么，这家伙需要好好睡一觉了。 好在可怕的响动都停了，这下他总算能睡个好觉了。}",
 			Image = "",
 			List = [],
 			Characters = [],

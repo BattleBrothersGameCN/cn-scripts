@@ -28,7 +28,7 @@ this.ailing_recovers_event <- this.inherit("scripts/events/event", {
 			{
 				this.Characters.push(_event.m.Ailing.getImagePath());
 				this.Characters.push(_event.m.Healer.getImagePath());
-				_event.m.Ailing.improveMood(1.5, "感觉他在很长一段时间内做得最好");
+				_event.m.Ailing.improveMood(1.5, "好久没觉得身体这么舒坦了");
 
 				if (_event.m.Ailing.getMoodState() >= this.Const.MoodState.Neutral)
 				{

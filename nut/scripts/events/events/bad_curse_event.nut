@@ -12,13 +12,13 @@ this.bad_curse_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 50.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_05.png[/img]%superstitious% 走进你的帐篷手里拿着帽子。 帽子的边缘在他的手指间一圈又一圈地转着，好像他在拔帽子的羽毛。 即使你一个字也没说，那个男人还是狂怒地点头，他的眼睛扫视四周，好像在寻找要说的话。\n\n你放下羽毛笔，问是什么问题。 他舔了舔嘴唇，又点头，开始解释他的困境。 他说得很快，是当地的一个女巫诅咒他，说他是性无能，大概意思就是这样。\n\n你摇着头，问那女巫想要什么，%superstitious% 说 %payment% 克朗，以免自己一辈子都受到诅咒。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]%superstitious% 走进你的帐篷手里拿着帽子。 帽子的边缘在他的手指间一圈又一圈地转着，好像他在拔帽子的羽毛。 即使你一个字也没说，那个男人还是一个劲地点头，他的眼睛扫视四周，好像在寻找要说的话。\n\n你放下羽毛笔，问是什么问题。 他舔了舔嘴唇，又点头，开始解释他的困境。 他说得很快，大意是当地有个女巫下了咒，害他在床上不行了。\n\n你摇着头，问那女巫想要什么，%superstitious% 说 %payment% 克朗，以免自己一辈子都受到诅咒。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "如果必须要如此…那就去做吧。 这是那些数目的克朗。",
+					Text = "如果非得这么做……那就去办吧。克朗给你。",
 					function getResult( _event )
 					{
 						return "B";
@@ -66,7 +66,7 @@ this.bad_curse_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_05.png[/img]你用拇指和手指夹住自己的眼皮，你想知道这是不是你想要的生活。 杀人很容易，但是这个事？无所谓吧。 你把手举起来，从椅子上站起来，拿起一个装着克朗的袋子。 那个迷信的人用脚尖蹒跚着站起来。%SPEECH_ON%请把它数出来！ 一定不要少克朗了！%SPEECH_OFF%你不情愿地把袋子放在桌子上，开始数钱。 一旦有了合适的数目，你就把钱放到钱包里，然后把它扔给 %superstitious%。他鞠躬，感谢你和你的仁慈。 你挥手示意他赶快离开你的帐篷。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]你闭上眼睛，捏着眉心，心想自己也许不适合过这种日子。 杀人很容易，但是这个事？无所谓吧。 你把手举起来，从椅子上站起来，拿起一个装着克朗的袋子。 那个迷信的人用脚尖蹒跚着站起来。%SPEECH_ON%请把它数出来！ 一枚克朗都不能少！%SPEECH_OFF%你不情愿地把袋子放在桌子上，开始数钱。 数够了钱，你就把钱放到钱包里，然后把它扔给 %superstitious%。他鞠躬，感谢你和你的仁慈。 你挥手示意他赶快离开你的帐篷。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -83,7 +83,7 @@ this.bad_curse_event <- this.inherit("scripts/events/event", {
 			function start( _event )
 			{
 				this.Characters.push(_event.m.Cursed.getImagePath());
-				_event.m.Cursed.improveMood(3.0, "被诅咒治愈");
+				_event.m.Cursed.improveMood(3.0, "解除了诅咒");
 				this.List.push({
 					id = 10,
 					icon = this.Const.MoodStateIcon[_event.m.Cursed.getMoodState()],
@@ -100,7 +100,7 @@ this.bad_curse_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_05.png[/img]你很快用一些坏消息把一脸可怜相的 %superstitious% 弄糊涂了：你没有给任何一个女巫任何东西。%SPEECH_ON%这是一些奇怪女人在森林里的玩笑，不能作为一场生意的依据。 你所听到的是一个婊子企图骗你呢，雇佣兵。 你不能听这种废话，尤其是一个婊子的废话，因为婊子的废话就是为了某个人的硬币。%SPEECH_OFF%这些话对 %superstitious% 毫无用处，因为他很快就逃出了帐篷，也许是去找另一个可以借给他钱的雇佣兵。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]你带来的坏消息让 %superstitious% 的脸色更难看了：你一个子儿也不会付给什么女巫。%SPEECH_ON%林子里的怪女人胡说八道几句，哪就值得掏钱了。 你所听到的是一个婊子企图骗你呢，雇佣兵。 你不能听这种废话，尤其是一个婊子的废话，因为婊子的废话就是为了骗你的钱。%SPEECH_OFF%这些话对 %superstitious% 毫无用处，因为他很快就逃出了帐篷，也许是去找另一个可以借给他钱的雇佣兵。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -126,7 +126,7 @@ this.bad_curse_event <- this.inherit("scripts/events/event", {
 						text = _event.m.Cursed.getName() + "害怕了"
 					}
 				];
-				_event.m.Cursed.worsenMood(2.0, "为你感到失望");
+				_event.m.Cursed.worsenMood(2.0, "对你感到失望");
 				this.List.push({
 					id = 10,
 					icon = this.Const.MoodStateIcon[_event.m.Cursed.getMoodState()],
@@ -137,7 +137,7 @@ this.bad_curse_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_05.png[/img]想到 %monk% 这个僧侣可能会帮上忙，你马上去找这个圣徒。\n\n他说他确实能帮上忙，因为古老的神明们总是与魔鬼和其他邪恶的巫师战斗。 在他开始长篇大论这个古老神明或另一个之前，你溜走了把他留给 %superstitious%。有几分钟的实践，你的帐篷里宁静又祥和。 但是你知道这不会持续太久，因为你就像一个人在岩石下呼吸，等待着刻着他名字的滚落的石头。\n\n 然而，%superstitious% 没有回来。 又过了几分钟，你才意识到他还没有来捣乱。 事实上，他的缺席让你感到不安，仿佛沉默本身也可能是一种长篇大论。 你离开帐篷，发现僧侣和所谓的被诅咒的家伙正在进行宗教谈话。 微笑着，你回到了你的帐篷。 如果有一件事是圣徒们所擅长的话，那就是营造一种宁静的氛围。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]想到 %monk% 这个僧侣可能会帮上忙，你马上去找这个圣徒。\n\n他说他确实能帮上忙，因为旧神向来与巫术和其他邪法作战。 趁他还没拉开架势大谈哪位旧神，你赶紧溜走，打发 %superstitious% 去找他。有几分钟的时间，你的帐篷里宁静又祥和。 但是你知道这不会持续太久，因为你就像站在山崩下方的人，等着那块刻有自己名字的石头滚下来。\n\n 然而，%superstitious% 没有回来。 又过了几分钟，你才意识到他还没有来捣乱。 事实上，他的缺席让你感到不安，仿佛沉默本身也可能是一种长篇大论。 你离开帐篷，发现僧侣和所谓的被诅咒的家伙正在进行宗教谈话。 微笑着，你回到了你的帐篷。 如果有一件事是圣徒们所擅长的话，那就是营造一种宁静的氛围。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -184,7 +184,7 @@ this.bad_curse_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_05.png[/img]你打着响指，突然想起 %sorcerer%，这个所谓的巫师。 你不想再多花一分钟来参与这件荒谬的事情，就向巫师提及 %superstitious%。 他很快就离开了，但不幸的是几分钟后他又回来了，解释说 %sorcerer% 已经帮他解除了诅咒。%SPEECH_ON%我力所能及的做了…%SPEECH_OFF%你举起手，让他的故事就此打住。 他问你想不想听剩下的部分，你坚决地拒绝了。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]你打着响指，突然想起 %sorcerer%，这个所谓的巫师。 你不想再多花一分钟来参与这件荒谬的事情，就叫 %superstitious% 去找巫师。 他很快就离开了，但不幸的是几分钟后他又回来了，解释说 %sorcerer% 已经帮他解除了诅咒。%SPEECH_ON%我只要……%SPEECH_OFF%你举起手，让他的故事就此打住。 他问你想不想听剩下的部分，你坚决地拒绝了。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -202,7 +202,7 @@ this.bad_curse_event <- this.inherit("scripts/events/event", {
 			{
 				this.Characters.push(_event.m.Cursed.getImagePath());
 				this.Characters.push(_event.m.Sorcerer.getImagePath());
-				_event.m.Cursed.improveMood(3.0, "被诅咒治愈");
+				_event.m.Cursed.improveMood(3.0, "解除了诅咒");
 				this.List.push({
 					id = 10,
 					icon = this.Const.MoodStateIcon[_event.m.Cursed.getMoodState()],

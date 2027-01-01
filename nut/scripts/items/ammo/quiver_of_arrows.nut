@@ -5,7 +5,7 @@ this.quiver_of_arrows <- this.inherit("scripts/items/ammo/ammo", {
 		this.ammo.create();
 		this.m.ID = "ammo.arrows";
 		this.m.Name = "弓箭袋";
-		this.m.Description = "一整袋箭支，适用于各式弓。弹药充足时，会在战斗后自动补充。";
+		this.m.Description = "一筒箭矢，使用各式弓时必备。弹药充足时，会在战斗后自动补充。";
 		this.m.Icon = "ammo/quiver_01.png";
 		this.m.IconEmpty = "ammo/quiver_01_empty.png";
 		this.m.SlotType = this.Const.ItemSlot.Ammo;

@@ -5,7 +5,7 @@ this.lorekeeper_potion_item <- this.inherit("scripts/items/misc/anatomist/anatom
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.lorekeeper_potion";
 		this.m.Name = "冥府之门灵药";
-		this.m.Description = "这个小瓶里装着一种强大的镇静剂，它会使人进入即使疼痛也无法打破的深度睡眠。这瓶药剂的实际作用是让受试者长时间处于麻醉状态，以便移植一排肋骨，这些骨骼本身是从“守密人”的一个命匣中抢救出来的。";
+		this.m.Description = "这个小瓶里装着一种强大的镇静剂，它会使人进入即使疼痛也无法打破的深度睡眠。这瓶药剂的实际作用是让受试者长时间处于麻醉状态，以便再移植一排肋骨。这些骨头取自博学者的一个普通护命匣。";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_38.png";
 		this.m.Value = 0;

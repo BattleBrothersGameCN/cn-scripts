@@ -10,7 +10,7 @@ this.childrens_crusade_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 300.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_97.png[/img]在路上，你遇到一小群孩子。 其中最年长的和最强壮的至多十五岁，长着一堆蓬乱的橙色头发，拿着一支长矛当武器。 他率领着一支部队，一支比任何村子或城镇巡逻队都弱小的杂牌军。 当他们在路上与你相遇时，这个小领袖抬头看向你。%SPEECH_ON%让路！我们正在进行正义的行军，不该被阻挡！%SPEECH_OFF%你很好奇，问他们要去哪里。 那孩子回答，好像不相信你不知道似。%SPEECH_ON%好吧，让我告诉你，佣兵。 我们正穿过冰冻的荒地向北行进。 无知的和未开化的部落需要了解古老的神明，要么用语言，要么用剑。%SPEECH_OFF%一支欢快的“战歌”从这支军队中响起。 看来是某种宗教狂热控制了这个流浪的、无害的，因此会自杀的群体。",
+			Text = "[img]gfx/ui/events/event_97.png[/img]在路上，你遇到一小群孩子。 其中最年长的和最强壮的至多十五岁，长着一堆蓬乱的橙色头发，拿着一支长矛当武器。 他率领着一支部队，一支更像是从路边而非哪个村镇拉起来的小队伍。 当他们在路上与你相遇时，这个小领袖抬头看向你。%SPEECH_ON%让路！我们正在进行正义的行军，不该被阻挡！%SPEECH_OFF%你很好奇，问他们要去哪里。 那孩子回答，好像不敢相信你竟然不知道似的。%SPEECH_ON%好吧，让我告诉你，佣兵。 我们正穿过冰冻的荒地向北行进。 无知的和未开化的部落需要了解旧神，要么用语言，要么用剑。%SPEECH_OFF%他举起长矛。队伍里响起一阵叽叽喳喳的“战吼”。 看来是某种宗教狂热控制了这群四处游荡、毫无战斗力的孩子，让他们踏上了送死之路。",
 			Image = "",
 			List = [],
 			Options = [
@@ -28,7 +28,7 @@ this.childrens_crusade_event <- this.inherit("scripts/events/event", {
 				if (_event.m.Monk != null)
 				{
 					this.Options.push({
-						Text = "%monk%, 你是古老神明的代言人。你有什么想说的？",
+						Text = "%monk%，你是旧神的代言人。你有什么想说的？",
 						function getResult( _event )
 						{
 							return "Monk";
@@ -71,7 +71,7 @@ this.childrens_crusade_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_97.png[/img]你告诉孩子们回家和父母团聚。 小领袖笑了，其他人也跟着笑，就像小朋友很容易被他们的大哥哥打动一样。他摇了摇头。%SPEECH_ON%为什么你认为我们已经走了这么远？ 我们的父母知道我们在哪里，他们知道我们在哪里是绝对正确的。 古老的神明需要在这片土地上被知晓！现在，把路让开！%SPEECH_OFF%孩子们向前挤去。 一条小旗帜从你身边飘过，他们的小武器叮当作响，主要是瓶子，弹弓和餐具。\n\n 毫无疑问他们在自取灭亡。 掠夺者和流浪汉会折磨他们，就像老鹰对老鼠那样，奴隶们也不介意让那些表面上是孤儿的孩子们“消失。”他们还面临更大的威胁，北方荒原将为他们提供一个冰冻的棺材，让他们在里面死去。",
+			Text = "[img]gfx/ui/events/event_97.png[/img]你告诉孩子们回家和父母团聚。 小领袖笑了，其他人也跟着笑，就像小朋友很容易被他们的大哥哥打动一样。他摇了摇头。%SPEECH_ON%你以为我们为什么能走到这么远？ 我们的父母知道我们在哪里，也知道我们来这里是对的。要让这片土地上的所有人都知道旧神！现在，把路让开！%SPEECH_OFF%孩子们向前挤去。 一面小旗帜从你身边飘过，他们的小武器叮当作响，主要是瓶子，弹弓和餐具。\n\n 毫无疑问他们在自取灭亡。 掠夺者和流浪汉会像鹰抓旅鼠那样猎捕他们，奴隶贩子也不介意让那些表面上是孤儿的孩子们“消失”。即便躲过这些威胁，北方荒原也会成为埋葬他们的冰棺。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -93,13 +93,13 @@ this.childrens_crusade_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Monk",
-			Text = "[img]gfx/ui/events/event_97.png[/img]%monk% 僧侣走上前，把孩子们拉到一起。 他们立即尊重这个人，因为他在某种程度上代表了他们希望发扬的事业。 他屈膝。%SPEECH_ON%是古老神明让你出来做这件事的吗？%SPEECH_OFF%小领袖点头。%SPEECH_ON%他们在我睡觉时对我说话。%SPEECH_OFF%僧侣也点了点头，摩挲着下巴沉思着。 他拍了拍男孩的头。%SPEECH_ON%古老的神明对我说话而我是他们的代言人。 解读他们的信息需要多年的研究，让我告诉你！ 你确定那就是你，小家伙，注定要担起这个重担吗？ 也许你是来送信的，不是吗？ 看看我们，我们是勇士。 合适的，战士能够杀死那些轻视和亵渎古老神明的人。 你现在还不能像我们这样，但是你已经拥有强大的话语权和真正领袖的担当。 我相信古老的神明想运用你的魅力，而不是你的肌肉。%SPEECH_OFF%僧侣顽皮地推了一下男孩。 他笑了，意识到僧侣说的是实话。 小领袖告诉他的军队，他们要回家，因为僧侣肯定是对的。 一些队员感到很欣慰，因为这些孩子被从真正的地狱里劝了回来。",
+			Text = "[img]gfx/ui/events/event_97.png[/img]%monk% 僧侣走上前，把孩子们拉到一起。 他们立即尊重这个人，因为他在某种程度上代表了他们希望发扬的事业。 他屈膝。%SPEECH_ON%是旧神让你出来做这件事的吗？%SPEECH_OFF%小领袖点头。%SPEECH_ON%他们在我睡觉时对我说话。%SPEECH_OFF%僧侣也点了点头，摩挲着下巴沉思着。 他拍了拍男孩的头。%SPEECH_ON%旧神对我说话而我是他们的代言人。 解读他们的信息需要多年的研究，让我告诉你！ 你确定那就是你，小家伙，注定要担起这个重担吗？ 也许你是来送信的，不是吗？ 看看我们，我们是勇士。 我们身强力壮，能上阵杀死那些轻视和亵渎旧神的人。 你现在还不能像我们这样，但是你已经拥有强大的话语权和真正领袖的担当。 我相信旧神想运用你的魅力，而不是你的肌肉。%SPEECH_OFF%僧侣顽皮地推了一下男孩。 他笑了，意识到僧侣说的是实话。 小领袖告诉他的军队，他们要回家，因为僧侣肯定是对的。 一些队员感到很欣慰，因为总算劝住了这些一心去送死的孩子。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "一群傻孩子。.",
+					Text = "一群傻孩子。",
 					function getResult( _event )
 					{
 						return 0;
@@ -119,7 +119,7 @@ this.childrens_crusade_event <- this.inherit("scripts/events/event", {
 					icon = "ui/icons/bravery.png",
 					text = _event.m.Monk.getName() + " 获得了 [color=" + this.Const.UI.Color.PositiveEventValue + "]+" + resolve + "[/color] 决心"
 				});
-				_event.m.Monk.improveMood(1.0, "把一些孩子从某种灾难中解救出来");
+				_event.m.Monk.improveMood(1.0, "救下一群险些丧命的孩子");
 
 				if (_event.m.Monk.getMoodState() >= this.Const.MoodState.Neutral)
 				{
@@ -136,7 +136,7 @@ this.childrens_crusade_event <- this.inherit("scripts/events/event", {
 				{
 					if (bro.getID() != _event.m.Monk.getID() && this.Math.rand(1, 100) <= 25)
 					{
-						bro.improveMood(0.5, "很高兴" + _event.m.Monk.getName() + "拯救了孩子们免于灾难");
+						bro.improveMood(0.5, "很高兴" + _event.m.Monk.getName() + "救了那些原本必死无疑的孩子");
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{
@@ -153,7 +153,7 @@ this.childrens_crusade_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Traveller",
-			Text = "[img]gfx/ui/events/event_97.png[/img]%walker% 脱下靴子，向孩子们展示他的脚底板。 他们向后退缩，作呕或捂住嘴巴。 一个小女孩长长的发出“呕”的一声，真正地说明了这一点。 那人晃着脚，露出令人作呕的长满老茧的皮肤。%SPEECH_ON%我在路上花了几年的时间，大部分时间都没有好的鞋可以穿。 我知道外面是什么样子。 我已经看到了危险。 人们趁对方睡着的时候捅刀子。 为了一小口饼干杀人。 陌生人把你当朋友是为了以后出卖你。 这些都算是好的！ 当变得不好的时候，那真是…好吧，那真是糟糕。 你们这些孩子不该来这里。 你会被强奸、谋杀、奴役、折磨、喂狗、被野猪、熊、狼吃掉，所有这些都让你看起来就像在用两条腿吃午餐。 回家吧，你们作够了。%SPEECH_OFF%那群孩子在他们中间窃窃私语。 一个说他要回他妈妈那里去了。 一个小女孩说她根本就不想出来，也从来没有得到过答应给她的东西。 感觉到士气受到了打击，小领袖尝试稳住这些孩子，但是没有用。 人群散开了，谢天谢地，他们开始回家了。 有些队员松了一口气，因为他们不希望看到小家伙们继续他们地狱般的旅程。",
+			Text = "[img]gfx/ui/events/event_97.png[/img]%walker% 脱下靴子，向孩子们展示他的脚底板。 他们向后退缩，作呕或捂住嘴巴。 一个小女孩长长地发出“呕”的一声，真正地说明了这一点。 那人晃着脚，露出令人作呕的长满老茧的皮肤。%SPEECH_ON%我在路上花了几年的时间，大部分时间都没有好的鞋可以穿。 我知道外面是什么样子。 我已经看到了危险。 人们趁对方睡着的时候捅刀子。 为了一小口饼干杀人。 陌生人把你当朋友是为了以后出卖你。 这些都算是好的！ 当变得不好的时候，那真是…好吧，那真是糟糕。 你们这些孩子不该来这里。 你会被强奸、谋杀、奴役、折磨、喂狗、被野猪、熊、狼吃掉，在它们眼里，你们就是长了两条腿的午餐。回家去，你们全都给我回家。%SPEECH_OFF%那群孩子在他们中间窃窃私语。 一个说他要回他妈妈那里去了。 一个小女孩说她根本就不想出来，也从来没有得到过答应给她的东西。 感觉到士气受到了打击，小领袖尝试稳住这些孩子，但是没有用。 人群散开了，谢天谢地，他们开始回家了。 有些队员松了一口气，因为他们不希望看到小家伙们继续他们注定送命的旅程。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -179,7 +179,7 @@ this.childrens_crusade_event <- this.inherit("scripts/events/event", {
 					icon = "ui/icons/bravery.png",
 					text = _event.m.Traveller.getName() + " 获得了 [color=" + this.Const.UI.Color.PositiveEventValue + "]+" + resolve + "[/color] 决心"
 				});
-				_event.m.Traveller.improveMood(1.0, "把一些孩子从某种灾难中解救出来");
+				_event.m.Traveller.improveMood(1.0, "救下一群险些丧命的孩子");
 
 				if (_event.m.Traveller.getMoodState() >= this.Const.MoodState.Neutral)
 				{
@@ -196,7 +196,7 @@ this.childrens_crusade_event <- this.inherit("scripts/events/event", {
 				{
 					if (bro.getID() != _event.m.Traveller.getID() && this.Math.rand(1, 100) <= 25)
 					{
-						bro.improveMood(0.5, "很高兴" + _event.m.Traveller.getName() + "拯救了孩子们免于灾难");
+						bro.improveMood(0.5, "很高兴" + _event.m.Traveller.getName() + "救了那些原本必死无疑的孩子");
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{
@@ -213,7 +213,7 @@ this.childrens_crusade_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_97.png[/img]你不相信你能说服这些孩子，但是如果你爸爸的教育方式可以作为参考的话，你很可能揍他们一顿。 你迅速下了命令，让同伴们袭击孩子们，把他们打倒在地，拿走他们的东西。 小领袖试图用长矛刺向佣兵，却因为自己惹麻烦而被打得鼻青鼻肿。\n\n 这不是最好的解决方法，如果有人看到战团打孩子，那真是太糟糕了，但是这样“结束”他们的十字军远征远比他们在路上再遇麻烦要好。",
+			Text = "[img]gfx/ui/events/event_97.png[/img]你不相信你能说服这些孩子，但是如果你爸爸的教育方式可以作为参考的话，你大概能把他们这股狂热劲儿揍散。 你迅速下了命令，让同伴们袭击孩子们，把他们打倒在地，拿走他们的东西。 小领袖试图用长矛刺向佣兵，结果挨了一拳，当场昏了过去。\n\n 这不是最好的解决方法，如果有人看到战团打孩子，那真是太糟糕了，但是这样“结束”他们的十字军远征远比他们在路上再遇麻烦要好。",
 			Image = "",
 			List = [],
 			Characters = [],

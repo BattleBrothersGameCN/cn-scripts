@@ -352,7 +352,7 @@ this.weapon <- this.inherit("scripts/items/item", {
 				id = 8,
 				type = "text",
 				icon = "ui/icons/fatigue.png",
-				text = "武器技能积累 [color=" + this.Const.UI.Color.PositiveValue + "]" + this.m.FatigueOnSkillUse + "[/color] 更少疲劳值"
+				text = "武器技能积累 [color=" + this.Const.UI.Color.PositiveValue + "]" + this.m.FatigueOnSkillUse + "[/color] 点疲劳值"
 			});
 		}
 

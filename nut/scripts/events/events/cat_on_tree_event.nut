@@ -61,7 +61,7 @@ this.cat_on_tree_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "ArrowGood",
-			Text = "[img]gfx/ui/events/event_97.png[/img]%archer% 搭上弓并且在向树上瞄准时伸出了舌头。 女孩和男孩似乎不喜欢这个主意，他们用手捂住眼睛。 弓箭手松开了箭，打在猫的树枝上咔嚓一响，折断了树枝，猫像玩魔棒游戏一样侧着身子从树上滚下来。 当它着地时，男孩和女孩猛冲上去。 他们抚摸着它，感谢你给他们解决麻烦。 那个女孩温柔地拥抱那只猫。%SPEECH_ON%终于，我们有东西吃了！%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_97.png[/img]%archer% 搭好箭并且在向树上瞄准时伸出了舌头。 女孩和男孩似乎不喜欢这个主意，他们用手捂住眼睛。 弓箭手一箭射出，咔嚓一声打断了猫趴着的树枝，猫像玩魔棒游戏一样侧着身子从树上滚下来。 当它着地时，男孩和女孩猛冲上去。 他们抚摸着它，感谢你给他们解决麻烦。 那个女孩温柔地拥抱那只猫。%SPEECH_ON%终于，我们有东西吃了！%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -91,7 +91,7 @@ this.cat_on_tree_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "ArrowBad",
-			Text = "[img]gfx/ui/events/event_97.png[/img]%archer% 做好准备，搭上弓瞄准。 这只猫发出咕噜咕噜的声音，向下盯着弓手拉弓，显得视死如归。 闭上一只眼睛，弓箭手让箭飞起来。 没有什么值得大惊小怪的。 这只猫像玩魔棒游戏一样从树上滚了下来，落在了地上，一根箭射入它头的一半处。 女孩蹲下身子，盯着在箭尖下抽搐的猫头。 她抬头看着你，似乎是你射的那一箭。%SPEECH_ON%那是我的朋友。%SPEECH_OFF%你告诉她你很抱歉，她会找到更多的朋友。 至于那个男孩，他把猫的大脑装进口袋，然后把猫的尸体扛在肩上。他显得很阴郁。%SPEECH_ON%至少我们现在有东西吃了。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_97.png[/img]%archer% 做好准备，搭箭瞄准。 这只猫发出咕噜咕噜的声音，向下盯着弓手拉弓，显得视死如归。 闭上一只眼睛，弓箭手射出了箭。猫几乎没来得及叫一声。 这只猫像玩魔棒游戏一样从树上滚了下来，落在了地上，半截箭杆从它头上露出来。 女孩蹲下身子，盯着挂在箭尖上颤巍巍的那点脑浆。 她抬头看着你，似乎是你射的那一箭。%SPEECH_ON%那是我的朋友。%SPEECH_OFF%你告诉她你很抱歉，她会找到更多的朋友。 至于那个男孩，他把那点脑浆装进口袋，然后把猫的尸体扛在肩上。他显得很阴郁。%SPEECH_ON%至少我们现在有东西吃了。%SPEECH_OFF%",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -123,7 +123,7 @@ this.cat_on_tree_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Ratcatcher",
-			Text = "[img]gfx/ui/events/event_97.png[/img]%ratcatcher% snaps his fingers.%SPEECH_ON%唔哦，我有个主意！你们两个小鬼等一会儿。%SPEECH_OFF%捕鼠者从口袋里掏出一只老鼠，你根本都想不到他会这么做。 他鼓唇弄舌就像喵喵叫的猫一样，把小老鼠举起来。 猫注意到了，竖起了耳朵。%SPEECH_ON%是的，这就对了，小猫咪，下来吧，午餐时间到了。%SPEECH_OFF%捕鼠者把小老鼠拿到嘴唇边，并低声细语。%SPEECH_ON%不，不是的，呵呵。%SPEECH_OFF%当猫下来时，%ratcatcher% 把他的朋友向外放一点。 老鼠开始在他的手上刮来刮去，也许是不相信它的主人能留住它。 但是，当猫扑向食物时，捕鼠者把老鼠装进口袋，然后迅速地把猫抓起来。 当他把猫递过去时，孩子们鼓掌欢呼。 甚至有些人也对这家伙像猫一样的反应能力印象深刻！",
+			Text = "[img]gfx/ui/events/event_97.png[/img]%ratcatcher% 打了个响指。%SPEECH_ON%唔哦，我有个主意！你们两个小鬼等一会儿。%SPEECH_OFF%捕鼠者从口袋里掏出一只老鼠，你压根不知道他还随身带着这东西。 他鼓唇弄舌就像喵喵叫的猫一样，把小老鼠举起来。 猫注意到了，竖起了耳朵。%SPEECH_ON%是的，这就对了，小猫咪，下来吧，午餐时间到了。%SPEECH_OFF%捕鼠者把小老鼠拿到嘴唇边，并低声细语。%SPEECH_ON%不，不是的，呵呵。%SPEECH_OFF%当猫下来时，%ratcatcher% 把他的朋友向外放一点。 老鼠开始在他的手上刮来刮去，也许是不相信它的主人能留住它。 但是，当猫扑向食物时，捕鼠者把老鼠装进口袋，然后迅速地把猫抓起来。 当他把猫递过去时，孩子们鼓掌欢呼。 甚至有些人也对这家伙像猫一样的反应能力印象深刻！",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -163,7 +163,7 @@ this.cat_on_tree_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "F",
-			Text = "[img]gfx/ui/events/event_97.png[/img]你直截了当地告诉孩子们他们应该找条狗并让我们走。",
+			Text = "[img]gfx/ui/events/event_97.png[/img]你直截了当地告诉孩子们他们应该找条狗，说完便走了。",
 			Image = "",
 			List = [],
 			Characters = [],

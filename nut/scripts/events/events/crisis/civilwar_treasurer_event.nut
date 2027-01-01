@@ -9,7 +9,7 @@ this.civilwar_treasurer_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 40.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_72.png[/img]当你在行军时，你发现一个农夫正被一个看上去很富裕的人搭讪。 看到你，农夫很快叫了起来。%SPEECH_ON%先生，帮帮我！这位司库要拿走我的庄稼！%SPEECH_OFF%司库理所当然的点了点头。%SPEECH_ON%没错。我是 %noblehouse% 派来为军队收集粮食的。 这是我们的土地，也是我们的庄稼。%SPEECH_OFF%战争的折磨越来越严重... %randombrother% 问你想做什么。",
+			Text = "[img]gfx/ui/events/event_72.png[/img]当你在行军时，你发现一个农夫正被一个看上去很富裕的人纠缠。 看到你，农夫很快叫了起来。%SPEECH_ON%先生，帮帮我！这位司库要拿走我的庄稼！%SPEECH_OFF%司库理所当然地点了点头。%SPEECH_ON%没错。我是 %noblehouse% 派来为军队收集粮食的。 这是我们的土地，也是我们的庄稼。%SPEECH_OFF%战争带来的苦难日益深重…… %randombrother% 问你想做什么。",
 			Banner = "",
 			Characters = [],
 			Options = [
@@ -46,7 +46,7 @@ this.civilwar_treasurer_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_72.png[/img]虽然道德在战争中没有什么用，但你认为这个贫穷的农夫并没有做错什么。 你抓住司库的衬衫，把他按在农舍的墙上。 他的眼睛睁得大大的，好像你刚刚刺破了某种不可战胜的面纱。%SPEECH_ON%你知道你在做什么吗？%SPEECH_OFF%你松开了手，因为这个人虽然没有什么战斗力，但从他名字上看出来他有后台。%SPEECH_ON%告诉你的人，这个农夫已经没有什么可给的了。 这个季节庄稼欠收，知道吗？%SPEECH_OFF%你把一只手放在剑柄上。 男人瞥了它一眼，然后迅速点头。%SPEECH_ON%我会的，我照做！%SPEECH_OFF%农夫从心底感谢你，他从他的食物储备里面挤出一袋谷物来感谢你的行为。",
+			Text = "[img]gfx/ui/events/event_72.png[/img]虽然道德在战争中没有什么用，但你认为这个贫穷的农夫并没有做错什么。 你抓住司库的衬衫，把他按在农舍的墙上。 他的眼睛睁得大大的，好像你刚刚刺破了某种不可战胜的面纱。%SPEECH_ON%你知道你在做什么吗？%SPEECH_OFF%你松开了手，因为此人虽非不可战胜，背后却有惹不起的人撑腰。%SPEECH_ON%告诉你的人，这个农夫已经没有什么可给的了。 这个季节庄稼欠收，知道吗？%SPEECH_OFF%你把一只手放在剑柄上。 男人瞥了它一眼，然后迅速点头。%SPEECH_ON%我会的，我照做！%SPEECH_OFF%农夫从心底感谢你，还从粮仓底下挤出几袋谷物当作谢礼。",
 			Banner = "",
 			Characters = [],
 			List = [],
@@ -96,7 +96,7 @@ this.civilwar_treasurer_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_72.png[/img]跟贵族家族战争中的利益相比，农夫的事情不过是小事。 你选择置身事外。 当司库的临时工把一袋袋的谷物搬上载重货车时，他走过来说。%SPEECH_ON%我要告诉贵族们你在这的决定。 你本可以阻止我们，但你没有。 谢谢你，雇佣兵。我们军队的人比你想象的更需要这些食物。%SPEECH_OFF%",
+			Text = "[img]gfx/ui/events/event_72.png[/img]你虽同情农夫，可贵族家族之间正打着大战，同情心也值不了几个钱。 你选择置身事外。 当司库的临时工把一袋袋的谷物搬上载重货车时，他走过来说。%SPEECH_ON%我要向贵族们禀报你这个，嗯，高贵的决定。 你本可以阻止我们，但你没有。 谢谢你，雇佣兵。我们军队的人比你想象的更需要这些食物。%SPEECH_OFF%",
 			Banner = "",
 			Characters = [],
 			List = [],
@@ -119,7 +119,7 @@ this.civilwar_treasurer_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_72.png[/img]起初，这里似乎有两个选择，但是作为一个没有贵族责任和任何社会束缚的佣兵，你有了第三个选择：给你和你的人拿食物。 司库和农夫都表示抗议，但是你的手下拔出了刀，这是一个让任何形式的辩论都能瞬间保持沉默行动。\n\n 总的来说，没什么好拿的，而且你会为此惹恼平民和贵族。",
+			Text = "[img]gfx/ui/events/event_72.png[/img]起初，这里似乎有两个选择，但是作为一个没有贵族责任和任何社会束缚的佣兵，你有了第三个选择：给你和你的人拿食物。 司库和农夫都表示抗议，但是你的手下拔出了刀，这一招能让任何争论立刻平息。\n\n 总的来说，没什么好拿的，而且你会为此惹恼平民和贵族。",
 			Banner = "",
 			Characters = [],
 			List = [],

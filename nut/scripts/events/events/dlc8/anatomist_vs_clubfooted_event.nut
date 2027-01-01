@@ -10,13 +10,13 @@ this.anatomist_vs_clubfooted_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 9999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_05.png[/img]{你发现解剖学家%anatomist%盯着%clubfoot%笨拙的脚步情况看：即他的一只脚看起来像一袋锤子。这是一件令人厌恶和不美观的事情，当然也使得他难以履行雇佣兵的全部职责。消息称这在女人中间异常流行，但这是未经证实的传闻。不管怎样，解剖学家向你提出了建议。%SPEECH_ON%这种病症并不罕见，这个人的畸形足在年轻的时候很容易修复，但是年龄越大手术就越难以矫正。幸运的是，我是一位受过训练的解剖学家，在这个问题上拥有极其丰富的知识。如果你允许我，我将尝试治愈这个人的不幸并且不必要的终身情况。%SPEECH_OFF%%clubfoot%自己点头表示，如果你认为这是最好的办法，他就准备试一试。}",
+			Text = "[img]gfx/ui/events/event_05.png[/img]{你发现解剖学家%anatomist%正盯着%clubfoot%那只怪脚看。说得具体点，这脚活像一袋锤子。那玩意儿又丑又恶心，自然也让他难以尽到佣兵的全部职责。奇怪的是，据说这只脚颇受女人们欢迎，不过这只是未经证实的传闻。不管怎样，解剖学家向你提出了建议。%SPEECH_ON%这人的畸形足其实算不上什么罕见的毛病。年幼时很容易矫正，可年纪越大，矫正的手术就越难做。幸运的是，我是一位受过训练的解剖学家，在这个问题上拥有极其丰富的知识。如果你允许我，我愿试着替他治治，这倒霉的毛病本不必跟着他一辈子。%SPEECH_OFF%%clubfoot%自己点头表示，如果你认为这是最好的办法，他就准备试一试。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "去做吧，努力工作吧。",
+					Text = "动手吧，拿出你的本事来。",
 					function getResult( _event )
 					{
 						return this.Math.rand(1, 100) <= 50 ? "B" : "C";
@@ -41,13 +41,13 @@ this.anatomist_vs_clubfooted_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_05.png[/img]{你同意了%anatomist%的建议。他和那个脚残的人一起走向目的地。自然地，你也跟了上去。你看着%anatomist%把%clubfoot%的脚放在凳子上。他拿出一块刻有牙齿印记的木头，然后拿出一瓶液体，拔开塞子，将液体涂抹在木头上，自己先喝了一口，然后把剩下的递给了他的病人。%clubfoot%喝完液体，咬着木头。接下来是一连串恶心的折腿、打石膏、换石膏的过程。%anatomist%开始用手术刀切开，一边咧嘴笑着一边工作。%clubfoot%早就晕了过去。\n\n最后，%clubfoot%的腿完全残废，并且被包扎起来。%anatomist%说手术很成功，但是康复期会相当漫长。脚还必须不断地重新包扎，走动起来时需要走多几步，但起码能走动了。神志不清的%clubfoot%望着自己的脚笑了。%SPEECH_ON%这对我来说，也对%companyname%来说都是值得的，队长。%SPEECH_OFF%他职业操守良好、被麻醉就倒头大睡，打起呼噜来。}",
+			Text = "[img]gfx/ui/events/event_05.png[/img]{你同意了%anatomist%的建议。他和那位畸形足患者，一个走，一个跛，动身去做手术。自然地，你也跟了上去。你看着%anatomist%把%clubfoot%的脚放在凳子上。他拿出一块早已被咬出深深牙印的木头，然后拿出一瓶液体，拔开塞子，将液体涂抹在木头上，自己先喝了一口，然后把剩下的递给了他的病人。%clubfoot%喝完液体，咬着木头。接下来是一连串恶心的折腿、打石膏、换石膏的过程。%anatomist%拿起手术刀切了下去，一边动手一边咧嘴狂笑。%clubfoot%早就晕了过去。\n\n最后，%clubfoot%的腿被折腾得不成样子，裹满了石膏。%anatomist%说手术很成功，但是康复期会相当漫长。以后得给脚反复换石膏，每换一次就把脚再掰正一点，终归能矫正过来。神志不清的%clubfoot%望着自己的脚笑了。%SPEECH_ON%值得的，队长。不论对我，还是对%companyname%，都值得。%SPEECH_OFF%这个尽职尽责又药劲十足的佣兵随即向后一倒，打着呼噜睡着了。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "走走，兄弟，这是你的人生。",
+					Text = "走吧走吧，兄弟，你的人生你做主。",
 					function getResult( _event )
 					{
 						return 0;
@@ -95,7 +95,7 @@ this.anatomist_vs_clubfooted_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_05.png[/img]{你不情愿地让解剖学家%anatomist%开始工作。你考虑加入他和%clubfoot%在帐篷里工作，但是让自己的脚骨折来治疗它，这种想法让你感觉不对劲。相反，你去数你最喜欢的存货清单。记录下你拥有什么，需要多少，战团正在以什么速度消耗这些物品，这一切都很有趣。\n\n确实没有什么比数存货清单更好的事情了，唯一可能停止你的享受的是%clubfoot%的尖锐可怕的尖叫，它突然从你刻意避免进入的帐篷中传来。现在，他尖厉的呼喊声充满了空气，你跑到帐篷里进去了。你发现%anatomist%在一侧擦拭额上的汗水。%SPEECH_ON%你好，队长。总之，让我这样总结一下。正如你所看到的，发生了一些无法预料的并发症。当然，他会康复，你不必担心，但那个脚残将会留下。它被我的医治所耗费的时间证明了，呃，它有点抵抗力。%SPEECH_OFF%你看着%clubfoot%。他现在已经昏迷，他的腿在膝盖以下扭曲得像一块抹布。解剖学家恭敬地点点头。%SPEECH_ON%别担心这个，我会解决的。只需要这个人停止尖叫和动来动去，我好好喘口气，就行了。你想看吗？%SPEECH_OFF% 解剖学家拿起那个人的脚。它在他的手中像揉面团一样晃动。你摇了摇头，赶快离开帐篷。}",
+			Text = "[img]gfx/ui/events/event_05.png[/img]{你不情愿地让解剖学家%anatomist%开始工作。你本想跟他和%clubfoot%一起进帐篷，可为了治脚先把脚掰断这事，你怎么想都觉得……站不住脚。于是你去干自己最喜欢的活儿，清点物资。安安静静记下什么东西有多少，还需要多少，战团消耗这些东西有多快，实在妙趣横生。\n\n没有什么比清点物资更叫人快活了。唯一能搅了这份兴致的，恐怕就是%clubfoot%突然从你特意避开的那顶帐篷里发出的凄厉惨叫。尖叫声响彻四周，你跑进帐篷，发现%anatomist%站在一旁擦拭额上的汗水。%SPEECH_ON%你好，队长。总之，让我这样总结一下。正如你所看到的，发生了一些无法预料的并发症。当然，他会康复，你不必担心，不过那只畸形足还是老样子。事实证明，呃，我的疗法对它不太管用。%SPEECH_OFF%你看着%clubfoot%。他现在已经昏迷，他的腿在膝盖以下扭曲得像一块抹布。解剖学家恭敬地点点头。%SPEECH_ON%别担心这个，我会解决的。只需要这个人停止尖叫和动来动去，我好好喘口气，就行了。你想看吗？%SPEECH_OFF%解剖学家抓起那人的脚，那只脚在他手里软塌塌地晃荡着，活像一团面。你摇了摇头，赶快离开帐篷。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -135,7 +135,7 @@ this.anatomist_vs_clubfooted_event <- this.inherit("scripts/events/event", {
 					icon = injury.getIcon(),
 					text = _event.m.Clubfooted.getName() + " 遭受 " + injury.getNameOnly()
 				});
-				_event.m.Clubfooted.worsenMood(this.Const.MoodChange.PermanentInjury, "被疯子实验过");
+				_event.m.Clubfooted.worsenMood(this.Const.MoodChange.PermanentInjury, "被疯子拿来做实验");
 				this.Characters.push(_event.m.Anatomist.getImagePath());
 				this.Characters.push(_event.m.Clubfooted.getImagePath());
 			}
@@ -143,7 +143,7 @@ this.anatomist_vs_clubfooted_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_05.png[/img]{你好奇地看着%anatomist%。%SPEECH_ON%难道我在这经营的是一家马匹赛马场吗? 如果那个人想让他的残疾脚得到治愈，他可以光荣地和尊严地退休。我们不需要那些会得出旧神知道什么结果的奇怪实验。%SPEECH_OFF%解剖学家清了清嗓子，说这些程序非常简单，但他在说到完成这些程序所获得的科学利益时失言了，表明他根本没有%clubfoot%的利益在心中。你告诉他对话已经结束。}",
+			Text = "[img]gfx/ui/events/event_05.png[/img]{你好奇地看着%anatomist%。%SPEECH_ON%我这儿是养赛马的地方吗？他要想养好那只坏脚，大可以体体面面地告老还乡。咱们可不需要这些稀奇古怪的实验，只有旧神才知道最后会弄出什么结果。%SPEECH_OFF%解剖学家清清嗓子，说手术相当简单，却又说漏了嘴，提到做完手术能取得多么重大的科研成果，可见他根本没在替%clubfoot%着想。你告诉他这事没得商量。}",
 			Image = "",
 			List = [],
 			Characters = [],

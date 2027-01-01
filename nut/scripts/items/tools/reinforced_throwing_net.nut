@@ -5,7 +5,7 @@ this.reinforced_throwing_net <- this.inherit("scripts/items/weapons/weapon", {
 		this.weapon.create();
 		this.m.ID = "tool.reinforced_throwing_net";
 		this.m.Name = "强化投网";
-		this.m.Description = "一张用来投向目标，通过阻止目标移动来有效保护自己的网。使用蛛丝加强，更加难以挣脱。";
+		this.m.Description = "一张投向目标的网，能限制目标移动，使其难以有效防御。用蛛魔的丝加固后，更难挣脱。";
 		this.m.IconLarge = "tools/inventory_throwing_net_02.png";
 		this.m.Icon = "tools/throwing_net_02_70x70.png";
 		this.m.SlotType = this.Const.ItemSlot.Offhand;
@@ -95,7 +95,7 @@ this.reinforced_throwing_net <- this.inherit("scripts/items/weapons/weapon", {
 			id = 4,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "挣脱几率降低 [color=" + this.Const.UI.Color.NegativeValue + "]-15[/color]"
+			text = "挣脱几率 [color=" + this.Const.UI.Color.NegativeValue + "]-15[/color]"
 		});
 		return result;
 	}

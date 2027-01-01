@@ -11,7 +11,7 @@ this.troublemakers_bully_peasants_event <- this.inherit("scripts/events/event", 
 		this.m.Cooldown = 40.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "%townImage%在进入 %townname% 后不久，%troublemaker% 就开始骚扰当地人了。 他用手把他们手上的篮子打掉，把女人踹到泥地里去。 当一个老人反抗他的时候，佣兵拔出了他的武器。 其他农民请求你快点制止这一切。",
+			Text = "%townImage%在进入 %townname% 后不久，%troublemaker% 就开始骚扰当地人了。 他打翻他们手里的桶，把女人踹到泥地里去。 当一个老人反抗他的时候，佣兵拔出了他的武器。 其他农民请求你快点制止这一切。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -64,7 +64,7 @@ this.troublemakers_bully_peasants_event <- this.inherit("scripts/events/event", 
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "%townImage%你耸耸肩。%troublemaker% 并没有刺穿那个老人，但是他确实威胁要那样，他把他的武器举的高高的。 当老人因恐惧而退缩时，佣兵直截了当的给了他一拳，老人的牙洒落在地上就像下了一场白色的雨。 这引来了村民们的嘲讽，但他们知道不应再跟你的部队进行任何争执了。\n\n几个男人缓慢地拉起了老人，小孩和女人在一旁发出不满的嘘声。 甚至有一个小孩跑到了佣兵的面前，边指边喊“他是个坏人。”%troublemaker% 耸耸肩，把武器插入了鞘中。%SPEECH_ON%那个坏家伙还在这呢。 小家伙，你也想尝尝泥巴的味道吗？%SPEECH_OFF%孩子马上跑开了。",
+			Text = "%townImage%你耸耸肩。%troublemaker% 并没有刺穿那个老人，但是他确实威胁要那样，他把武器举得老高。 当老人因恐惧而退缩时，佣兵一拳把他打昏了，老人的牙齿像白色的雨点一样洒落在泥地上。 这引来了村民们的嘲讽，但他们知道不应再跟你的部队进行任何争执了。\n\n几个男人把老人拖走，小孩和女人在一旁发出不满的嘘声。 甚至有一个小孩跑到了佣兵的面前，指着他大喊“他是个坏人！”%troublemaker% 耸耸肩，把武器插入了鞘中。%SPEECH_ON%那个坏家伙还在这呢。 小家伙，你也想尝尝泥巴的味道吗？%SPEECH_OFF%孩子马上跑开了。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -84,7 +84,7 @@ this.troublemakers_bully_peasants_event <- this.inherit("scripts/events/event", 
 				this.World.Assets.addMoralReputation(-3);
 				local f = _event.m.Town.getFactionOfType(this.Const.FactionType.Settlement);
 				f.addPlayerRelation(this.Const.World.Assets.RelationCivilianContractFail, "你的一个手下在城里造成了祸患");
-				_event.m.Troublemaker.improveMood(1.0, "欺负屁民");
+				_event.m.Troublemaker.improveMood(1.0, "欺负了农民");
 
 				if (_event.m.Troublemaker.getMoodState() >= this.Const.MoodState.Neutral)
 				{
@@ -99,13 +99,13 @@ this.troublemakers_bully_peasants_event <- this.inherit("scripts/events/event", 
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "%townImage%当 %troublemaker% 高举起他的武器的时候，你抓住了他的小臂，把它摁了下来。 他转了过来，死死地盯着你。 那个吓坏的老人向后退去，然后被看门人们带走，带回了房子里面，在他让自己受伤之前。\n\n有几个其他农民长时间围在周围，抱着极大的兴趣看着热闹。 你命令佣兵退下。 他是被雇佣来应该和你的人战斗的，不是一群过着自己日子的农民。\n\n 当 %troublemaker% 环顾四周时，你意识到你没有给他留下任何可以挽回面子的“机会”。 他的眼神告诉你，他有想要杀了你的想法。 那样的话他就完蛋了，他会和他那致命的骄傲一起完完整整地离开。 但是那种眼神马上消退了，尴尬和耻辱取而代之。 他收剑入鞘，啐了一口，解释说自己只是想找点乐子。",
+			Text = "%townImage%当 %troublemaker% 高举起他的武器的时候，你抓住了他的小臂，把它摁了下来。 他转了过来，死死地盯着你。 那个吓坏的老人向后退去，照看他的人赶紧把他送回屋里，免得他受伤。\n\n有几个其他农民长时间围在周围，抱着极大的兴趣看着热闹。 你命令佣兵退下。 你付钱雇他，是让他去打你指定的敌人，哪是让他欺负一群安分过日子的农民。\n\n 当 %troublemaker% 环顾四周时，你意识到你没有给他留下任何可以挽回面子的“机会”。 他眼里杀机毕露，像是马上就要对你动手。那无疑是自寻死路，可他到死也能保全那份要命的自尊。 但是那种眼神马上消退了，尴尬和耻辱取而代之。 他收剑入鞘，啐了一口，解释说自己只是想找点乐子。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "省省吧，直到我们被付钱要那样做的时候。",
+					Text = "省省吧，等有人掏钱让咱们干这事再说。",
 					function getResult( _event )
 					{
 						return 0;
@@ -131,13 +131,13 @@ this.troublemakers_bully_peasants_event <- this.inherit("scripts/events/event", 
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_30.png[/img]你看了看围在你周围乞求着的农民。%SPEECH_ON%你们是谁啊，农民，你们觉得你们可以告诉我的人或者我该怎么做？%SPEECH_OFF%农民后退了一步，结结巴巴地说他只是想帮忙之类的话。 大笑着，你告诉你的人拿走任何他们想要的东西。 如果这个村子对全副武装的人的权威没有任何的尊重，那么你将不得不教会他们尊重。\n\n当你的命令从嘴里吐出来的时候，女人们尖叫了起来并且抱紧了她们的孩子。 她们跑开，有几个男人也加入了她们。 其他男人留在了后面，企图保卫他们的房子，但是 %companyname% 迅速瓦解了他们简单的反抗。 你的雇佣兵很快抢劫了每一户人家，在放声大笑中拿走了所有他们能拿走的东西。 今天是个好日子。",
+			Text = "[img]gfx/ui/events/event_30.png[/img]你看着那个叫住你的农民。%SPEECH_ON%你个庄稼汉算老几，也敢对我和我的人指手画脚？%SPEECH_OFF%农民后退了一步，结结巴巴地说他只是想帮忙之类的话。 大笑着，你告诉你的人拿走任何他们想要的东西。 如果这个村子对全副武装的人的权威没有任何的尊重，那么你将不得不教会他们尊重。\n\n当你的命令从嘴里吐出来的时候，女人们尖叫了起来并且抱紧了她们的孩子。 她们跑开，有几个男人也加入了她们。 其他男人留在了后面，企图保卫他们的房子，但是 %companyname% 迅速瓦解了他们简单的反抗。 你的雇佣兵很快抢劫了每一户人家，在放声大笑中拿走了所有他们能拿走的东西。 今天是个好日子。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "这会教会他们的。",
+					Text = "这下他们该长记性了。",
 					function getResult( _event )
 					{
 						return 0;
@@ -194,7 +194,7 @@ this.troublemakers_bully_peasants_event <- this.inherit("scripts/events/event", 
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "%townImage%%peacekeeperfull% 站在了 %troublemaker% 和老人之间。 他摇了摇头“不”，十分庄重，但你不禁也看到了他使剑的那只手也放在了他武器的配重球上。 那个制造麻烦的佣兵看上去有那么一瞬间想要把他砍倒，但是之后一个微笑浮现在了他的脸上。 他一边收入武器，一边笑了。%SPEECH_ON%只是找点乐子而已，我的兄弟。%SPEECH_OFF%农民们慢慢地重新开始他们的工作，但是他们依然充满了警惕，并且在接下来他们都会注意你的人，只要你还在 %townname%。",
+			Text = "%townImage%%peacekeeperfull% 站在了 %troublemaker% 和老人之间。 他只是轻轻摇头表示制止，但你注意到他惯用剑的那只手已按在了剑柄的配重球上。 那个制造麻烦的佣兵看上去有那么一瞬间想要把他砍倒，但是之后一个微笑浮现在了他的脸上。 他一边收起武器，一边笑了。%SPEECH_ON%只是找点乐子而已，我的兄弟。%SPEECH_OFF%农民们慢慢地重新开始他们的工作，却没有放松警惕。你们在 %townname% 逗留期间，他们一直斜眼盯着你的手下。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -217,7 +217,7 @@ this.troublemakers_bully_peasants_event <- this.inherit("scripts/events/event", 
 		});
 		this.m.Screens.push({
 			ID = "F",
-			Text = "%townImage%%peacekeeperfull% 走到了 %troublemaker% 和老人之间。 那个制造麻烦的佣兵边笑边收起了他的武器。 他回头走向了战团其余的人，一边咧嘴笑着，一边摇晃着他的头，但是你注意到了这笑容马上消失了。 在你来得及说任何事之前，%troublemaker% 转身无情地给了 %peacekeeper% 一拳，把他打倒在地。\n\n 好吧，那也算是一种安抚雇佣兵的方法。",
+			Text = "%townImage%%peacekeeperfull% 走到了 %troublemaker% 和老人之间。 那个制造麻烦的佣兵边笑边收起了他的武器。 他回头走向了战团其余的人，一边咧嘴笑着，一边摇晃着他的头，但是你注意到了这笑容马上消失了。 你还没来得及开口，%troublemaker% 回身一拳就把 %peacekeeper% 打昏了。\n\n 好吧，那也算是一种安抚雇佣兵的方法。",
 			Image = "",
 			List = [],
 			Characters = [],

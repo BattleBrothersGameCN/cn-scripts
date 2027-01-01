@@ -39,7 +39,7 @@ this.spartan_should_eat_more_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_05.png[/img] 你认为这个人以前可能经历过这种情况，决定离开他。 几分钟后，你发现他走路和说话都很正常。 事实上，对于一个吃得那么少的人来说，他是可以应付自如的！",
+			Text = "[img]gfx/ui/events/event_05.png[/img] 你认为这个人以前可能经历过这种情况，决定由他去。 几分钟后，你发现他走路和说话都很正常。 事实上，对于一个吃得那么少的人来说，他行动起来还真挺利索！",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -61,13 +61,13 @@ this.spartan_should_eat_more_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_05.png[/img] 这个人以前做过这件事，他可以再做一次。 你转身去别处吃饭，却听到那人倒在地上。 他完全昏过去了，似乎在下山的路上撞到了头。",
+			Text = "[img]gfx/ui/events/event_05.png[/img] 他以前能熬过去，这次也行。 你转身去别处吃饭，却听到那人倒在地上。 他完全昏过去了，似乎倒下时撞到了头。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "你在七层地狱遇到什么了？",
+					Text = "你他娘的到底怎么了？",
 					function getResult( _event )
 					{
 						return 0;
@@ -106,7 +106,7 @@ this.spartan_should_eat_more_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_05.png[/img] 你命令他吃饭。 他拒绝，但你提醒他这是“命令”，而不是请求。 这个佣兵照着吩咐去做，从你的碗里小心翼翼地吃着。 他抱怨说他不想再吃了，但你命令他把饭吃完。 随着时间的推移，他身上的一切似乎都解除了。 他的眼睛恢复了活力，他站起身来，脚步轻盈。 不幸的是，他不在意别人叫他打破自己的个人准则了。",
+			Text = "[img]gfx/ui/events/event_05.png[/img] 你命令他吃饭。 他拒绝，但你提醒他这是“命令”，而不是请求。 这个佣兵照着吩咐去做，从你的碗里小心翼翼地吃着。 他抱怨说他不想再吃了，但你命令他把饭吃完。 过了一阵，他身上的不适似乎消失了。 他的眼睛恢复了活力，他站起身来，脚步轻盈。 可惜，被人命令违背自己的准则让他很不痛快。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -138,7 +138,7 @@ this.spartan_should_eat_more_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_05.png[/img] 命令他吃饭，他照做了。 一开始，他似乎很不情愿，但咬了几口后，他跳进碗里，把自己灌满了果汁，脸颊上布满了玉米粒。 他高兴得几乎要发疯了。 你提醒他食物是多么好吃。 就你个人而言，你认为这肉煮得有点过头了。",
+			Text = "[img]gfx/ui/events/event_05.png[/img] 你命令他吃饭，他照做了。 一开始，他似乎很不情愿，但咬了几口后，他就一头埋进碗里，狼吞虎咽地吃得满嘴肉汁，脸颊上还沾着玉米粒。 他高兴得几乎要发疯了。 你提醒他食物是多么好吃。 就你个人而言，你认为这肉煮得有点过头了。",
 			Image = "",
 			List = [],
 			Characters = [],

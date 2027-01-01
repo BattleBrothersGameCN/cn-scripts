@@ -47,7 +47,7 @@ this.break_ally_free_skill <- this.inherit("scripts/skills/skill", {
 				id = 4,
 				type = "text",
 				icon = "ui/icons/melee_skill.png",
-				text = "基于近战技能，成功率为 [color=" + this.Const.UI.Color.PositiveValue + "]" + this.getChance() + "%[/color] 。如果已经尝试过解救盟友则会更高。"
+				text = "基于近战技能，成功率为 [color=" + this.Const.UI.Color.PositiveValue + "]" + this.getChance() + "%[/color]。若此前已尝试解救该盟友，成功率还会更高。"
 			}
 		];
 	}

@@ -75,7 +75,7 @@ this.research_notes_legendary_item <- this.inherit("scripts/items/item", {
 			{
 				flag = "isLorekeeperPotionDiscovered",
 				creatureName = "博学者",
-				potionName = "内部护符药水"
+				potionName = "内藏护命匣药剂"
 			},
 			{
 				flag = "isLesserFleshGolemPotionAcquired",

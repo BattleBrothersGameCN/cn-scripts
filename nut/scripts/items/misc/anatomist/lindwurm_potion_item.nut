@@ -5,7 +5,7 @@ this.lindwurm_potion_item <- this.inherit("scripts/items/misc/anatomist/anatomis
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.lindwurm_potion";
 		this.m.Name = "灰烬之血药剂";
-		this.m.Description = "让你的血液沸腾起来吧！或者，更准确的形容是……算了不重要！有了这种药剂，林德蠕龙那滚烫的鲜血将流过人类的血管，幸运的受试者对此却毫不知情。当然，直到他们开始流血为止。";
+		this.m.Description = "感受热血沸腾吧！说得更准确些，你其实什么也感觉不到！有了这种药剂，林德蠕龙那滚烫的鲜血将流过人类的血管，幸运的受试者对此却毫不知情。当然，直到他们开始流血为止。";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_27.png";
 		this.m.Value = 0;
@@ -53,7 +53,7 @@ this.lindwurm_potion_item <- this.inherit("scripts/items/misc/anatomist/anatomis
 			id = 11,
 			type = "text",
 			icon = "ui/icons/special.png",
-			text = "使用者的血液将变为滚烫的酸液，并在承受生命值伤害时对近战范围内的攻击者施加“酸液腐蚀”状态"
+			text = "使用者的血液将变为滚烫的酸液，每当使用者受到生命值伤害时，就会对近战范围内的攻击者造成伤害"
 		});
 		result.push({
 			id = 65,

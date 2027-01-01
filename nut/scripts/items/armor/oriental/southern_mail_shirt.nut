@@ -5,7 +5,7 @@ this.southern_mail_shirt <- this.inherit("scripts/items/armor/armor", {
 		this.armor.create();
 		this.m.ID = "armor.body.southern_mail_shirt";
 		this.m.Name = "南方链甲衫";
-		this.m.Description = "一件用比北方更细更的链环制成的链甲衫。";
+		this.m.Description = "这件链甲衫所用的金属环比北方的略细，也略轻。";
 		this.m.IsDroppedAsLoot = true;
 		this.m.ShowOnCharacter = true;
 		this.m.VariantString = "body_southern";

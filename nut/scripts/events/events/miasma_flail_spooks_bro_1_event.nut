@@ -9,7 +9,7 @@ this.miasma_flail_spooks_bro_1_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 9999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "%terrainImage%{%hauntedbrother%叫喊着冲进了你的帐篷，说你趁他睡着对他下了毒手。你起身拔剑，他说的那些东西完全值得你把他做掉，但当你俩都屏住了呼吸，你突然意识到，%hauntedbrother%那苍白的手上，正紧紧握着大先知的链枷。绿色的雾正萦绕在链枷的火光周围，在你俩看向它后才渐渐褪去。佣兵连忙把它扔到了地上。%SPEECH_ON%天啊，队长。我们应该把这个倒霉玩意扔掉！%SPEECH_OFF%}",
+			Text = "%terrainImage%{%hauntedbrother%叫喊着冲进了你的帐篷，说你趁他睡着对他下了毒手。你起身拔剑，他说的那些东西完全值得你把他做掉，但当你俩都停下来喘气时，你突然意识到，%hauntedbrother%正紧握着大先知的链枷，指节都发白了。链枷中央旋转的绿雾骤然亮起，在你俩看向它后才渐渐褪去。佣兵连忙把它扔到了地上。%SPEECH_ON%天啊，队长。我们应该把这个倒霉玩意扔掉！%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],

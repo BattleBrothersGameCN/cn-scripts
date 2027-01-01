@@ -5,7 +5,7 @@ this.agent_follower <- this.inherit("scripts/retinue/follower", {
 		this.follower.create();
 		this.m.ID = "follower.agent";
 		this.m.Name = "事务官";
-		this.m.Description = "事务官眼观六路，耳听八方，精通时事，既能用于利用各地事件，也更方便接到高薪合同。";
+		this.m.Description = "事务官耳目遍布各地，知道哪里有机可乘，哪里又有报酬丰厚的合同可接。";
 		this.m.Image = "ui/campfire/agent_01";
 		this.m.Cost = 4000;
 		this.m.Effects = [

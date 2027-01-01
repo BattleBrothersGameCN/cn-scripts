@@ -5,7 +5,7 @@ this.sellsword_armor <- this.inherit("scripts/items/armor/armor", {
 		this.armor.create();
 		this.m.ID = "armor.body.sellsword_armor";
 		this.m.Name = "佣兵甲";
-		this.m.Description = "一件套有加强了金属甲片的长身皮革大衣的结实链甲。";
+		this.m.Description = "一件用金属甲片加固的长皮衣，穿在结实的长身链甲外面。";
 		this.m.IsDroppedAsLoot = true;
 		this.m.ShowOnCharacter = true;
 		this.m.Variant = 86;

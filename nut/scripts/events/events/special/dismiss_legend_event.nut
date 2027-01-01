@@ -14,7 +14,7 @@ this.dismiss_legend_event <- this.inherit("scripts/events/event", {
 		this.m.IsSpecial = true;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_64.png[/img]这个你解雇的男人不只是战团的一个佣兵而已：他曾是一个传奇。 很多人都知道 %dismissed%的大名，不仅仅是你和一些雇佣兵知道，现在解雇他就如在战斗结束前解雇一个英勇的将军一样。 这个决定，很自然的，在其他佣兵之中反响不是很好。",
+			Text = "[img]gfx/ui/events/event_64.png[/img]这个你解雇的男人不只是战团的一个佣兵而已：他曾是一个传奇。 知道 %dismissed% 大名的远不止你和几个雇佣兵。让他走，就好比在一场足以终结战争的决战前夕撤掉一位英勇的将军。其他佣兵自然对这个决定很不满。",
 			Image = "",
 			List = [],
 			Characters = [],

@@ -5,7 +5,7 @@ this.mouth_piece <- this.inherit("scripts/items/helmets/helmet", {
 		this.helmet.create();
 		this.m.ID = "armor.head.mouth_piece";
 		this.m.Name = "面巾";
-		this.m.Description = "一块遮挡下脸的布，用以防尘或者隐藏身份。";
+		this.m.Description = "一块遮住下半张脸的布，用以防尘或者隐藏身份。";
 		this.m.ShowOnCharacter = true;
 		this.m.IsDroppedAsLoot = true;
 		this.m.HideHair = false;

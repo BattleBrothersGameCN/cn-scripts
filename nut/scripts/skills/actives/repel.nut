@@ -4,7 +4,7 @@ this.repel <- this.inherit("scripts/skills/skill", {
 	{
 		this.m.ID = "actives.repel";
 		this.m.Name = "逼退";
-		this.m.Description = "戳推一个目标，以迫使它后退一格。被击中的目标会趔趄并降低主动值，如果被从多层高度推下还会受到伤害。成功的逼退将取消目标的盾墙，矛墙，还击技能，定身的目标不能被逼退。";
+		this.m.Description = "推刺目标，迫使其后退1格。被命中的目标会陷入趔趄，主动值降低。若被推下多层高度，还可能受伤。成功逼退目标会解除其盾墙、矛墙和还击。被定身的目标无法被逼退。";
 		this.m.Icon = "skills/active_55.png";
 		this.m.IconDisabled = "skills/active_55_sw.png";
 		this.m.Overlay = "active_55";
@@ -54,7 +54,7 @@ this.repel <- this.inherit("scripts/skills/skill", {
 			id = 6,
 			type = "text",
 			icon = "ui/icons/hitchance.png",
-			text = "有 [color=" + this.Const.UI.Color.PositiveValue + "]+" + this.getHitChanceModifier() + "%[/color] 命中几率"
+			text = "有 [color=" + this.Const.UI.Color.PositiveValue + "]+" + this.getHitChanceModifier() + "%[/color] 的命中率加成"
 		});
 
 		if (!this.getContainer().getActor().getCurrentProperties().IsSpecializedInPolearms)

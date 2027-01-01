@@ -5,7 +5,7 @@ this.unhold_potion_item <- this.inherit("scripts/items/misc/anatomist/anatomist_
 		this.anatomist_potion_item.create();
 		this.m.ID = "misc.unhold_potion";
 		this.m.Name = "愚者宝藏药剂";
-		this.m.Description = "不要在意名字这种小事，这种药剂将让任何喝下它的人近乎不朽！没错，就像那些可怕的巨魔一样，不管是哪位幸运儿，只要喝下它，你的伤口就会在产生的瞬间开始愈合！还不赶紧喝了它！麻溜的！搞快点！少动脑子多动手！";
+		this.m.Description = "不要在意名字这种小事，这种药剂将让任何喝下它的人近乎不朽！没错，就像那些可怕的巨魔一样，只要你有幸喝下它，身上的伤口转眼就会愈合！还不赶紧喝了它！麻溜的！搞快点！少动脑子多动手！";
 		this.m.IconLarge = "";
 		this.m.Icon = "consumables/potion_32.png";
 		this.m.Value = 0;

@@ -10,7 +10,7 @@ this.raiders_origin_redemption_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 14.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_40.png[/img]{%monk% 是一个僧侣，在这一点上，已经非常、非常远离了他在家时的样子了。 独自漂泊的日子已经够苦了，而在路上的日子充满了暴力和掠夺，甚至更糟。 他主动来找你提出要求，这并不奇怪。 尽管在战团已经有一段时间了，但很明显，他仍然是一个文明人。\n\n 他解释了一条古老的法律：作为一名掠夺者，你是不受欢迎的人，但作为一名拥有大量金钱的掠夺者，你仍有机会以自己的方式重新与这片土地上的贵族打交道。 僧侣说他知道谁掌权。 显然，%noblehouse% 对“开辟新渠道”很感兴趣，他们想要 %crowns% 克朗来适应新事物。确切说是文明。}",
+			Text = "[img]gfx/ui/events/event_40.png[/img]{%monk% 是个僧侣，如今早已远离故乡。光是赶路就够辛苦了，不赶路的日子还充斥着暴力和掠夺，更是难熬。 他主动来找你提议，这并不奇怪。 尽管在战团已经有一段时间了，但很明显，他仍然是一个文明人。\n\n 他解释了一条古老的法律：作为一名掠夺者，你是不受欢迎的人，但作为一名拥有大量金钱的掠夺者，你仍有机会花钱疏通关系，重新与这片土地上的贵族打交道。 僧侣说他知道该给谁塞钱。 显然，%noblehouse% 对“开辟新渠道”很感兴趣，他们想要 %crowns% 克朗就肯重新与你们往来。还真是文明啊。}",
 			Banner = "",
 			Image = "",
 			List = [],
@@ -42,7 +42,7 @@ this.raiders_origin_redemption_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_31.png[/img]{你同意僧侣的意见。 你遇到一个中间人和一个贵族，聚在一起。 会议是秘密进行的，一开始有很多戏剧性的唇枪舌剑的废话。 男人穿着黑衣服，双手拿着武器，贵族们互相窃窃私语，但当一切尘埃落定之后…你们一起喝了个痛快。 在未来，%noblehouse% 将会开放更多贸易。}",
+			Text = "[img]gfx/ui/events/event_31.png[/img]{你同意僧侣的意见。 你们一道会见了一名中间人和一位贵族本人。 会议是秘密进行的，起初还上演了好一出故弄玄虚的密谋戏码。一群黑衣人手按兵刃，贵族们互相窃窃私语，但当一切尘埃落定之后…你们一起喝了个痛快。 在未来，%noblehouse% 会更乐意与你们打交道。}",
 			Banner = "",
 			Image = "",
 			List = [],
@@ -73,7 +73,7 @@ this.raiders_origin_redemption_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/icons/relations.png",
-					text = "你对于的关系" + _event.m.NobleHouse.getName() + "改善"
+					text = "你与" + _event.m.NobleHouse.getName() + "改善"
 				});
 			}
 

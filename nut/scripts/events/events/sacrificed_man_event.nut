@@ -11,7 +11,7 @@ this.sacrificed_man_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 99999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "%terrainImage%一个奇怪的景象：一个死人被矛钉在地上。他自己的血被用来在他的尸体上画圈。其他奇怪的仪式也用他的血来描绘。%otherbrother% 开始收回那些矛。 你试着让他停下来，但已经太晚了。他举起其中一件武器。%SPEECH_ON%什么？这些武器质量很好。我们为什么要把它们留在这？%SPEECH_OFF%好吧，如果这是一个神圣的守护仪式，它已经被破坏了。你收起那些矛。",
+			Text = "%terrainImage%一个奇怪的景象：一个死人被矛钉在地上。他自己的血被用来绕着尸体画了个圈，还画了些古怪的仪式图案。%otherbrother% 开始收回那些矛。 你试着让他停下来，但已经太晚了。他举起其中一件武器。%SPEECH_ON%什么？这些武器质量很好。我们为什么要把它们留在这？%SPEECH_OFF%好吧，如果这是一个神圣的守护仪式，它已经被破坏了。你收起那些矛。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -53,7 +53,7 @@ this.sacrificed_man_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Cultist",
-			Text = "%terrainImage%在你离开之前，%cultist% 向那个被献祭的人低下头，在他耳边低语。 过了一会儿，那个死人的头歪了。 他睁大眼睛，鼻孔张得大大的。 邪教徒看着你。%SPEECH_ON%他没死。他的血被用来使达库尔满足。 如果我们需要他死，我们应该烧死他。%SPEECH_OFF%在你目瞪口呆之前，他停顿了一下，转向那个伤口在你眼前神秘地愈合的人。%cultist% 轻拍他的脸颊。%SPEECH_ON%来吧，朋友，为达库尔服务。%SPEECH_OFF%这个未被牺牲的男人跳起来，本能地转向你。 不知怎么的，他已经知道你是这里的队长了，于是弯下了膝盖。%SPEECH_ON%如果你允许，我将为你而战，并以此来传播达库尔的信仰。%SPEECH_OFF%他的声音很机械，好像他去年一年都在练习宣誓似的。",
+			Text = "%terrainImage%在你离开之前，%cultist% 向那个被献祭的人低下头，在他耳边低语。 过了一会儿，那个死人的头歪了。 他睁大眼睛，鼻孔张得大大的。 邪教徒看着你。%SPEECH_ON%他没死。他的血被用来使达库尔满足。 要是非要他死，我们早就把他烧了。%SPEECH_OFF%他顿了顿，转向那人。就在你眼前，那人的伤口神奇地合拢，如同泥浆填平脚印。%cultist% 轻拍他的脸颊。%SPEECH_ON%来吧，朋友，为达库尔服务。%SPEECH_OFF%这个逃过一劫的男人跳起来，本能地转向你。 不知怎么的，他已经知道你是这里的队长了，于是弯下了膝盖。%SPEECH_ON%如果你允许，我将为你而战，并以此来传播达库尔的信仰。%SPEECH_OFF%他的声音很机械，好像他去年一年都在练习宣誓似的。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -67,7 +67,7 @@ this.sacrificed_man_event <- this.inherit("scripts/events/event", {
 
 				},
 				{
-					Text = "我真的不需要了。 你自便吧。",
+					Text = "这种事我受够了。你自求多福吧。",
 					function getResult( _event )
 					{
 						return "Deny";

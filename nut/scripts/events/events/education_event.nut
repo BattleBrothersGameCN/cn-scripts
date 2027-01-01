@@ -10,13 +10,13 @@ this.education_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 60.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_15.png[/img]旅途之中，%scholar% 对 %dumbguy%的弱智现象产生了某种兴趣。%scholar_short% 说，给他一些时间，他可以教那个蠢货多学点东西。对 %dumbguy_short% 是否能够长点能耐这件事－某人时常会自信满满－但作为指挥官的你认为某人在所有事情上都会高估自己的能耐。 不仅如此，%scholar_short% 以往的表现显示其性格属于不太禁得起挫折的类型。 因此他这种好为人师的表现也许只是为了填补内心的脆弱和空虚。",
+			Text = "[img]gfx/ui/events/event_15.png[/img]旅途之中，%scholar% 对 %dumbguy%的弱智现象产生了某种兴趣。%scholar_short% 说，给他一些时间，他可以教那个蠢货多学点东西。%dumbguy_short% 会把一只脚迈到另一只脚前面去，有时走得还相当自信。不过你觉得，他的本事大概也就到此为止了。 不仅如此，%scholar_short% 以往的表现显示其性格属于不太禁得起挫折的类型。 因此他这种好为人师的表现也许只是为了满足自己的虚荣心。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "看看你能教些他什么。",
+					Text = "看看你能教他些什么。",
 					function getResult( _event )
 					{
 						return this.Math.rand(1, 100) <= 60 ? "B" : "C";
@@ -41,7 +41,7 @@ this.education_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_15.png[/img]{你发现 %scholar% 和 %dumbguy% 正盯着一团污物。 原来 %scholar_short% 在一块棕色画布上画了一些几何图形，字母，数字，以及一些看着像星座一样的图案。 很显然教学工作已经持续了几个钟头了。 \n\n虽然教鞭依然在手。但 %scholar% 对星座知识的教学工作已经显得有些抓狂了。%dumbguy%，那张蠢脸因为绞尽脑汁而皱成一团，可依旧一问三不知。%scholar% 终于狠狠折断了教鞭然后一脚把自己的教案踏入尘埃。 就是匹马！就是马！%scholar% 抱怨着完全是对马弹琴，长叹一口气，然后随着没完没了的骂声走了。 确实，你也觉得教傻子是个倒霉活。 | 不久你看到 %scholar% 又盯着 %dumbguy% 做事。“仔细数甲虫，别碾死它们”，扮老师的某人恼怒地叮嘱道。%dumbguy% 低头看着自己沾满着昆虫甲壳的碎片的手。 他点头，带着完全理解的表情，开始扯掉剩余活甲虫的腿。于是你从 %scholar% 嘴里听到了从未听过的污言秽语。 | 而后你听见 %scholar% 和 %dumbguy% 正在对吼。 俩人已经面红脖子粗。%dumbguy_short% 说老子就这德行咋地吧，而 %scholar_short% 坚持认为人人都该读书认字。 于是 %dumbguy_short% 干脆一拍屁股不搭理 %scholar_short% 了。 看来这就是这场师生游戏的最后一课了。 | 你发现 %dumbguy% 蹲在小溪边，正盯着自己的在粼粼水波的倒影发呆。 这家伙连发呆都能把自己晒得暴皮。 你赶紧问他出了啥事，他抱怨说 %scholar% 教的玩意儿他根本不能理解，还好 %scholar% 自行停止了这种疯狂行为。 你宽慰 %dumbguy% 说这没什么大不了的，舞刀弄枪并不需要多高的智商。 天生我才必有用，做好自己的本分就行。 那人傻傻一笑，憨劲十足。 你带他回营地后又跑去安慰了 %scholar% 一番。}",
+			Text = "[img]gfx/ui/events/event_15.png[/img]{你发现 %scholar% 和 %dumbguy% 正盯着一块泥地。 原来 %scholar_short% 以这片褐土为画布，在上面画了一些几何图形，字母，数字，以及一些看着像星座一样的图案。 很显然教学工作已经持续了几个钟头了。 \n\n%scholar% 手拿教鞭，发疯似的指着一簇星星，追问那是什么。%dumbguy% 一脸痛苦，猜是只羊。%scholar% 把教鞭折成两截，一脚扬起尘土盖住了所有图案。那是匹马！马！%scholar% 长叹一声，一路骂骂咧咧地走了。你倒觉得那是只螃蟹。 | 不久你看到 %scholar% 又盯着 %dumbguy% 做事。“仔细数甲虫，别碾死它们”，扮老师的某人恼怒地叮嘱道。%dumbguy% 低头看着自己沾满甲虫汁液的双手，上面还粘着点点{虫壳碎片 | 曾经是虫子的甲壳}。 他点头，带着完全理解的表情，开始扯掉剩余活甲虫的腿。于是你从 %scholar% 嘴里听到了从未听过的污言秽语。 | 而后你听见 %scholar% 和 %dumbguy% 正在对吼。 俩人已经面红脖子粗。%dumbguy_short% 说老子就这德行咋地吧，而 %scholar_short% 坚持认为人人都该读书认字。 于是 %dumbguy_short% 干脆一拍屁股不搭理 %scholar_short% 了。 看来这就是这场师生游戏的最后一课了。 | 你发现 %dumbguy% 蹲在小溪边，正盯着自己映在粼粼水波里的倒影发呆。 这家伙连发呆都能把自己晒得暴皮。 你赶紧问他出了啥事，他抱怨说 %scholar% 教的玩意儿他根本不能理解，今天 %scholar% 差点被逼疯，终于决定放弃。 你宽慰 %dumbguy% 说这没什么大不了的，他用不着多聪明，会挥剑射箭就行。毕竟你雇他就是为了这个。他想藏住笑意，水中的倒影却出卖了他。你带他回到营地，让 %scholar% 暂时别再教了。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -59,7 +59,7 @@ this.education_event <- this.inherit("scripts/events/event", {
 			{
 				this.Characters.push(_event.m.Scholar.getImagePath());
 				this.Characters.push(_event.m.DumbGuy.getImagePath());
-				_event.m.Scholar.worsenMood(2.0, "未能教导。" + _event.m.DumbGuy.getName() + "任何事情");
+				_event.m.Scholar.worsenMood(2.0, "没能教会" + _event.m.DumbGuy.getName() + "任何事情");
 
 				if (_event.m.Scholar.getMoodState() < this.Const.MoodState.Neutral)
 				{

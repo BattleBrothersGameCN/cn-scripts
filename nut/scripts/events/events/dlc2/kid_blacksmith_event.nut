@@ -13,7 +13,7 @@ this.kid_blacksmith_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 999999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_97.png[/img]{你正在%townname%的商店间闲逛，忽觉有人在扯你的袖子。转过身来，只见一个孩子，脸上抹得黢黑，两只白亮的眼睛直愣愣地看着你。他问你懂不懂剑。你指了指你腰间的剑鞘。他拍着手说道。%SPEECH_ON%太好了！我为那边的一位铁匠工作，但他去取铁锭了。他要我看守这把特别的剑，但它，嗯，它掉下来了。然后就断了。它自己掉下来，自己断的。你能帮我把它修好吗？%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_97.png[/img]{你正在%townname%的商店间闲逛，忽觉有人在扯你的袖子。转过身来，只见一个孩子，脸上抹得黢黑，两只白亮的眼睛直愣愣地看着你。他问你懂不懂剑。你指了指你腰间鞘里的剑。他拍着手说道。%SPEECH_ON%太好了！我为那边的一位铁匠工作，但他去取铁锭了。他要我看好他正在打造的这把特别的剑，但它，嗯，它掉下来了。然后就断了。它自己掉下来，自己断的。你能帮我把它修好吗？%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Options = [
@@ -84,7 +84,7 @@ this.kid_blacksmith_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "No",
-			Text = "[img]gfx/ui/events/event_97.png[/img]{你让那个孩子滚开。他十有八九是个骗子。说到这里，你检查了一下自己的口袋，确保里面的东西都还在。}",
+			Text = "[img]gfx/ui/events/event_97.png[/img]{你让那个孩子滚开。他十有八九是个狡猾的小扒手。说到这里，你检查了一下自己的口袋，确保里面的东西都还在。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -149,7 +149,7 @@ this.kid_blacksmith_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Bad",
-			Text = "[img]gfx/ui/events/event_97.png[/img]{%other%听到你要让他帮忙，叹了口气。他懒洋洋地走到铁砧前，那砧板长得像一颗大牙，架在细细的铁架子上。铁匠的东西就挂在一面旧铁栏杆改成的专门的墙上，支架向外弯曲，以便更好地固定住要加工的东西。孩子拍了拍手。%SPEECH_ON%不要到处乱碰，帮我修好这个就行了。%SPEECH_OFF%%other%摸不着头脑地转了一圈，把铁砧的腿儿给踢倒了。铁砧眼看就要歪倒，孩子赶紧跑过去扶住它，只希望今天能别再惹上别的麻烦了。巨大的重量把孩子拍扁在了卵石路上，他四脚朝天，就像是一只被拇指压扁的蟋蟀。你从远处看到了这一切，赶紧示意雇佣兵回来，免得惹上麻烦。趁着刚刚开始有人注意，他赶紧溜走了。他耸了耸肩说。%SPEECH_ON%我们没做错什么，对吧、长官？%SPEECH_OFF%你点了点头。}",
+			Text = "[img]gfx/ui/events/event_97.png[/img]{%other%听到你要让他帮忙，叹了口气。他懒洋洋地走到铁砧前，那铁砧长得像一颗大牙，架在细细的铁架子上。铁匠的东西就挂在一面用旧铁栏杆临时搭成的墙上，支架向外弯曲，以便更好地固定住要加工的东西。孩子拍了拍手。%SPEECH_ON%不要到处乱碰，帮我修好这个就行了。%SPEECH_OFF%%other%一头雾水地转过身，话音未落，就碰掉了铁砧的一条支腿。铁砧眼看就要歪倒，孩子赶紧跑过去扶住它，只希望今天能别再惹上别的麻烦了。巨大的重量把孩子拍扁在了卵石路上，他四脚朝天，就像是一只被拇指压扁的蟋蟀。你从远处看到了这一切，赶紧吹口哨叫雇佣兵回来，免得惹上麻烦。趁着刚刚开始有人注意，他赶紧溜走了。他耸了耸肩说。%SPEECH_ON%我们可什么都没干，对吧，长官？%SPEECH_OFF%你点了点头。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -182,13 +182,13 @@ this.kid_blacksmith_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Juggler",
-			Text = "[img]gfx/ui/events/event_97.png[/img]{你怀疑那耍杂技的并不是真的打算去帮那孩子的忙，你看到他将匕首和斧头扔向空中，人们欢声雀跃起来。看到人群聚拢过来，他把帽子放在卵石路上，继续着他的表演。他们投了很多硬币，等到他做出了空接五个棒子的终极表演时，现场的掌声更是震耳欲聋。他欠身鞠躬，拿起了帽子，匆匆忙忙地走了回来。%SPEECH_ON%我干的不错吧，长官？%SPEECH_OFF%你点点头，问起那个男孩断掉的剑。他擦了擦额头上的汗水。%SPEECH_ON%什么，长官？你说让我归队吗？是，长官，我马上归队。%SPEECH_OFF%你撅起了嘴唇，向铁匠铺看去，那小男孩正趴在一块铁砧上，被刚回来的铁匠抽得噼啪作响。}",
+			Text = "[img]gfx/ui/events/event_97.png[/img]{你怀疑那耍杂技的并不是真的打算去帮那孩子的忙，果然，你看到他将匕首和斧头扔向空中，人们欢声雀跃起来。看到人群聚拢过来，他把帽子放在卵石路上，继续着他的表演。他们投了很多硬币，等到他做出了同时抛接五把钉锤的终极表演时，现场的掌声更是震耳欲聋。他欠身鞠躬，拿起了帽子，匆匆忙忙地走了回来。%SPEECH_ON%我干得不错吧，长官？%SPEECH_OFF%你点点头，问起那个男孩断掉的剑。他擦了擦额头上的汗水。%SPEECH_ON%什么，长官？你说让我归队吗？是，长官，我马上归队。%SPEECH_OFF%你撅起了嘴唇，向铁匠铺看去，那小男孩正趴在一块铁砧上，被刚回来的铁匠用皮带抽得噼啪作响。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "为了表演而表演。",
+					Text = "好歹也看了场好戏。",
 					function getResult( _event )
 					{
 						return 0;
@@ -222,7 +222,7 @@ this.kid_blacksmith_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Apprentice",
-			Text = "[img]gfx/ui/events/event_97.png[/img]{年轻的学徒%apprentice%被派去给那孩子帮忙。他慢悠悠地走到铁匠台前，开始用他的方法帮助这个孩子。他所做的远超过了帮忙的程度：他用一种比当初还要结实的方法把剑重新拼合了起来。铁匠回来后发现了这件作品，几乎是哀求着，想知道背后的奥秘。%apprentice%笑着说。%SPEECH_ON%你把这把剑给我，我就把师父传给我的秘诀告诉你。%SPEECH_OFF%连你都不知道这学徒还掌握了这种学问，这家伙可真是一块行走的海绵。和铁匠的交易完成后，双方皆大欢喜地离开了。}",
+			Text = "[img]gfx/ui/events/event_97.png[/img]{年轻的学徒%apprentice%被派去给那孩子帮忙。他慢悠悠地走到铁匠台前，开始用他的方法帮助这个孩子。他所做的远超过了帮忙的程度：他把断剑重新接好，竟比原先还要结实。铁匠回来后发现了这件作品，几乎是哀求着，想知道背后的奥秘。%apprentice%笑着说。%SPEECH_ON%你把这把剑给我，我就把师父传给我的秘诀告诉你。%SPEECH_OFF%连你都不知道这学徒还掌握了这种学问，这家伙可真是一块行走的海绵。和铁匠的交易完成后，双方皆大欢喜地离开了。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -240,7 +240,7 @@ this.kid_blacksmith_event <- this.inherit("scripts/events/event", {
 			function start( _event )
 			{
 				this.Characters.push(_event.m.Apprentice.getImagePath());
-				_event.m.Apprentice.improveMood(1.0, "得以发挥了他的铁匠技术");
+				_event.m.Apprentice.improveMood(1.0, "施展了自己的打铁手艺");
 
 				if (_event.m.Apprentice.getMoodState() > this.Const.MoodState.Neutral)
 				{
@@ -263,7 +263,7 @@ this.kid_blacksmith_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Killer",
-			Text = "[img]gfx/ui/events/event_97.png[/img]{你让杀人犯%killer%去帮帮这个孩子。这人笑着答应了，那孩子却直觉似的感到不舒服。他往后退了几步，挥手示意自己不需要帮忙了。%SPEECH_ON%不用了先生，我没问题的。谢……谢谢你。毕竟，男子汉要学会自己承担责任，对吧？%SPEECH_OFF%杀人犯微笑着蹲了下来，把手指按在了孩子的脸颊上。%SPEECH_ON%对，孩子，没错。男子汉会做好自己分内的事。%SPEECH_OFF%你觉得有些过了，让%killer%去清点库存。他摸了摸孩子的头，起身离开了。孩子赶快跑走了，又拿着一把匕首跑了回来。%SPEECH_ON%请，收下这个吧。不要让这个家伙再靠近我了，先生。说好了？我不想再跟他打交道，哪怕现在就挨铁匠抽也不要见到他了。你收下武器，不要让他靠近我。成交？成交了，对吧？收下它吧！%SPEECH_OFF%你觉得这个孩子似乎是第一次进行这种交易，或者说这是他第一次觉得自己的生命受到了威胁。无论如何，你收下了匕首。孩子松了一口气，回到锻炉前继续工作，时不时的观察着周围。}",
+			Text = "[img]gfx/ui/events/event_97.png[/img]{你让杀人犯%killer%去帮帮这个孩子。这人笑着答应了，那孩子却直觉似的感到不舒服。他往后退了几步，挥手示意自己不需要帮忙了。%SPEECH_ON%不用了先生，我没问题的。谢……谢谢你。毕竟，男子汉要学会自己承担责任，对吧？%SPEECH_OFF%杀人犯微笑着蹲了下来，把拇指按在了孩子的脸颊上，久久不挪开。%SPEECH_ON%对，孩子，没错。男子汉会做好自己分内的事。%SPEECH_OFF%你觉得有些过了，让%killer%去清点库存。他摸了摸孩子的头，起身离开了。孩子赶快跑走了，又拿着一把匕首跑了回来。%SPEECH_ON%请，收下这个吧。不要让这个家伙再靠近我了，先生。说好了？我不想再跟他打交道，哪怕现在就挨铁匠抽也不要见到他了。你收下武器，不要让他靠近我。成交？成交了，对吧？收下它吧！%SPEECH_OFF%你觉得这个孩子似乎是第一次进行这种交易，或者说这是他第一次觉得自己的生命受到了威胁。无论如何，你收下了匕首。孩子松了一口气，回到锻炉前继续工作，还不时回过头去张望。}",
 			Image = "",
 			List = [],
 			Characters = [],

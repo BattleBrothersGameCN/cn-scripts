@@ -38,7 +38,7 @@ this.herbs_along_the_way_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "%terrainImage%似乎这些草药不仅没有危害，甚至在处理兄弟们身上一些麻烦的疾病时很有效。%volunteer%的感冒好多了，%otherguy% 的胃痛也减轻了不少。 在你自己尝试的时候，你甚至看见了一个小东西扭动着从你的大拇指中钻出来。神奇！",
+			Text = "%terrainImage%似乎这些草药不仅没有危害，甚至在处理兄弟们身上一些麻烦的疾病时很有效。%volunteer%的感冒好多了，%otherguy% 的胃痛也减轻了不少。 在你自己尝试的时候，你甚至看见了一根木刺自己从拇指里一点点钻了出来。神奇！",
 			Image = "",
 			List = [],
 			Options = [
@@ -67,12 +67,12 @@ this.herbs_along_the_way_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_18.png[/img]一个伙计开始呕吐起来，而另一个开始拉肚子。 尝试这种草药似乎是一个错误的决定。%volunteer% 勇敢地吃下了大量的这种奇怪的植物，然后，这么说吧，你看见他又吐又泄地排出来的东西多得吓人，“人的身体里能容纳这么多东西吗？”,搞不懂。",
+			Text = "[img]gfx/ui/events/event_18.png[/img]上头吐，下头拉。 尝试这种草药似乎是一个错误的决定。%volunteer% 自告奋勇吃下了这种神秘的植物，然后，这么说吧，你看见他又吐又泻地排出来的东西多得吓人，“人的身体里能容纳这么多东西吗？”真是不可思议。",
 			Image = "",
 			List = [],
 			Options = [
 				{
-					Text = "额。",
+					Text = "呕……",
 					function getResult( _event )
 					{
 						return 0;

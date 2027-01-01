@@ -9,7 +9,7 @@ this.grand_diviner_racial <- this.inherit("scripts/skills/skill", {
 	function create()
 	{
 		this.m.ID = "racial.grand_diviner";
-		this.m.Name = "占卜师之怒";
+		this.m.Name = "大先知之怒";
 		this.m.Description = "";
 		this.m.Icon = "skills/status_effect_161.png";
 		this.m.IconMini = "status_effect_161_mini";

@@ -5,7 +5,7 @@ this.padded_leather <- this.inherit("scripts/items/armor/armor", {
 		this.armor.create();
 		this.m.ID = "armor.body.padded_leather";
 		this.m.Name = "填充皮甲";
-		this.m.Description = "一件加固有皮革配件，提高了防护能力的填充外套。";
+		this.m.Description = "一件带衬垫的束腰外衣，另加皮革部件以增强防护。";
 		this.m.SlotType = this.Const.ItemSlot.Body;
 		this.m.IsDroppedAsLoot = true;
 		this.m.ShowOnCharacter = true;

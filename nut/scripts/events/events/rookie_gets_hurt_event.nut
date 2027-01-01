@@ -9,7 +9,7 @@ this.rookie_gets_hurt_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 40.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_22.png[/img]战斗结束后，你发现 %noncombat% 跪在地上，身体随着他护理自己的伤口而来回颤抖。 你听见一阵介于低沉抽泣与放声大哭之间的哭声。 你走近他，问他他还好吗。 他摇摇头，解释说这是他第一次经历真正的血腥搏杀。 这种事不是他所期望的，而他也不确定他能否继续坚持下去。",
+			Text = "[img]gfx/ui/events/event_22.png[/img]战斗结束后，你发现 %noncombat% 跪在地上，身体随着他护理自己的伤口而来回颤抖。 你听见响亮的呻吟中夹杂着压抑的抽泣。 你走近他，问他还好吗。 他摇摇头，解释说这是他第一次经历真正的血腥搏杀。 这种事不是他所期望的，而他也不确定他能否继续坚持下去。",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -45,7 +45,7 @@ this.rookie_gets_hurt_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "只有钢铁才能铸就钢铁。",
+					Text = "铁磨铁，越磨越利。",
 					function getResult( _event )
 					{
 						return 0;
@@ -121,7 +121,7 @@ this.rookie_gets_hurt_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_22.png[/img]他环顾四周，看着尸体，看着土地，看着天空。 他点头站了起来。 在回营地之前，他为你说的话向你表示感谢。%SPEECH_ON%谢谢你，队长。我会干得更好去隐藏我的恐惧的。%SPEECH_OFF%你点头回敬他一个简洁的微笑，然后把拳头放在胸前。%SPEECH_ON%把恐惧埋在心底，别让其他人发现。 战胜秘诀的一半就是让你的敌人以为你要比他们更加凶残。 没人能做到无所畏惧，但暂时假装英勇无畏并没有那么难。%SPEECH_OFF%他再次点头，然后转身回到营地，这次，他的头抬得比以前更高了。",
+			Text = "[img]gfx/ui/events/event_22.png[/img]他环顾四周，看着尸体，看着土地，看着天空。 他点头站了起来。 在回营地之前，他为你说的话向你表示感谢。%SPEECH_ON%谢谢你，队长。我会把自己的恐惧藏得更好。%SPEECH_OFF%你点头回敬他一个简洁的微笑，然后把拳头放在胸前。%SPEECH_ON%把恐惧埋在心底，别让其他人发现。 能让敌人觉得你比他们还疯，这场仗就赢了一半。 没人能做到无所畏惧，但暂时假装英勇无畏并没有那么难。%SPEECH_OFF%他再次点头，然后转身回到营地，这次，他的头抬得比以前更高了。",
 			Image = "",
 			List = [],
 			Characters = [],

@@ -9,7 +9,7 @@ this.oathbreaker_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 999999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_180.png[/img]{你发现一个身处消沉状态的人：一方面，他身披华丽的盔甲，看上去像是一个坐在马背上，准备参加盛大锦标赛的骑士。另一方面，他躺在地上，腿交叉晃动，陷入了醉酒的迷糊状态，他的手臂伸出去，仿佛搂着朋友的肩膀，但实际上只能感受到泥土的慰藉。%SPEECH_ON%我请求你，旅行者，购买我的盔甲和武器，留下适合它们的价值，这样我就可以用另一种方式来寻求救赎，因为战斗对我已经没有意义了，我更愿意花钱来向年轻的安塞姆示好，而不是用剑来解决问题，但愿旧神会惩罚我说出这些话，但我还是要说！%SPEECH_OFF% 他似乎在以9000克朗的价格出售他的武器和盔甲。}",
+			Text = "[img]gfx/ui/events/event_180.png[/img]{你遇到一个看起来颇为矛盾的人。一方面，他身披华丽的盔甲，看上去像是一个坐在马背上，准备在盛大比武会上持枪对决的骑士。另一方面，他躺在地上，腿交叉晃动，陷入了醉酒的迷糊状态，他的手臂伸出去，仿佛搂着朋友的肩膀，但实际上只能感受到泥土的慰藉。%SPEECH_ON%我请求你，旅行者，购买我的盔甲和武器，照它们应有的身价给我些克朗，好让我另寻救赎。这世上我该走的路跟舞刀弄剑已经没什么关系了。我，嗝，宁愿花钱买来小安瑟姆的恩宠，也不愿再靠挥剑去争取。就算旧神要为我把这话说出口而降罪于我，我也要说！%SPEECH_OFF%要是你没听错他的醉话，他似乎打算把武器和盔甲卖上9,000克朗。}",
 			Image = "",
 			List = [],
 			Options = [
@@ -48,7 +48,7 @@ this.oathbreaker_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "BuyArmor",
-			Text = "[img]gfx/ui/events/event_180.png[/img]{你蹲下来，手里拿着克朗的钱袋。%SPEECH_ON%脱下来。%SPEECH_OFF%男人点点头，开始脱掉盔甲，蠕动身体，不时地嗅嗅。他将所有东西都拿了出来，还有盔甲。你把它们拿走放进了库存中，然后按约定给出了钱。他用手指紧紧握住钱袋，像蜘蛛一样卷起猎物，醉醺醺的眼睛左右扫视。他起身退开。你有一种感觉，他用那笔钱得不到他所期待的救赎。%randombrother%向你的肩膀上拍了拍。%SPEECH_ON%别想他了，队长。在这个世界上有些人你就是不想成为遗忘他们的最后一个人，明白吗?%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_180.png[/img]{你蹲下来，手里拿着装满克朗的钱袋。%SPEECH_ON%脱下来。%SPEECH_OFF%男人点点头，开始脱掉盔甲，扭动着身子从盔甲里钻出来，不时抽抽鼻子。他把所有东西连同盔甲一并递了过来。你把它们拿走放进了库存中，然后按约定给出了钱。他的手指紧紧抓住钱袋，像蜘蛛腿缠卷猎物般反复摩挲，醉醺醺的眼睛左右扫视。他站起身，一瘸一拐地走了。你有一种感觉，他用那笔钱得不到他所期待的救赎。%randombrother%把手搭在你肩上。%SPEECH_ON%别想他了，队长。这世上有些人，你可不想等别人全把他忘了，自己却还记着他，明白吗？%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -108,7 +108,7 @@ this.oathbreaker_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "Oathtaker",
-			Text = "[img]gfx/ui/events/event_183.png[/img]{不是施舍，而是伸出援助之手。%SPEECH_ON%先生，年轻的安瑟姆深知守誓绝非易事。犯错是人之常情，而活着就要犯错，犯错就是活着。你认为蹲在泥巴里是一种错误吗？你认为你的失败能用金钱来弥补吗？%SPEECH_OFF%这个人抬起头来。他问你是否也认识年轻的安瑟姆。他仍然没有握住你的手，所以你握住他的手，拉他站起来。%SPEECH_ON%守誓者，你认为是谁派我来的呢？%SPEECH_OFF%这个人愣了一秒钟，惊异地望着你。然后他露出了灿烂的微笑，热情地给了你一个坚定的拥抱，把你和战团一起拥抱在一起。无论守誓者在世界的哪个角落，他都不会孤单，这是安瑟姆年轻时的第一条信息。}",
+			Text = "[img]gfx/ui/events/event_183.png[/img]{你没掏钱施舍，倒是向他伸出了一只手。%SPEECH_ON%先生，小安瑟姆深知，再怎样的誓言也没人能永远遵守。犯错就是活着，活着就会犯错。你认为蹲在泥巴里是一种错误吗？你认为你的失败能用金钱来弥补吗？%SPEECH_OFF%这个人抬起头来。他问你是否也认识小安瑟姆。他仍然没有握住你的手，所以你握住他的手，拉他站起来。%SPEECH_ON%执誓者，你认为是谁派我来的呢？%SPEECH_OFF%这个人愣了一秒钟，惊异地望着你。然后他露出了灿烂的微笑，紧紧地抱住你，仿佛整个战团也被他一并拥入怀中。无论执誓者在世界的哪个角落，他都不会孤单，这是小安瑟姆最初的教诲。}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -133,8 +133,8 @@ this.oathbreaker_event <- this.inherit("scripts/events/event", {
 				_event.m.Dude.setStartValuesEx([
 					"paladin_background"
 				]);
-				_event.m.Dude.setTitle("誓言破坏者");
-				_event.m.Dude.getBackground().m.RawDescription = "和大多数人类似，%name%所在的地方可谓一片狼藉。他嘴边挂着麦酒，耳里充满污垢，身上多少还有点屎尿。但他心里仍然是个守誓者，能在小安瑟姆的恩典下重回信仰，这绝非寻常。当然，他仍然会将啤酒和信仰联系在一起，但现在情况特殊，个人的恶习可以被原谅，特别是愿意杀死执誓者的人。";
+				_event.m.Dude.setTitle("·破誓者");
+				_event.m.Dude.getBackground().m.RawDescription = "和许多人一样，%name%被发现时落魄不堪。他嘴边挂着麦酒，耳里充满污垢，身上多少还有点屎尿。但他心里仍然是个执誓者，能在小安瑟姆的恩典下重回信仰，这绝非寻常。当然，往后他仍会一手端着麦酒，一手捧着信仰。不过，偶尔也得容人有点恶习，尤其当这个人和你一样热衷于斩杀渡誓者的时候。";
 				_event.m.Dude.getBackground().buildDescription(true);
 				_event.m.Dude.m.PerkPoints = 0;
 				_event.m.Dude.m.LevelUps = 0;

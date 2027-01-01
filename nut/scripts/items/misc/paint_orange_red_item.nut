@@ -4,8 +4,8 @@ this.paint_orange_red_item <- this.inherit("scripts/items/item", {
 	{
 		this.item.create();
 		this.m.ID = "misc.paint_orange_red";
-		this.m.Name = "橘红色涂料";
-		this.m.Description = "红色和黄色涂料。可以涂在常见的头盔上。";
+		this.m.Name = "橙红双色涂料";
+		this.m.Description = "橙色和红色两桶涂料。可以涂在常见的头盔上。";
 		this.m.Icon = "consumables/paint_yellow_red.png";
 		this.m.SlotType = this.Const.ItemSlot.None;
 		this.m.ItemType = this.Const.Items.ItemType.Usable;

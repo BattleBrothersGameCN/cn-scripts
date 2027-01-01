@@ -108,7 +108,7 @@ this.armor_upgrade <- this.inherit("scripts/items/item", {
 			id = 15,
 			type = "text",
 			icon = "ui/icons/plus.png",
-			text = "装有一件可替换的盔甲附件，替换附件会导该附件损毁"
+			text = "装有可替换的盔甲附件。替换时，原有附件将被销毁"
 		});
 	}
 

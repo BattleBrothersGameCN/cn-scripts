@@ -7,7 +7,7 @@ this.heraldic_armor <- this.inherit("scripts/items/armor/armor", {
 		this.armor.create();
 		this.m.ID = "armor.body.heraldic_armor";
 		this.m.Name = "纹章链铠";
-		this.m.Description = "一件加强有肩甲、附加金属板和铆接皮甲的长身链甲，外罩一件贵族家族代表色的罩衣。";
+		this.m.Description = "一件长身链甲，另加肩甲、金属板和铆钉皮甲增强防护，外穿印有贵族家族代表色的罩衣。";
 		this.m.SlotType = this.Const.ItemSlot.Body;
 		this.m.IsDroppedAsLoot = true;
 		this.m.ShowOnCharacter = true;

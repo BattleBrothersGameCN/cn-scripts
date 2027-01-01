@@ -7,7 +7,7 @@ this.knowledge_potion_effect <- this.inherit("scripts/skills/injury/injury", {
 		this.injury.create();
 		this.m.ID = "effects.knowledge_potion";
 		this.m.Name = "强化学习";
-		this.m.Description = "多亏了一种被委婉地称为“知识药水”的混合物，这个角色的认知功能，特别是他的记忆和学习能力，和他表现出的紧张多动倾向一同得到了增强。";
+		this.m.Description = "多亏了一种被委婉地称为“知识药水”的混合物，该角色的认知能力显著增强，特别是他的记忆和学习能力。顺带一提，神经性抽搐也更频繁了。";
 		this.m.Icon = "skills/status_effect_94.png";
 		this.m.Type = this.m.Type | this.Const.SkillType.StatusEffect | this.Const.SkillType.DrugEffect;
 		this.m.IsHealingMentioned = false;

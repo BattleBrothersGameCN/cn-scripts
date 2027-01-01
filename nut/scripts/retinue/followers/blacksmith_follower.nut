@@ -5,11 +5,11 @@ this.blacksmith_follower <- this.inherit("scripts/retinue/follower", {
 		this.follower.create();
 		this.m.ID = "follower.blacksmith";
 		this.m.Name = "铁匠";
-		this.m.Description = "佣兵擅长破坏武器摧毁铠甲，论起维修保养却是外行。铁匠可以高效快速地完成这些繁琐工作，甚至能修复一些本要报废的装备。";
+		this.m.Description = "佣兵弄坏自己的武器铠甲倒很在行，说到保养却全是外行。铁匠可以高效快速地完成这些繁琐工作，甚至能修复一些本要报废的装备。";
 		this.m.Image = "ui/campfire/blacksmith_01";
 		this.m.Cost = 3000;
 		this.m.Effects = [
-			"即使因死亡导致装备损坏或遗失，也能回收你手下所有穿戴的装备。",
+			"回收队员身上穿戴的所有装备，包括损坏的装备和因队员阵亡而遗失的装备",
 			"提升20%的修理速度。",
 			"工具消耗减少20%"
 		];

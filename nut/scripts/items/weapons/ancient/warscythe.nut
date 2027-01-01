@@ -5,7 +5,7 @@ this.warscythe <- this.inherit("scripts/items/weapons/weapon", {
 		this.weapon.create();
 		this.m.ID = "weapon.warscythe";
 		this.m.Name = "战镰";
-		this.m.Description = "一条装有锋利弯刃的长杆，用于从远处横扫敌人的纵深。";
+		this.m.Description = "一根装有锋利弯刃的长杆，能从远处横扫，给敌人留下深深的伤口。";
 		this.m.Categories = "长柄武器，双手持";
 		this.m.IconLarge = "weapons/melee/warscythe_01.png";
 		this.m.Icon = "weapons/melee/warscythe_01_70x70.png";

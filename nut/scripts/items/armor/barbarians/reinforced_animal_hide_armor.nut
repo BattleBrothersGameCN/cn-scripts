@@ -5,7 +5,7 @@ this.reinforced_animal_hide_armor <- this.inherit("scripts/items/armor/armor", {
 		this.armor.create();
 		this.m.ID = "armor.body.reinforced_animal_hide_armor";
 		this.m.Name = "强化兽皮甲";
-		this.m.Description = "一件在厚皮革上加强有链甲和金属鳞片的兽皮甲。";
+		this.m.Description = "一件用厚皮革拼制的兽皮甲，又加上链甲和金属鳞片以增强防护。";
 		this.m.SlotType = this.Const.ItemSlot.Body;
 		this.m.IsDroppedAsLoot = true;
 		this.m.ShowOnCharacter = true;

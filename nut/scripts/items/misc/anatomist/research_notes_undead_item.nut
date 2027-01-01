@@ -5,7 +5,7 @@ this.research_notes_undead_item <- this.inherit("scripts/items/item", {
 		this.item.create();
 		this.m.ID = "misc.research_notes_undead";
 		this.m.Name = "亡灵样本图鉴";
-		this.m.Description = "一本写满了民间故事、验尸记录、尸检笔记和一个所谓的亡灵巫师的疯狂涂鸦的笔记簿，你们对不死亡灵所知的一切尽数记载其中。";
+		this.m.Description = "一本账簿，塞满了民间传说、验尸报告、解剖笔记，还有一个据说是死灵法师的人留下的疯癫涂鸦。你们关于亡灵的全部知识都记在了里面。";
 		this.m.Icon = "misc/inventory_anatomists_book_02.png";
 		this.m.SlotType = this.Const.ItemSlot.None;
 		this.m.ItemType = this.Const.Items.ItemType.Misc | this.Const.Items.ItemType.Quest;
@@ -54,7 +54,7 @@ this.research_notes_undead_item <- this.inherit("scripts/items/item", {
 			id = 11,
 			type = "text",
 			icon = "ui/icons/papers.png",
-			text = "记录着战团对不死亡灵的研究成果"
+			text = "记录着战团对亡灵的研究成果"
 		});
 		local buffAcquisitions = [
 			{

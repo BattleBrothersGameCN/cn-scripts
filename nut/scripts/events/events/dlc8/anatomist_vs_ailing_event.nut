@@ -10,7 +10,7 @@ this.anatomist_vs_ailing_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 9999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_05.png[/img]{%ailing% 这个身体欠佳的佣兵盯着篝火蜷缩在一起。他已经病了一段时间，看起来情况并没有好转。然而，%anatomist%解剖学家建议他可能能够调制一种解药，一种他可以服用来增强身体和治愈自己的药剂。%SPEECH_ON%我看过它很多次。现在，有一个问题：所需的成分不是我们当前所在的地方所产，但是我对这方面的知识已经足够丰富，我可以轻松找到合适的替代品。%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_05.png[/img]{体虚多病的佣兵%ailing%蜷着身子，盯着篝火。他已经病了一段时间，看起来情况并没有好转。不过，解剖学家%anatomist%说自己兴许能给他配出一种药剂，让他喝下去强身治病。%SPEECH_ON%我亲眼见过这种药奏效，好多回了。眼下只有一个问题，这一带不出产所需的药材。不过我读过不少相关的书，要找合适的替代品易如反掌。%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -54,13 +54,13 @@ this.anatomist_vs_ailing_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "B",
-			Text = "[img]gfx/ui/events/event_05.png[/img]{你让%anatomist%去做他的工作，不管那是什么。解剖师和%ailing%消失在帐篷里一段时间。当战团准备继续前进时，%ailing%变成了一个新人。他有了新的能量，并且步履轻盈。%anatomist%拿着他的笔记本出来写笔记。%SPEECH_ON%结果很好，真的很好。%SPEECH_OFF%你好奇地问他到底做了什么。他从专注中醒来，瞪着你，然后把笔记本转开，不让你看。他继续自言自语。%SPEECH_ON%最好的结果？不，我不能写出最好的结果。他可能会遭受一些点滴的后遗症。%SPEECH_OFF%嗯。希望%ailing%只是被治愈了，就这样吧。}",
+			Text = "[img]gfx/ui/events/event_05.png[/img]{你让%anatomist%去做他的工作，不管那是什么。解剖学家和%ailing%消失在帐篷里一段时间。当战团准备继续前进时，%ailing%已经判若两人。他精神焕发，步履轻快。%anatomist%一边出来，一边往本子上记着什么。%SPEECH_ON%结果很好，真的很好。%SPEECH_OFF%你好奇地问他到底做了什么。他回过神来，瞪着你，然后把笔记本转开，不让你看。他继续自言自语。%SPEECH_ON%效果最佳？不，可不能写最佳。他说不定还会出现一些，怎么说呢，有点出人意料的反应。%SPEECH_OFF%嗯。希望%ailing%只是被治愈了，就这样吧。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "让我们回到路上 then.",
+					Text = "那就继续上路吧。",
 					function getResult( _event )
 					{
 						return 0;
@@ -75,7 +75,7 @@ this.anatomist_vs_ailing_event <- this.inherit("scripts/events/event", {
 					{
 						id = 10,
 						icon = "ui/traits/trait_icon_59.png",
-						text = _event.m.Ailing.getName() + "不再患病。"
+						text = _event.m.Ailing.getName() + "不再虚弱。"
 					}
 				];
 				local healthBoost = this.Math.rand(2, 4);
@@ -93,7 +93,7 @@ this.anatomist_vs_ailing_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_05.png[/img]{你让 %anatomist% 继续。 他和 %ailing% 离开了一段时间，一起走进了一个帐篷。几个小时过去了，战团应该尽快回归道路。你走过去进了帐篷，%ailing%躺在铺位上，手臂交叉在头上，腿弯曲在膝盖上。他满身是汗，时不时地左右扭头，%anatomist%在他身边做笔记。%SPEECH_ON%看起来手术并没有像预期的那样顺利，但是即使是意外结果也能包含重要的信息。%SPEECH_OFF%你愤怒地问这个人能不能活下来，解剖学家点点头。%SPEECH_ON%他可能会有一些幻觉，但最终他还是会成为一个正常的人，也就是一个有呼吸的动物——不好意思，是一个有呼吸的人。%SPEECH_OFF%}",
+			Text = "[img]gfx/ui/events/event_05.png[/img]{你准许%anatomist%动手。他和%ailing%离开众人，一起进了帐篷。几个小时过去了，战团也快该上路了。你走过去进了帐篷，%ailing%躺在铺位上，手臂交叉在头上，双膝屈起。他满身是汗，不停地左右扭头，%anatomist%在他身边做笔记。%SPEECH_ON%看起来手术并没有像预期的那样顺利，但是即使是意外结果也能包含重要的信息。%SPEECH_OFF%你愤怒地问这个人能不能活下来，解剖学家点点头。%SPEECH_ON%他也许会产生一阵子妄想，但到头来，依然会是只喘着气的动物——抱歉，是个喘着气的人。%SPEECH_OFF%}",
 			Image = "",
 			List = [],
 			Characters = [],
@@ -113,7 +113,7 @@ this.anatomist_vs_ailing_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/traits/trait_icon_59.png",
-					text = _event.m.Ailing.getName() + "不再患病。"
+					text = _event.m.Ailing.getName() + "不再虚弱。"
 				});
 
 				if (!_event.m.Ailing.getSkills().hasSkill("trait.paranoid"))
@@ -134,13 +134,13 @@ this.anatomist_vs_ailing_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "D",
-			Text = "[img]gfx/ui/events/event_05.png[/img]{你决定任由解剖学家进行操作，希望%ailing%能迅速恢复。随着时间的流逝，你需要让战团重新上路，%anatomist%还没有走出帐篷。你过去偷看。\n\n你发现解剖学家坐在旁边的凳子上。他一只手搭在桌子上，手在疯狂地记笔记。他的另一只手松弛在两腿之间，拇指和手指时而按在一起，做着奇怪的捏合手势，似乎在数秒数。你的目光转向%ailing%，他正坐在床上，腿伸出床沿，脚踩在地上。他抬起头看着你。%SPEECH_ON%嗨，队长，我现在感觉好多了，非常非常好。准备好...征服世界了。%SPEECH_OFF%这个人站起身来，猛击胸口，但声音并没有提高。%SPEECH_ON%我们继续上路吧？%SPEECH_OFF%他走出帐篷，当帐篷飘动关闭时，%anatomist%停止写作，放下鹅毛笔。他点点头。%SPEECH_ON%手术很成功。他已经不再生病了。不但这样，他的身体更健康了。%SPEECH_OFF%那还有其他变化？这不是你想看到的语言。你将不得不密切关注这个人，看看他到底有什么变化。}",
+			Text = "[img]gfx/ui/events/event_05.png[/img]{你决定任由解剖学家进行操作，希望%ailing%能迅速恢复。眼看到了战团该上路的时候，%anatomist%还没有走出帐篷。你过去偷看。\n\n你发现解剖学家坐在旁边的凳子上。他一条胳膊搭在桌上，手里奋笔疾书。他的另一只手松弛在两腿之间，拇指和手指时而按在一起，做着奇怪的捏合手势，似乎在掐算时间。你的目光转向%ailing%，他正坐在床上，腿伸出床沿，脚踩在地上。他抬起头看着你。%SPEECH_ON%嗨，队长，我现在感觉好多了，非常非常好。准备好……征服世界了。%SPEECH_OFF%他一跃而起，猛击胸口，但声音并没有提高。%SPEECH_ON%我们继续上路吧？%SPEECH_OFF%他走出帐篷，帐帘刚一落下，%anatomist%就停了笔，放下鹅毛笔。他点点头。%SPEECH_ON%手术很成功。他已经不再生病了。他痊愈了，还不止如此。%SPEECH_OFF%还不止如此？这可不是你眼下想听到的话。你得留意着这人，看看他身上究竟发生了什么变化。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "不再进行实验了，解剖学家。",
+					Text = "解剖学家，别再做实验了。",
 					function getResult( _event )
 					{
 						return 0;
@@ -154,7 +154,7 @@ this.anatomist_vs_ailing_event <- this.inherit("scripts/events/event", {
 				this.List.push({
 					id = 10,
 					icon = "ui/traits/trait_icon_59.png",
-					text = _event.m.Ailing.getName() + "不再患病。"
+					text = _event.m.Ailing.getName() + "不再虚弱。"
 				});
 				local new_traits = [
 					"scripts/skills/traits/bloodthirsty_trait",
@@ -194,13 +194,13 @@ this.anatomist_vs_ailing_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "E",
-			Text = "[img]gfx/ui/events/event_05.png[/img]{你告诉队医%anatomist%不需要。%ailing%足够坚强可以自行康复。解剖学家叹了口气。你感觉到他没有真正的兴趣去帮助这个佣兵，只是对他进行实验感兴趣。%SPEECH_ON%伟大的进步只能伴随着巨大的风险而来，队长。%SPEECH_OFF%他说着走了，他的旧书上被他的羽毛笔勾画着一个名字。}",
+			Text = "[img]gfx/ui/events/event_05.png[/img]{你回绝了%anatomist%。%ailing%身子骨够硬，自己就能好起来。解剖学家叹了口气。你觉得他没打算真帮这个佣兵，只是想拿他做实验。%SPEECH_ON%伟大的进步只能伴随着巨大的风险而来，队长。%SPEECH_OFF%他丢下这句话就走了，边走边用鹅毛笔从一本大部头里划掉了一个名字。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "关于击打您的拳头...",
+					Text = "我这拳头倒是马上就要挺进你的……",
 					function getResult( _event )
 					{
 						return 0;

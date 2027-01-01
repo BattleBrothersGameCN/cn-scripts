@@ -7,7 +7,7 @@ this.player_is_rich_event <- this.inherit("scripts/events/event", {
 		this.m.Cooldown = 100.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_04.png[/img]一段时间之后，你挣了很大一笔钱。 虽然你仍然保持战利品箱妥善保管，但是你却注意到一些兄弟的贪婪心随着待在战团里的时间的延长而日益膨胀。 最近你开始听见一些关于伙计们要求涨薪的传言。",
+			Text = "[img]gfx/ui/events/event_04.png[/img]一段时间之后，你挣了很大一笔钱。 虽然你把军费牢牢锁在箱子里，但是你却注意到一些兄弟的贪婪心随着待在战团里的时间的延长而日益膨胀。 最近你开始听见一些关于伙计们要求涨薪的传言。",
 			Image = "",
 			List = [],
 			Options = [
@@ -76,13 +76,13 @@ this.player_is_rich_event <- this.inherit("scripts/events/event", {
 		});
 		this.m.Screens.push({
 			ID = "C",
-			Text = "[img]gfx/ui/events/event_05.png[/img]在任何人发表意见的之前，你站到了战团面前，大声宣布不会有涨薪。 就你而言，在场的每个人都签了合同。 任何人对涨薪的要求只能基于他的资历，而这只能通过最适合佣兵来做的一件事来达成：杀戮。",
+			Text = "[img]gfx/ui/events/event_05.png[/img]趁还没人动这个念头，你站到了战团面前，大声宣布不会有涨薪。 就你而言，在场的每个人都签了合同。 任何人对涨薪的要求只能基于他的资历，而这只能通过最适合佣兵来做的一件事来达成：杀戮。",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "这就是运作的中的 %companyname%。",
+					Text = "这就是 %companyname% 的规矩。",
 					function getResult( _event )
 					{
 						return 0;

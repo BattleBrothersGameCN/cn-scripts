@@ -16,7 +16,7 @@ this.gambler_vs_other_event <- this.inherit("scripts/events/event", {
 			Characters = [],
 			Options = [
 				{
-					Text = "都省点力气吧。",
+					Text = "把力气留到上战场的时候吧。",
 					function getResult( _event )
 					{
 						return 0;

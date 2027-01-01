@@ -14,7 +14,7 @@ this.dismiss_veteran_event <- this.inherit("scripts/events/event", {
 		this.m.IsSpecial = true;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_64.png[/img]这是一个艰难的决定，但是必须解雇 %dismissed%。 不管怎样，看起来你应该先和其他人商量一下，因为他们都不满意你的选择。 这个雇佣兵在团队中待的时间足够长足以交到很多朋友，就算那些不是和他很熟的人也感觉他在战场上的位置保证了他们的安全。",
+			Text = "[img]gfx/ui/events/event_64.png[/img]这是一个艰难的决定，但是必须解雇 %dismissed%。 不管怎样，看起来你应该先和其他人商量一下，因为他们都不满意你的选择。 这名雇佣兵在战团待了这么久，结交了不少朋友。就连与他不太熟的人也觉得，战场上只要有他在，自己就安全了。",
 			Image = "",
 			List = [],
 			Characters = [],

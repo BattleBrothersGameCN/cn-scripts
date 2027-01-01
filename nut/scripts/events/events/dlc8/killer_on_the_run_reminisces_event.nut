@@ -9,13 +9,13 @@ this.killer_on_the_run_reminisces_event <- this.inherit("scripts/events/event", 
 		this.m.Cooldown = 9999.0 * this.World.getTime().SecondsPerDay;
 		this.m.Screens.push({
 			ID = "A",
-			Text = "[img]gfx/ui/events/event_46.png[/img]{你甚至不知道他从哪冒出来的。%killer%随意地提到这里埋藏着一具尸体。你知道他是个逃犯杀手，但你礼貌地询问他是如何得知的。他干脆地回答：%SPEECH_ON%因为我就是杀了他并将尸体藏在这里。你知道，这是一次完美的杀戮，因为这个人被疾病折磨得不堪重负。%SPEECH_OFF%听到“疾病”这个词，解剖学家们仿佛看到了一只小老鼠，纷纷转过头来。很快，医疗队就开始挖掘尸体。他们讨论该尸体可能携带的疾病，你不太了解，但他们一致认为了解这个将对他们的研究有巨大的进展。讨论结束后，%killer%冲你做了个鬼脸。他说他杀死那个人是因为他喜欢，而且看到尸体再次出现很高兴。%SPEECH_ON%只可惜那些蠢蛋搞砸了它。它应该得到更好的照顾，更...多的时间。%SPEECH_OFF%你从那个人身边慢慢地退开，让这个怪异的团队重新上路。}",
+			Text = "[img]gfx/ui/events/event_46.png[/img]{没头没脑地，%killer%忽然随口提起这儿埋着一具尸体。你猜他就喜欢这么来一出。明知他是个在逃杀人犯，你还是客气地问了句他是怎么知道的。他直截了当地说，%SPEECH_ON%因为人是我杀的，尸体也是我藏在这儿的。你知道吗，杀这人可是做了件好事。我是说真的，那人饱受疾病折磨。%SPEECH_OFF%一听到“疾病”二字，解剖学家们齐刷刷地转过头来，活像看见耗子乱窜的鹰。让你懊恼的是，没过多久，这群行医的就动手挖起了尸体。他们热烈地讨论着死者可能染了什么疫病。你听不懂，不过他们一致认为，弄清楚这事对他们眼下研究的什么东西将大有助益。等他们讨论完，%killer%坏笑着凑到你身边。他说自己杀那人纯粹是为了好玩，能再见到尸体真叫人高兴。%SPEECH_ON%可惜那帮书呆子下手那么粗鲁。本该对它再精心些，多花点……时间。%SPEECH_OFF%你不动声色地从他身边挪开，带着这群怪人重新上路。}",
 			Image = "",
 			List = [],
 			Characters = [],
 			Options = [
 				{
-					Text = "我选择了...",
+					Text = "瞧瞧我都跟些什么人混在了一起……",
 					function getResult( _event )
 					{
 						return 0;
@@ -26,7 +26,7 @@ this.killer_on_the_run_reminisces_event <- this.inherit("scripts/events/event", 
 			function start( _event )
 			{
 				this.Characters.push(_event.m.Killer.getImagePath());
-				_event.m.Killer.improveMood(1.0, "回忆起一次旧杀戮。");
+				_event.m.Killer.improveMood(1.0, "回味了一桩旧日的命案");
 				local resolveBoost = this.Math.rand(1, 3);
 				_event.m.Killer.getBaseProperties().Bravery += resolveBoost;
 				_event.m.Killer.getSkills().update();
@@ -58,7 +58,7 @@ this.killer_on_the_run_reminisces_event <- this.inherit("scripts/events/event", 
 							icon = "ui/icons/xp_received.png",
 							text = bro.getName() + " 获得了 [color=" + this.Const.UI.Color.PositiveEventValue + "]+50[/color] 经验值"
 						});
-						bro.improveMood(1.0, "得检查一个有趣的枯萎腐尸。");
+						bro.improveMood(1.0, "得以检查一具有趣的染疫尸体");
 
 						if (bro.getMoodState() >= this.Const.MoodState.Neutral)
 						{

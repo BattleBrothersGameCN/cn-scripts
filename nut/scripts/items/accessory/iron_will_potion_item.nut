@@ -5,7 +5,7 @@ this.iron_will_potion_item <- this.inherit("scripts/items/item", {
 		this.item.create();
 		this.m.ID = "accessory.iron_will_potion";
 		this.m.Name = "钢铁意志药剂";
-		this.m.Description = "能让人感觉无视痛苦，充满力量的饮品。会带来严重的喉咙烧灼感。谨慎服用。效果持续到下一场战斗。";
+		this.m.Description = "这种饮品能麻痹痛觉，让人精神振奋。喝下去时，嗓子眼儿会像火烧一样。请谨慎服用。效果持续整个下一场战斗。";
 		this.m.SlotType = this.Const.ItemSlot.None;
 		this.m.ItemType = this.Const.Items.ItemType.Usable;
 		this.m.IsDroppedAsLoot = true;
